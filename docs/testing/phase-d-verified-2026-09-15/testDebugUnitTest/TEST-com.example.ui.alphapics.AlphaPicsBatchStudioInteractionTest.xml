@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.ui.alphapics.AlphaPicsBatchStudioInteractionTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-09-15T03:07:44.923Z" hostname="DESKTOP-04JVNT8" time="11.7">
+  <properties/>
+  <testcase name="batch_studio_undo_and_redo_restore_settings" classname="com.example.ui.alphapics.AlphaPicsBatchStudioInteractionTest" time="11.485"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

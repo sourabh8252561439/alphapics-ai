@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.ui.alphapics.AlphaPicsProductStudioInteractionTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-09-14T15:50:00.465Z" hostname="DESKTOP-04JVNT8" time="10.802">
+  <properties/>
+  <testcase name="product_studio_exposes_honest_background_and_preserves_settings_history" classname="com.example.ui.alphapics.AlphaPicsProductStudioInteractionTest" time="10.604"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

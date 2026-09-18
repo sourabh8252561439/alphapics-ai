@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.editor.EditorPremiumPerformanceTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-09-15T03:05:31.426Z" hostname="DESKTOP-04JVNT8" time="7.119">
+  <properties/>
+  <testcase name="native HSL and grade renderer host benchmark" classname="com.example.editor.EditorPremiumPerformanceTest" time="6.927"/>
+  <system-out><![CDATA[PREMIUM_HOST_HSL samples=30 size=768x512 p50_us=28176 p95_us=36318 max_us=44501
+PREMIUM_HOST_GRADE samples=30 size=768x512 p50_us=28029 p95_us=34124 max_us=37059
+PREMIUM_HOST_HSL_CUBE samples=30 p50_us=330 p95_us=373 max_us=393
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

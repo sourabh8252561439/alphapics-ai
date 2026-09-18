@@ -1,0 +1,243 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.3.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+Warning: SDK processing. This version only understands SDK XML versions up to 3 but an SDK XML file of version 4 was encountered. This can happen if you use versions of Android Studio and the command-line tools that were released at different times.
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:generateDebugBuildConfig UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:processDebugGoogleServices UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:processDebugNavigationResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:generateDebugRFile UP-TO-DATE
+> Task :app:kspDebugKotlin FROM-CACHE
+> Task :app:compileDebugKotlin UP-TO-DATE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:compileDebugJavaWithJavac UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:compileDebugNavigationResources UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+> Task :app:bundleDebugClassesToRuntimeJar UP-TO-DATE
+> Task :app:bundleDebugClassesToCompileJar UP-TO-DATE
+> Task :app:kspDebugUnitTestKotlin
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+> Task :app:compileDebugUnitTestKotlin
+> Task :app:javaPreCompileDebugUnitTest UP-TO-DATE
+> Task :app:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:mergeDebugAssets UP-TO-DATE
+> Task :app:packageDebugUnitTestForUnitTest UP-TO-DATE
+
+> Task :app:processDebugUnitTestManifest
+C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\AndroidManifest.xml:21:9-24:35 Warning:
+	provider#com.google.mlkit.common.internal.MlKitInitProvider was tagged at AndroidManifest.xml:21 to remove other declarations but no other declaration present
+C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\AndroidManifest.xml:26:9-28:35 Warning:
+	service#com.google.mlkit.common.internal.MlKitComponentDiscoveryService was tagged at AndroidManifest.xml:26 to remove other declarations but no other declaration present
+
+> Task :app:generateDebugUnitTestConfig
+> Task :app:processDebugJavaRes UP-TO-DATE
+> Task :app:processDebugUnitTestJavaRes
+
+> Task :app:testDebugUnitTest
+UX_TEST_START com.example.editor.EditorGeometryEngineTest :: horizontal flip returns independent bitmap with unchanged dimensions
+
+EditorGeometryEngineTest > horizontal flip returns independent bitmap with unchanged dimensions STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    E/FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.provider.flags cannot be found on the device
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+    E/FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+UX_TEST_END horizontal flip returns independent bitmap with unchanged dimensions SUCCESS
+UX_TEST_START com.example.editor.EditorGeometryEngineTest :: free crop uses all four normalized edges
+
+EditorGeometryEngineTest > free crop uses all four normalized edges STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+UX_TEST_END free crop uses all four normalized edges SUCCESS
+UX_TEST_START com.example.editor.EditorGeometryEngineTest :: perspective and manual lens corrections produce real local warp
+
+EditorGeometryEngineTest > perspective and manual lens corrections produce real local warp STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+UX_TEST_END perspective and manual lens corrections produce real local warp SUCCESS
+UX_TEST_START com.example.editor.EditorGeometryEngineTest :: custom aspect ratio uses user width and height
+
+EditorGeometryEngineTest > custom aspect ratio uses user width and height STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+UX_TEST_END custom aspect ratio uses user width and height SUCCESS
+UX_TEST_START com.example.editor.EditorGeometryEngineTest :: neutral render is independent and pixel identical
+
+EditorGeometryEngineTest > neutral render is independent and pixel identical STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+UX_TEST_END neutral render is independent and pixel identical SUCCESS
+UX_TEST_START com.example.editor.EditorGeometryEngineTest :: transform reset clears geometry while grid remains non-exporting state
+
+EditorGeometryEngineTest > transform reset clears geometry while grid remains non-exporting state STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+UX_TEST_END transform reset clears geometry while grid remains non-exporting state SUCCESS
+UX_TEST_START com.example.editor.EditorGeometryEngineTest :: geometry renderer reports completion and exposes cancellation checkpoints
+
+EditorGeometryEngineTest > geometry renderer reports completion and exposes cancellation checkpoints STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+UX_TEST_END geometry renderer reports completion and exposes cancellation checkpoints SUCCESS
+UX_TEST_START com.example.editor.EditorGeometryEngineTest :: preset and social aspect ratios crop at full resolution
+
+EditorGeometryEngineTest > preset and social aspect ratios crop at full resolution STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+UX_TEST_END preset and social aspect ratios crop at full resolution SUCCESS
+UX_TEST_START com.example.editor.EditorGeometryEngineTest :: quarter rotation swaps output dimensions
+
+EditorGeometryEngineTest > quarter rotation swaps output dimensions STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+UX_TEST_END quarter rotation swaps output dimensions SUCCESS
+UX_TEST_START com.example.editor.EditorGeometryEngineTest :: straighten keeps dimensions and auto fills opaque corners
+
+EditorGeometryEngineTest > straighten keeps dimensions and auto fills opaque corners STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+UX_TEST_END straighten keeps dimensions and auto fills opaque corners SUCCESS
+UX_TEST_START com.example.HostApplicationIsolationTest :: host startup uses the test application and initializes real local token state
+
+HostApplicationIsolationTest > host startup uses the test application and initializes real local token state STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    E/FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.provider.flags cannot be found on the device
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+    E/FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+UX_TEST_END host startup uses the test application and initializes real local token state SUCCESS
+UX_TEST_START com.example.ads.DailyTokenManagerTest :: newCycleStartsWithThreeTokens
+
+DailyTokenManagerTest > newCycleStartsWithThreeTokens STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    E/FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.provider.flags cannot be found on the device
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+    E/FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+UX_TEST_END newCycleStartsWithThreeTokens SUCCESS
+UX_TEST_START com.example.ads.DailyTokenManagerTest :: earnedRewardAddsOneToken
+
+DailyTokenManagerTest > earnedRewardAddsOneToken STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+UX_TEST_END earnedRewardAddsOneToken SUCCESS
+UX_TEST_START com.example.ads.DailyTokenManagerTest :: fullTwentyFourHourCycleResetsBalanceToThree
+
+DailyTokenManagerTest > fullTwentyFourHourCycleResetsBalanceToThree STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+UX_TEST_END fullTwentyFourHourCycleResetsBalanceToThree SUCCESS
+UX_TEST_START com.example.ads.DailyTokenManagerTest :: successfulCompressionConsumesExactlyOneToken
+
+DailyTokenManagerTest > successfulCompressionConsumesExactlyOneToken STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+UX_TEST_END successfulCompressionConsumesExactlyOneToken SUCCESS
+UX_TEST_START com.example.ui.alphapics.EditorFilterThumbnailRecoveryTest :: more than 48 favorites remain available when scrolling back to the first look
+
+EditorFilterThumbnailRecoveryTest > more than 48 favorites remain available when scrolling back to the first look STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    E/FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.provider.flags cannot be found on the device
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+    E/FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+    W/FileTestStorage: Output properties is not supported.
+    I/Tracing: Tracer added: class androidx.test.platform.tracing.AndroidXTracer
+    D/EventInjectionStrategy: Creating injection strategy with input manager.
+    D/LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@59d71b0b in: PRE_ON_CREATE
+    V/ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+    D/DesktopModeFlags: Toggle override initialized to: OVERRIDE_UNSET
+    D/LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@59d71b0b in: CREATED
+    V/ActivityScenario: Update currentActivityStage to CREATED, currentActivity=androidx.activity.ComponentActivity@59d71b0b
+    D/LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@59d71b0b in: STARTED
+    V/ActivityScenario: Update currentActivityStage to STARTED, currentActivity=androidx.activity.ComponentActivity@59d71b0b
+    D/LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@59d71b0b in: RESUMED
+    V/ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=androidx.activity.ComponentActivity@59d71b0b
+    I/DisplayManager: Implicitly registering for refresh rate
+    D/LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@59d71b0b in: PAUSED
+    V/ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=androidx.activity.ComponentActivity@59d71b0b
+    D/LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@59d71b0b in: STOPPED
+    V/ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=androidx.activity.ComponentActivity@59d71b0b
+    D/LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@59d71b0b in: DESTROYED
+    V/ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+    W/WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$Lambda/0x0000000100b2e120@35da8589
+UX_TEST_END more than 48 favorites remain available when scrolling back to the first look FAILURE
+
+EditorFilterThumbnailRecoveryTest > more than 48 favorites remain available when scrolling back to the first look FAILED
+    androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 15000 ms
+        at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+        at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
+        at com.example.ui.alphapics.EditorFilterThumbnailRecoveryTest.more than 48 favorites remain available when scrolling back to the first look(EditorFilterThumbnailRecoveryTest.kt:40)
+
+16 tests completed, 1 failed
+
+> Task :app:testDebugUnitTest FAILED
+> Task :app:finalizeTestRoborazziDebug SKIPPED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:testDebugUnitTest'.
+> There were failing tests. See the report at: file:///C:/Users/USER/Downloads/ALPHAPICS%20AI%20PROJECT/app/build/reports/tests/testDebugUnitTest/index.html
+
+* Try:
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+
+BUILD FAILED in 3m 47s
+33 actionable tasks: 6 executed, 1 from cache, 26 up-to-date

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.video.LocalVideoModelTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-09-15T03:14:43.886Z" hostname="DESKTOP-04JVNT8" time="0.044">
+  <properties/>
+  <testcase name="audio speed and trim changes do not invalidate visual effects" classname="com.example.video.LocalVideoModelTest" time="0.003"/>
+  <testcase name="capability catalog accounts for every requested tool honestly" classname="com.example.video.LocalVideoModelTest" time="0.01"/>
+  <testcase name="one millisecond trim sanitizes without crashing but cannot split" classname="com.example.video.LocalVideoModelTest" time="0.009"/>
+  <testcase name="twenty committed operations undo and redo step by step" classname="com.example.video.LocalVideoModelTest" time="0.015"/>
+  <testcase name="button commit and undo close an in flight drag without losing its boundary" classname="com.example.video.LocalVideoModelTest" time="0.001"/>
+  <testcase name="music clock follows trimmed output time at normal music speed and loops" classname="com.example.video.LocalVideoModelTest" time="0.0"/>
+  <testcase name="settings sanitize time speed crop overlays and color" classname="com.example.video.LocalVideoModelTest" time="0.0"/>
+  <testcase name="history groups gesture into one undo step" classname="com.example.video.LocalVideoModelTest" time="0.001"/>
+  <testcase name="trim and split intervals remain valid" classname="com.example.video.LocalVideoModelTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

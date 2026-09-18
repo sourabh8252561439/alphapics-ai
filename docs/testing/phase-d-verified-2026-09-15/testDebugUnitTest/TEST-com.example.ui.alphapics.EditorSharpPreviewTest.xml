@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.ui.alphapics.EditorSharpPreviewTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-09-15T03:13:28.323Z" hostname="DESKTOP-04JVNT8" time="7.802">
+  <properties/>
+  <testcase name="tone drag retains sharp spatial cache rather than falling back to tiny raster" classname="com.example.ui.alphapics.EditorSharpPreviewTest" time="7.601"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

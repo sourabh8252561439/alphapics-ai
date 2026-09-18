@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.editor.EditorPortraitFoundationTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-09-14T15:44:05.743Z" hostname="DESKTOP-04JVNT8" time="6.927">
+  <properties/>
+  <testcase name="every exposed reshape control moves pixels without changing outside or alpha" classname="com.example.editor.EditorPortraitFoundationTest" time="5.398"/>
+  <testcase name="twenty portrait drags remain twenty undo and redo operations" classname="com.example.editor.EditorPortraitFoundationTest" time="0.186"/>
+  <testcase name="beauty controls are regional and independently effective" classname="com.example.editor.EditorPortraitFoundationTest" time="0.176"/>
+  <testcase name="makeup has fifty distinct local recipes and zero strength is pixel exact" classname="com.example.editor.EditorPortraitFoundationTest" time="0.794"/>
+  <testcase name="preview matches production portrait rendering and cancellation leaves input readable" classname="com.example.editor.EditorPortraitFoundationTest" time="0.172"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

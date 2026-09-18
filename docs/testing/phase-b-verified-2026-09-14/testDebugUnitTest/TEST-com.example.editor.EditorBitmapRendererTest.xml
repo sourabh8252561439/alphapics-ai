@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.editor.EditorBitmapRendererTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-09-14T05:03:07.438Z" hostname="DESKTOP-04JVNT8" time="5.191">
+  <properties/>
+  <testcase name="render creates independent bitmap with matching dimensions" classname="com.example.editor.EditorBitmapRendererTest" time="4.493"/>
+  <testcase name="in-place renderer preserves transparent alpha" classname="com.example.editor.EditorBitmapRendererTest" time="0.058"/>
+  <testcase name="preview loader caches a reduced bitmap instead of a full resolution source" classname="com.example.editor.EditorBitmapRendererTest" time="0.303"/>
+  <testcase name="preview loader accepts a readable device URI" classname="com.example.editor.EditorBitmapRendererTest" time="0.093"/>
+  <testcase name="full renderer applies spatial effects without changing bitmap dimensions" classname="com.example.editor.EditorBitmapRendererTest" time="0.052"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

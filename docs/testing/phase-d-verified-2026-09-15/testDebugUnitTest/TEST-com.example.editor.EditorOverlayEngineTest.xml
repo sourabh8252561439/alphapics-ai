@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.editor.EditorOverlayEngineTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-09-15T03:04:40.711Z" hostname="DESKTOP-04JVNT8" time="7.375">
+  <properties/>
+  <testcase name="overlay model caps items and sanitizes controls" classname="com.example.editor.EditorOverlayEngineTest" time="6.462"/>
+  <testcase name="all shape kinds render locally" classname="com.example.editor.EditorOverlayEngineTest" time="0.19"/>
+  <testcase name="built in stickers support transform and flip" classname="com.example.editor.EditorOverlayEngineTest" time="0.07"/>
+  <testcase name="drawing undo redo is bounded and new stroke clears redo" classname="com.example.editor.EditorOverlayEngineTest" time="0.063"/>
+  <testcase name="text overlay draws real pixels with configured styling" classname="com.example.editor.EditorOverlayEngineTest" time="0.076"/>
+  <testcase name="watermark anchor places text near selected corner" classname="com.example.editor.EditorOverlayEngineTest" time="0.062"/>
+  <testcase name="frame applies border and rounded transparent corners" classname="com.example.editor.EditorOverlayEngineTest" time="0.06"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

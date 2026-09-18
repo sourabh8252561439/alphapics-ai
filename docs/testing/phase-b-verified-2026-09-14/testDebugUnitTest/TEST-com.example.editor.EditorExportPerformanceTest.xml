@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.editor.EditorExportPerformanceTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-09-14T05:03:25.801Z" hostname="DESKTOP-04JVNT8" time="7.989">
+  <properties/>
+  <testcase name="cancelled original render exits cooperatively and leaves source readable" classname="com.example.editor.EditorExportPerformanceTest" time="4.975"/>
+  <testcase name="actual original source exports at 3 12 and 24 megapixels are measured" classname="com.example.editor.EditorExportPerformanceTest" time="2.821"/>
+  <system-out><![CDATA[P0_REAL_EXPORT width=2000 height=1500 ms=392 encoded_bytes=849885
+P0_REAL_EXPORT width=4000 height=3000 ms=619 encoded_bytes=3257929
+P0_REAL_EXPORT width=6000 height=4000 ms=1159 encoded_bytes=6418746
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.ui.alphapics.AlphaPicsNavigationTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-09-14T15:49:04.922Z" hostname="DESKTOP-04JVNT8" time="0.066">
+  <properties/>
+  <testcase name="product studio is a dedicated typed destination behind batch studio" classname="com.example.ui.alphapics.AlphaPicsNavigationTest" time="0.034"/>
+  <testcase name="navigateTo pushes new destination and enables pop" classname="com.example.ui.alphapics.AlphaPicsNavigationTest" time="0.001"/>
+  <testcase name="collage is a typed destination that returns to the editor" classname="com.example.ui.alphapics.AlphaPicsNavigationTest" time="0.0"/>
+  <testcase name="popToRoot returns directly to root destination" classname="com.example.ui.alphapics.AlphaPicsNavigationTest" time="0.001"/>
+  <testcase name="photo utilities preserve their initial tab through typed navigation" classname="com.example.ui.alphapics.AlphaPicsNavigationTest" time="0.001"/>
+  <testcase name="batch studio is a separate typed destination behind protected batch compress" classname="com.example.ui.alphapics.AlphaPicsNavigationTest" time="0.0"/>
+  <testcase name="replace replaces current top destination" classname="com.example.ui.alphapics.AlphaPicsNavigationTest" time="0.003"/>
+  <testcase name="duplicate navigateTo call does not push extra backstack entry" classname="com.example.ui.alphapics.AlphaPicsNavigationTest" time="0.001"/>
+  <testcase name="portrait and manual retouch catalog routes open real editor tools" classname="com.example.ui.alphapics.AlphaPicsNavigationTest" time="0.018"/>
+  <testcase name="local video studio is a separate typed destination" classname="com.example.ui.alphapics.AlphaPicsNavigationTest" time="0.001"/>
+  <testcase name="initial state starts at Home and cannot pop" classname="com.example.ui.alphapics.AlphaPicsNavigationTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

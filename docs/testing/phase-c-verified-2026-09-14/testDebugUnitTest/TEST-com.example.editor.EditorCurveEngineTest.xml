@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.editor.EditorCurveEngineTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-09-14T15:42:50.041Z" hostname="DESKTOP-04JVNT8" time="0.067">
+  <properties/>
+  <testcase name="smooth S curve remains monotone and fixes endpoints" classname="com.example.editor.EditorCurveEngineTest" time="0.023"/>
+  <testcase name="red channel curve changes red without changing green or blue" classname="com.example.editor.EditorCurveEngineTest" time="0.036"/>
+  <testcase name="master curve changes all color channels" classname="com.example.editor.EditorCurveEngineTest" time="0.001"/>
+  <testcase name="identity curve maps every byte exactly" classname="com.example.editor.EditorCurveEngineTest" time="0.0"/>
+  <testcase name="editing preserves endpoints and ordered control points" classname="com.example.editor.EditorCurveEngineTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.compression.CompressionPolicyTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-09-14T05:02:58.186Z" hostname="DESKTOP-04JVNT8" time="0.028">
+  <properties/>
+  <testcase name="candidate larger than original is rejected" classname="com.example.compression.CompressionPolicyTest" time="0.003"/>
+  <testcase name="original already below target is detected before encoding" classname="com.example.compression.CompressionPolicyTest" time="0.002"/>
+  <testcase name="unreachable target returns smallest evaluated attempt honestly" classname="com.example.compression.CompressionPolicyTest" time="0.015"/>
+  <testcase name="highest quality evaluated candidate satisfying target wins despite non monotonic sizes" classname="com.example.compression.CompressionPolicyTest" time="0.0"/>
+  <testcase name="insignificant saving is rejected" classname="com.example.compression.CompressionPolicyTest" time="0.002"/>
+  <testcase name="candidate equal to original is rejected" classname="com.example.compression.CompressionPolicyTest" time="0.0"/>
+  <testcase name="meaningful smaller candidate is accepted" classname="com.example.compression.CompressionPolicyTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

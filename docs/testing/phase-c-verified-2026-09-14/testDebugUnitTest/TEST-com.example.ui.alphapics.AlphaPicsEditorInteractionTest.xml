@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.ui.alphapics.AlphaPicsEditorInteractionTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-09-14T15:48:16.210Z" hostname="DESKTOP-04JVNT8" time="10.685">
+  <properties/>
+  <testcase name="viewport persists across tool switches and inspectors have no generic apply cancel" classname="com.example.ui.alphapics.AlphaPicsEditorInteractionTest" time="8.357"/>
+  <testcase name="zoomed editor state has no clipping after inspector action removal" classname="com.example.ui.alphapics.AlphaPicsEditorInteractionTest" time="1.828"/>
+  <testcase name="pinch pan and double tap update only the canvas viewport" classname="com.example.ui.alphapics.AlphaPicsEditorInteractionTest" time="0.294"/>
+  <system-out><![CDATA[Roborazzi: editor_zoomed.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

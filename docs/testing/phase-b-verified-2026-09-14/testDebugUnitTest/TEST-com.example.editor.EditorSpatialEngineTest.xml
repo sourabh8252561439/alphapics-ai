@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.editor.EditorSpatialEngineTest" tests="13" skipped="0" failures="0" errors="0" timestamp="2026-09-14T05:05:33.564Z" hostname="DESKTOP-04JVNT8" time="0.068">
+  <properties/>
+  <testcase name="sharpen increases contrast across a hard edge" classname="com.example.editor.EditorSpatialEngineTest" time="0.042"/>
+  <testcase name="gaussian blur spreads an impulse and lowers its center" classname="com.example.editor.EditorSpatialEngineTest" time="0.008"/>
+  <testcase name="positive dehaze increases tonal and color separation" classname="com.example.editor.EditorSpatialEngineTest" time="0.0"/>
+  <testcase name="striped block rendering matches whole image rendering" classname="com.example.editor.EditorSpatialEngineTest" time="0.003"/>
+  <testcase name="structure clarity and texture each produce a real local result" classname="com.example.editor.EditorSpatialEngineTest" time="0.001"/>
+  <testcase name="fade lifts black and softens white" classname="com.example.editor.EditorSpatialEngineTest" time="0.0"/>
+  <testcase name="radial blur changes outer detail while protecting the center" classname="com.example.editor.EditorSpatialEngineTest" time="0.004"/>
+  <testcase name="grain is deterministic and visibly changes a flat image" classname="com.example.editor.EditorSpatialEngineTest" time="0.0"/>
+  <testcase name="vignette darkens corners while preserving the center" classname="com.example.editor.EditorSpatialEngineTest" time="0.0"/>
+  <testcase name="blur averages alpha without introducing dark color halos" classname="com.example.editor.EditorSpatialEngineTest" time="0.001"/>
+  <testcase name="focus blur protects the center and blurs the outer image" classname="com.example.editor.EditorSpatialEngineTest" time="0.0"/>
+  <testcase name="neutral spatial state preserves pixels exactly in an independent array" classname="com.example.editor.EditorSpatialEngineTest" time="0.0"/>
+  <testcase name="noise reduction suppresses an isolated bright impulse" classname="com.example.editor.EditorSpatialEngineTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

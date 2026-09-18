@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.video.LocalVideoEffectsTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-09-15T03:14:37.879Z" hostname="DESKTOP-04JVNT8" time="4.576">
+  <properties/>
+  <testcase name="media3 effect graph includes geometry grade color and overlays" classname="com.example.video.LocalVideoEffectsTest" time="4.372"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

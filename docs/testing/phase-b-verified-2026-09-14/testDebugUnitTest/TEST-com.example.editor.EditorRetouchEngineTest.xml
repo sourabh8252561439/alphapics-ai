@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.editor.EditorRetouchEngineTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-09-14T05:05:12.849Z" hostname="DESKTOP-04JVNT8" time="4.793">
+  <properties/>
+  <testcase name="erase mask restores the pre-retouch baseline" classname="com.example.editor.EditorRetouchEngineTest" time="4.24"/>
+  <testcase name="retouch preserves source alpha" classname="com.example.editor.EditorRetouchEngineTest" time="0.061"/>
+  <testcase name="blur and sharpen brushes perform real local spatial processing" classname="com.example.editor.EditorRetouchEngineTest" time="0.061"/>
+  <testcase name="renderer reports progress and cancellation checkpoints" classname="com.example.editor.EditorRetouchEngineTest" time="0.05"/>
+  <testcase name="red eye correction is selective for red dominant pixels" classname="com.example.editor.EditorRetouchEngineTest" time="0.043"/>
+  <testcase name="stroke model sanitizes controls coordinates and history bounds" classname="com.example.editor.EditorRetouchEngineTest" time="0.048"/>
+  <testcase name="local exposure changes only the painted region" classname="com.example.editor.EditorRetouchEngineTest" time="0.042"/>
+  <testcase name="clone uses the captured normalized source offset" classname="com.example.editor.EditorRetouchEngineTest" time="0.058"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.editor.EditorInteractionStabilizationTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-09-15T03:04:22.243Z" hostname="DESKTOP-04JVNT8" time="0.096">
+  <properties/>
+  <testcase name="render parameters ignore tool chrome but preserve every pixel operation" classname="com.example.editor.EditorInteractionStabilizationTest" time="0.028"/>
+  <testcase name="twenty mixed operations undo and redo in chronological order" classname="com.example.editor.EditorInteractionStabilizationTest" time="0.055"/>
+  <testcase name="undo directly reverses an interaction that has not reached its idle commit" classname="com.example.editor.EditorInteractionStabilizationTest" time="0.002"/>
+  <testcase name="continuous text entry creates one undo operation when editing finishes" classname="com.example.editor.EditorInteractionStabilizationTest" time="0.0"/>
+  <testcase name="one brush stroke is one operation regardless of point count" classname="com.example.editor.EditorInteractionStabilizationTest" time="0.002"/>
+  <testcase name="one filter tap creates exactly one undo operation" classname="com.example.editor.EditorInteractionStabilizationTest" time="0.001"/>
+  <testcase name="one slider drag creates exactly one undo operation" classname="com.example.editor.EditorInteractionStabilizationTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

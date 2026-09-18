@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.ui.alphapics.AlphaPicsBackgroundScreenshotTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-09-14T15:45:58.681Z" hostname="DESKTOP-04JVNT8" time="14.445">
+  <properties/>
+  <testcase name="portrait_find_face_aligns_the_existing_manual_guide" classname="com.example.ui.alphapics.AlphaPicsBackgroundScreenshotTest" time="9.935"/>
+  <testcase name="background_edge_refinement_state" classname="com.example.ui.alphapics.AlphaPicsBackgroundScreenshotTest" time="0.832"/>
+  <testcase name="background_error_state_is_honest" classname="com.example.ui.alphapics.AlphaPicsBackgroundScreenshotTest" time="0.452"/>
+  <testcase name="background_no_person_state_is_honest" classname="com.example.ui.alphapics.AlphaPicsBackgroundScreenshotTest" time="0.485"/>
+  <testcase name="background_loading_state_is_real_and_indeterminate" classname="com.example.ui.alphapics.AlphaPicsBackgroundScreenshotTest" time="0.445"/>
+  <testcase name="background_solid_replacement_state" classname="com.example.ui.alphapics.AlphaPicsBackgroundScreenshotTest" time="0.51"/>
+  <testcase name="background_custom_photo_replacement_state" classname="com.example.ui.alphapics.AlphaPicsBackgroundScreenshotTest" time="0.579"/>
+  <testcase name="background_transparent_ready_state" classname="com.example.ui.alphapics.AlphaPicsBackgroundScreenshotTest" time="0.609"/>
+  <testcase name="background_not_analyzed_state" classname="com.example.ui.alphapics.AlphaPicsBackgroundScreenshotTest" time="0.393"/>
+  <system-out><![CDATA[Roborazzi: editor_portrait_face_detected.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: editor_background_edges.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: editor_background_error.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: editor_background_no_person.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: editor_background_loading.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: editor_background_solid.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: editor_background_photo.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: editor_background_transparent.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: editor_background_analyze.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

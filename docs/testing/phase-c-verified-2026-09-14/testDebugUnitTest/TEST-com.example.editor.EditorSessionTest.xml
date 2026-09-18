@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.editor.EditorSessionTest" tests="14" skipped="0" failures="0" errors="0" timestamp="2026-09-14T15:45:14.643Z" hostname="DESKTOP-04JVNT8" time="0.106">
+  <properties/>
+  <testcase name="portrait reset is isolated and the applied finish remains undoable" classname="com.example.editor.EditorSessionTest" time="0.071"/>
+  <testcase name="HSL and curves reset independently in working state" classname="com.example.editor.EditorSessionTest" time="0.005"/>
+  <testcase name="initial session starts in default state with empty undo and redo" classname="com.example.editor.EditorSessionTest" time="0.001"/>
+  <testcase name="background reset is isolated and the applied result remains undoable" classname="com.example.editor.EditorSessionTest" time="0.0"/>
+  <testcase name="color mix split tone and grading reset independently" classname="com.example.editor.EditorSessionTest" time="0.001"/>
+  <testcase name="retouch reset clears strokes without changing other categories" classname="com.example.editor.EditorSessionTest" time="0.001"/>
+  <testcase name="named history remains bounded while preserving original entry" classname="com.example.editor.EditorSessionTest" time="0.006"/>
+  <testcase name="commitWorkingState pushes to undo stack and updates committed state" classname="com.example.editor.EditorSessionTest" time="0.001"/>
+  <testcase name="undo and redo traverse history correctly" classname="com.example.editor.EditorSessionTest" time="0.0"/>
+  <testcase name="selective reset is one undoable operation" classname="com.example.editor.EditorSessionTest" time="0.003"/>
+  <testcase name="cancelWorkingState restores committed state" classname="com.example.editor.EditorSessionTest" time="0.0"/>
+  <testcase name="resetAll resets all modifications and pushes previous state to undo" classname="com.example.editor.EditorSessionTest" time="0.001"/>
+  <testcase name="preset catalog returns known filters and falls back safely" classname="com.example.editor.EditorSessionTest" time="0.008"/>
+  <testcase name="named history supports jump redo and branch replacement" classname="com.example.editor.EditorSessionTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

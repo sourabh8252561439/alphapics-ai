@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.photo.PhotoUtilityEngineTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-09-15T03:06:52.256Z" hostname="DESKTOP-04JVNT8" time="5.519">
+  <properties/>
+  <testcase name="resize and PNG conversion save exact readable dimensions" classname="com.example.photo.PhotoUtilityEngineTest" time="4.95"/>
+  <testcase name="safe JPEG preservation copies camera fields and normalizes orientation" classname="com.example.photo.PhotoUtilityEngineTest" time="0.147"/>
+  <testcase name="preserve metadata is rejected for non JPEG formats" classname="com.example.photo.PhotoUtilityEngineTest" time="0.068"/>
+  <testcase name="remove metadata omits source camera fields from JPEG output" classname="com.example.photo.PhotoUtilityEngineTest" time="0.082"/>
+  <testcase name="WebP conversion saves exact readable dimensions" classname="com.example.photo.PhotoUtilityEngineTest" time="0.08"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

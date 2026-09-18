@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.HostApplicationIsolationTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-09-14T15:41:25.803Z" hostname="DESKTOP-04JVNT8" time="4.919">
+  <properties/>
+  <testcase name="host startup uses the test application and initializes real local token state" classname="com.example.HostApplicationIsolationTest" time="4.722"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

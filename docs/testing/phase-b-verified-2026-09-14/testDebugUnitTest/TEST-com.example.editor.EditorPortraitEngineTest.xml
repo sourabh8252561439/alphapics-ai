@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.editor.EditorPortraitEngineTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-09-14T05:04:17.794Z" hostname="DESKTOP-04JVNT8" time="4.81">
+  <properties/>
+  <testcase name="renderer reports progress and cooperative checkpoints" classname="com.example.editor.EditorPortraitEngineTest" time="4.292"/>
+  <testcase name="portrait model bounds the manual frame and natural controls" classname="com.example.editor.EditorPortraitEngineTest" time="0.059"/>
+  <testcase name="teeth brightness targets neutral mouth pixels without whitening saturated lips" classname="com.example.editor.EditorPortraitEngineTest" time="0.061"/>
+  <testcase name="portrait blur softens outside detail while protecting the face center" classname="com.example.editor.EditorPortraitEngineTest" time="0.063"/>
+  <testcase name="skin smoothing reduces local contrast inside the guide and protects outside" classname="com.example.editor.EditorPortraitEngineTest" time="0.046"/>
+  <testcase name="face light is feathered inside the manual face region and preserves alpha" classname="com.example.editor.EditorPortraitEngineTest" time="0.045"/>
+  <testcase name="eye brightness changes only the derived eye regions" classname="com.example.editor.EditorPortraitEngineTest" time="0.04"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

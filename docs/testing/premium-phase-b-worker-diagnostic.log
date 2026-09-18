@@ -1,0 +1,1384 @@
+Initialized native services in: C:\Users\USER\.gradle\native
+Initialized jansi services in: C:\Users\USER\.gradle\native
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.3.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Received JVM installation metadata from 'C:\Program Files\Android\Android Studio\jbr': {JAVA_HOME=C:\Program Files\Android\Android Studio\jbr, JAVA_VERSION=21.0.10, JAVA_VENDOR=JetBrains s.r.o., RUNTIME_NAME=OpenJDK Runtime Environment, RUNTIME_VERSION=21.0.10+-14961533-b1163.108, VM_NAME=OpenJDK 64-Bit Server VM, VM_VERSION=21.0.10+-14961533-b1163.108, VM_VENDOR=JetBrains s.r.o., OS_ARCH=amd64}
+Starting process 'command 'C:\Program Files (x86)\Java\jdk1.6.0_24\bin\java.exe''. Working directory: C:\Users\USER\.gradle\.tmp\tmp-jvm15489655670081736142probe Command: C:\Program Files (x86)\Java\jdk1.6.0_24\bin\java.exe -Xmx32m -Xms32m -cp . JavaProbe
+Starting process 'command 'C:\Users\USER\.jdks\openjdk-26.0.1\bin\java.exe''. Working directory: C:\Users\USER\.gradle\.tmp\tmp-jvm4447360561999390326probe Command: C:\Users\USER\.jdks\openjdk-26.0.1\bin\java.exe -Xmx32m -Xms32m -cp . JavaProbe
+Successfully started process 'command 'C:\Program Files (x86)\Java\jdk1.6.0_24\bin\java.exe''
+Successfully started process 'command 'C:\Users\USER\.jdks\openjdk-26.0.1\bin\java.exe''
+Received JVM installation metadata from 'C:\Program Files (x86)\Java\jdk1.6.0_24': {JAVA_HOME=C:\Program Files (x86)\Java\jdk1.6.0_24\jre, JAVA_VERSION=1.6.0_24, JAVA_VENDOR=Sun Microsystems Inc., RUNTIME_NAME=Java(TM) SE Runtime Environment, RUNTIME_VERSION=1.6.0_24-b07, VM_NAME=Java HotSpot(TM) Client VM, VM_VERSION=19.1-b02, VM_VENDOR=Sun Microsystems Inc., OS_ARCH=x86}
+Starting process 'command 'C:\Program Files (x86)\Java\jre6\bin\java.exe''. Working directory: C:\Users\USER\.gradle\.tmp\tmp-jvm2208127746900752751probe Command: C:\Program Files (x86)\Java\jre6\bin\java.exe -Xmx32m -Xms32m -cp . JavaProbe
+Successfully started process 'command 'C:\Program Files (x86)\Java\jre6\bin\java.exe''
+Received JVM installation metadata from 'C:\Users\USER\.jdks\openjdk-26.0.1': {JAVA_HOME=C:\Users\USER\.jdks\openjdk-26.0.1, JAVA_VERSION=26.0.1, JAVA_VENDOR=Oracle Corporation, RUNTIME_NAME=OpenJDK Runtime Environment, RUNTIME_VERSION=26.0.1+8-34, VM_NAME=OpenJDK 64-Bit Server VM, VM_VERSION=26.0.1+8-34, VM_VENDOR=Oracle Corporation, OS_ARCH=amd64}
+Received JVM installation metadata from 'C:\Program Files (x86)\Java\jre6': {JAVA_HOME=C:\Program Files (x86)\Java\jre6, JAVA_VERSION=1.6.0_24, JAVA_VENDOR=Sun Microsystems Inc., RUNTIME_NAME=Java(TM) SE Runtime Environment, RUNTIME_VERSION=1.6.0_24-b07, VM_NAME=Java HotSpot(TM) Client VM, VM_VERSION=19.1-b02, VM_VENDOR=Sun Microsystems Inc., OS_ARCH=x86}
+Starting process 'Gradle build daemon'. Working directory: C:\Users\USER\.gradle\daemon\9.3.1 Command: C:\Program Files\Android\Android Studio\jbr\bin\java.exe --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.prefs/java.util.prefs=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.api=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.util=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.prefs/java.util.prefs=ALL-UNNAMED --add-opens=java.base/java.nio.charset=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED --add-opens=java.xml/javax.xml.namespace=ALL-UNNAMED --add-opens=java.base/java.time=ALL-UNNAMED -Xmx4g -Dfile.encoding=UTF-8 -Duser.country=IN -Duser.language=en -Duser.variant -cp C:\Users\USER\.gradle\wrapper\dists\gradle-9.3.1-bin\23ovyewtku6u96viwx3xl3oks\gradle-9.3.1\lib\gradle-daemon-main-9.3.1.jar -javaagent:C:\Users\USER\.gradle\wrapper\dists\gradle-9.3.1-bin\23ovyewtku6u96viwx3xl3oks\gradle-9.3.1\lib\agents\gradle-instrumentation-agent-9.3.1.jar org.gradle.launcher.daemon.bootstrap.GradleDaemon 9.3.1
+Successfully started process 'Gradle build daemon'
+An attempt to start the daemon took 2.002 secs.
+The client will now receive all logging from the daemon (pid: 18116). The daemon log file: C:\Users\USER\.gradle\daemon\9.3.1\daemon-18116.out.log
+Daemon will be stopped at the end of the build 
+Using 1 worker leases.
+Operational build model parameters: {requiresToolingModels=false, parallelProjectExecution=false, configureOnDemand=false, configurationCache=false, configurationCacheParallelStore=false, configurationCacheParallelLoad=true, isolatedProjects=false, parallelProjectConfiguration=false, intermediateModelCache=false, parallelToolingApiActions=false, invalidateCoupledProjects=false, modelAsProjectDependency=false, resilientModelBuilding=false}
+Received JVM installation metadata from 'C:\Program Files\Android\Android Studio\jbr': {JAVA_HOME=C:\Program Files\Android\Android Studio\jbr, JAVA_VERSION=21.0.10, JAVA_VENDOR=JetBrains s.r.o., RUNTIME_NAME=OpenJDK Runtime Environment, RUNTIME_VERSION=21.0.10+-14961533-b1163.108, VM_NAME=OpenJDK 64-Bit Server VM, VM_VERSION=21.0.10+-14961533-b1163.108, VM_VENDOR=JetBrains s.r.o., OS_ARCH=amd64}
+Watching the file system is configured to be enabled if available
+Now considering [C:\Users\USER\Downloads\ALPHAPICS AI PROJECT] as hierarchies to watch
+File system watching is active
+Starting Build
+Resource missing. [HTTP HEAD: https://plugins.gradle.org/m2/org/gradle/toolchains/foojay-resolver-convention/org.gradle.toolchains.foojay-resolver-convention.gradle.plugin/1.0.0/org.gradle.toolchains.foojay-resolver-convention.gradle.plugin-1.0.0.jar]
+Resolved plugin [id: 'org.gradle.toolchains.foojay-resolver-convention', version: '1.0.0']
+Settings evaluated using settings file 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\settings.gradle.kts'.
+Using local directory build cache for the root build (location = C:\Users\USER\.gradle\caches\build-cache-1, remove unused entries = after 7 days).
+Projects loaded. Root project using build file 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\build.gradle.kts'.
+Included projects: [root project 'My Application', project ':app']
+
+> Configure project :
+Evaluating root project 'My Application' using build file 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\build.gradle.kts'.
+Resource missing. [HTTP HEAD: https://dl.google.com/dl/android/maven2/com/android/application/com.android.application.gradle.plugin/9.1.1/com.android.application.gradle.plugin-9.1.1.jar]
+Resolved plugin [id: 'com.android.application', version: '9.1.1', apply: false]
+Resource missing. [HTTP HEAD: https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/plugin/compose/org.jetbrains.kotlin.plugin.compose.gradle.plugin/2.2.10/org.jetbrains.kotlin.plugin.compose.gradle.plugin-2.2.10.jar]
+Resolved plugin [id: 'org.jetbrains.kotlin.plugin.compose', version: '2.2.10', apply: false]
+Resource missing. [HTTP HEAD: https://repo.maven.apache.org/maven2/com/google/devtools/ksp/com.google.devtools.ksp.gradle.plugin/2.3.5/com.google.devtools.ksp.gradle.plugin-2.3.5.jar]
+Resolved plugin [id: 'com.google.devtools.ksp', version: '2.3.5', apply: false]
+Resource missing. [HTTP HEAD: https://repo.maven.apache.org/maven2/io/github/takahirom/roborazzi/io.github.takahirom.roborazzi.gradle.plugin/1.59.0/io.github.takahirom.roborazzi.gradle.plugin-1.59.0.jar]
+Resolved plugin [id: 'io.github.takahirom.roborazzi', version: '1.59.0', apply: false]
+Resource missing. [HTTP HEAD: https://dl.google.com/dl/android/maven2/com/google/android/libraries/mapsplatform/secrets-gradle-plugin/com.google.android.libraries.mapsplatform.secrets-gradle-plugin.gradle.plugin/2.0.1/com.google.android.libraries.mapsplatform.secrets-gradle-plugin.gradle.plugin-2.0.1.jar]
+Resolved plugin [id: 'com.google.android.libraries.mapsplatform.secrets-gradle-plugin', version: '2.0.1', apply: false]
+Resource missing. [HTTP HEAD: https://dl.google.com/dl/android/maven2/com/google/gms/google-services/com.google.gms.google-services.gradle.plugin/4.5.0/com.google.gms.google-services.gradle.plugin-4.5.0.jar]
+Resolved plugin [id: 'com.google.gms.google-services', version: '4.5.0', apply: false]
+
+> Configure project :app
+Evaluating project ':app' using build file 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build.gradle.kts'.
+Resolved plugin [id: 'com.android.application', version: '9.1.1']
+Resolved plugin [id: 'org.jetbrains.kotlin.plugin.compose', version: '2.2.10']
+Resolved plugin [id: 'com.google.devtools.ksp', version: '2.3.5']
+Resolved plugin [id: 'io.github.takahirom.roborazzi', version: '1.59.0']
+Resolved plugin [id: 'com.google.android.libraries.mapsplatform.secrets-gradle-plugin', version: '2.0.1']
+Resolved plugin [id: 'com.google.gms.google-services', version: '4.5.0']
+Build 7afcbc05-56a7-4f87-97e8-080715e52b5e is started
+Using default execution profile
+Detected Android Gradle Plugin compose compiler configuration
+Detected Android Gradle Plugin compose compiler configuration
+Detected Android Gradle Plugin compose compiler configuration
+Detected Android Gradle Plugin compose compiler configuration
+All projects evaluated.
+Task path ':app:testDebugUnitTest' matched project ':app'
+Task name matched 'testDebugUnitTest'
+Selected primary task 'testDebugUnitTest' from project :app
+Warning: SDK processing. This version only understands SDK XML versions up to 3 but an SDK XML file of version 4 was encountered. This can happen if you use versions of Android Studio and the command-line tools that were released at different times.
+Adding -Xuse-inline-scopes-numbers Kotlin compiler flag for task :app:compileDebugKotlin
+Tasks to be executed: [task ':app:preBuild', task ':app:preDebugBuild', task ':app:generateDebugBuildConfig', task ':app:generateDebugResources', task ':app:processDebugGoogleServices', task ':app:packageDebugResources', task ':app:processDebugNavigationResources', task ':app:parseDebugLocalResources', task ':app:generateDebugRFile', task ':app:kspDebugKotlin', task ':app:compileDebugKotlin', task ':app:javaPreCompileDebug', task ':app:compileDebugJavaWithJavac', task ':app:checkDebugAarMetadata', task ':app:mapDebugSourceSetPaths', task ':app:compileDebugNavigationResources', task ':app:mergeDebugResources', task ':app:createDebugCompatibleScreenManifests', task ':app:extractDeepLinksDebug', task ':app:processDebugMainManifest', task ':app:processDebugManifest', task ':app:processDebugManifestForPackage', task ':app:processDebugResources', task ':app:bundleDebugClassesToRuntimeJar', task ':app:bundleDebugClassesToCompileJar', task ':app:kspDebugUnitTestKotlin', task ':app:preDebugUnitTestBuild', task ':app:compileDebugUnitTestKotlin', task ':app:javaPreCompileDebugUnitTest', task ':app:compileDebugUnitTestJavaWithJavac', task ':app:generateDebugAssets', task ':app:mergeDebugAssets', task ':app:packageDebugUnitTestForUnitTest', task ':app:processDebugUnitTestManifest', task ':app:generateDebugUnitTestConfig', task ':app:processDebugJavaRes', task ':app:processDebugUnitTestJavaRes', task ':app:testDebugUnitTest', task ':app:finalizeTestRoborazziDebug']
+Tasks that were excluded: []
+Resolve mutations for :app:preBuild (Thread[#68,included builds,5,main]) started.
+:app:preBuild (Thread[#68,included builds,5,main]) started.
+
+> Task :app:preBuild UP-TO-DATE
+Skipping task ':app:preBuild' as it has no actions.
+Resolve mutations for :app:preDebugBuild (Thread[#68,included builds,5,main]) started.
+:app:preDebugBuild (Thread[#68,included builds,5,main]) started.
+
+> Task :app:preDebugBuild UP-TO-DATE
+Skipping task ':app:preDebugBuild' as it has no actions.
+Resolve mutations for :app:generateDebugBuildConfig (Thread[#68,included builds,5,main]) started.
+:app:generateDebugBuildConfig (Thread[#68,included builds,5,main]) started.
+
+> Task :app:generateDebugBuildConfig UP-TO-DATE
+Build cache key for task ':app:generateDebugBuildConfig' is 3e3d7bc973b39cb1570c0ebebea7c287
+Skipping task ':app:generateDebugBuildConfig' as it is up-to-date.
+Resolve mutations for :app:generateDebugResources (Thread[#68,included builds,5,main]) started.
+:app:generateDebugResources (Thread[#68,included builds,5,main]) started.
+
+> Task :app:generateDebugResources UP-TO-DATE
+Build cache key for task ':app:generateDebugResources' is 58fc1b2fabb295da83d75298a8a68fbe
+Skipping task ':app:generateDebugResources' as it is up-to-date.
+Resolve mutations for :app:processDebugGoogleServices (Thread[#68,included builds,5,main]) started.
+:app:processDebugGoogleServices (Thread[#68,included builds,5,main]) started.
+
+> Task :app:processDebugGoogleServices UP-TO-DATE
+Build cache key for task ':app:processDebugGoogleServices' is 0955f0a8985151089e1bee84d5cdaa42
+Skipping task ':app:processDebugGoogleServices' as it is up-to-date.
+Resolve mutations for :app:packageDebugResources (Thread[#68,included builds,5,main]) started.
+:app:packageDebugResources (Thread[#68,included builds,5,main]) started.
+
+> Task :app:packageDebugResources UP-TO-DATE
+Caching disabled for task ':app:packageDebugResources' because:
+  Gradle does not know how file 'build\intermediates\incremental\debug\packageDebugResources\stripped.dir' was created (output property 'incrementalFolder'). Task output caching requires exclusive access to output paths to guarantee correctness (i.e. multiple tasks are not allowed to produce output in the same location).
+Skipping task ':app:packageDebugResources' as it is up-to-date.
+Resolve mutations for :app:processDebugNavigationResources (Thread[#68,included builds,5,main]) started.
+:app:processDebugNavigationResources (Thread[#68,included builds,5,main]) started.
+
+> Task :app:processDebugNavigationResources UP-TO-DATE
+Build cache key for task ':app:processDebugNavigationResources' is 7c1f80db07afe99125a10b79f5ec3b89
+Skipping task ':app:processDebugNavigationResources' as it is up-to-date.
+Resolve mutations for :app:parseDebugLocalResources (Thread[#68,included builds,5,main]) started.
+:app:parseDebugLocalResources (Thread[#68,included builds,5,main]) started.
+
+> Task :app:parseDebugLocalResources UP-TO-DATE
+Build cache key for task ':app:parseDebugLocalResources' is 48fe088a69dde0af33a53fc46757aa9e
+Skipping task ':app:parseDebugLocalResources' as it is up-to-date.
+Resolve mutations for :app:generateDebugRFile (Thread[#68,included builds,5,main]) started.
+:app:generateDebugRFile (Thread[#68,included builds,5,main]) started.
+
+> Task :app:generateDebugRFile UP-TO-DATE
+Build cache key for task ':app:generateDebugRFile' is 70f33de63e555f2c33ce06cefba42007
+Skipping task ':app:generateDebugRFile' as it is up-to-date.
+Resolve mutations for :app:kspDebugKotlin (Thread[#68,included builds,5,main]) started.
+:app:kspDebugKotlin (Thread[#68,included builds,5,main]) started.
+
+> Task :app:kspDebugKotlin
+Registered task dependencies: app:debugCompileClasspath
+Skipping misunderstood TO dep string: androidx.compose.ui:ui-test-manifest
+Skipping misunderstood TO dep string: org.jetbrains.kotlin:kotlin-stdlib
+Skipping misunderstood TO dep string: org.jetbrains.kotlin:kotlin-stdlib
+Skipping misunderstood TO dep string: androidx.compose.ui:ui-tooling
+Skipping misunderstood TO dep string: androidx.compose.material:material-icons-core
+Skipping misunderstood TO dep string: androidx.compose.material:material-icons-extended
+Skipping misunderstood TO dep string: androidx.compose.material3:material3
+Skipping misunderstood TO dep string: androidx.compose.ui:ui
+Skipping misunderstood TO dep string: androidx.compose.ui:ui-graphics
+Skipping misunderstood TO dep string: androidx.compose.ui:ui-tooling-preview
+Skipping misunderstood TO dep string: org.jetbrains.kotlin:kotlin-stdlib
+Skipping misunderstood TO dep string: org.jetbrains.kotlin:kotlin-stdlib
+Skipping misunderstood TO dep string: org.jetbrains.kotlin:kotlin-stdlib
+Skipping misunderstood TO dep string: com.google.firebase:firebase-ai
+Skipping misunderstood TO dep string: com.google.firebase:firebase-appcheck-recaptcha
+Starting dependency analysis
+Build cache key for task ':app:kspDebugKotlin' is 524a6ed9f7eb0e09c14f1ce861584277
+Task ':app:kspDebugKotlin' is not up-to-date because:
+  Value of input property 'kspConfig.logLevel' has changed for task ':app:kspDebugKotlin'
+The input changes require a full rebuild for incremental task ':app:kspDebugKotlin'.
+i: [ksp] loaded provider(s): [androidx.room.RoomKspProcessor$Provider, com.squareup.moshi.kotlin.codegen.ksp.JsonClassSymbolProcessorProvider]
+Stored cache entry for task ':app:kspDebugKotlin' with cache key 524a6ed9f7eb0e09c14f1ce861584277
+Resolve mutations for :app:compileDebugKotlin (Thread[#68,included builds,5,main]) started.
+:app:compileDebugKotlin (Thread[#68,included builds,5,main]) started.
+
+> Task :app:compileDebugKotlin UP-TO-DATE
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\main\kotlin', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\debug\java', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\debug\kotlin', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\debug\java', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\main\kotlin', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\debug\java', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\debug\kotlin', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\debug\java', not found
+Registered task dependencies: app:kotlinCompilerClasspath
+Starting dependency analysis
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\main\kotlin', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\debug\java', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\debug\kotlin', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\debug\java', not found
+Registered task dependencies: app:kotlinCompilerPluginClasspath
+Starting dependency analysis
+Registered task dependencies: app:kotlinCompilerPluginClasspathDebug
+Starting dependency analysis
+Resource missing. [HTTP HEAD: https://repo.maven.apache.org/maven2/com/google/devtools/ksp/symbol-processing/2.3.5/symbol-processing-2.3.5.jar]
+Custom actions are attached to task ':app:compileDebugKotlin'.
+Build cache key for task ':app:compileDebugKotlin' is a2d779e6aef657e39dfb1e9a4f5ebac0
+Skipping task ':app:compileDebugKotlin' as it is up-to-date.
+Resolve mutations for :app:javaPreCompileDebug (Thread[#68,included builds,5,main]) started.
+:app:javaPreCompileDebug (Thread[#68,included builds,5,main]) started.
+
+> Task :app:javaPreCompileDebug UP-TO-DATE
+Build cache key for task ':app:javaPreCompileDebug' is 78cb2f6f604b583fb6b5bffe53346731
+Skipping task ':app:javaPreCompileDebug' as it is up-to-date.
+Resolve mutations for :app:compileDebugJavaWithJavac (Thread[#68,included builds,5,main]) started.
+:app:compileDebugJavaWithJavac (Thread[#68,included builds,5,main]) started.
+
+> Task :app:compileDebugJavaWithJavac UP-TO-DATE
+Custom actions are attached to task ':app:compileDebugJavaWithJavac'.
+Build cache key for task ':app:compileDebugJavaWithJavac' is 38a5a41c15642caa82a1438441e82f9d
+Skipping task ':app:compileDebugJavaWithJavac' as it is up-to-date.
+No compile result for :app:compileDebugJavaWithJavac
+No compile result for :app:compileDebugJavaWithJavac
+Resolve mutations for :app:checkDebugAarMetadata (Thread[#68,included builds,5,main]) started.
+:app:checkDebugAarMetadata (Thread[#68,included builds,5,main]) started.
+
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+Caching disabled for task ':app:checkDebugAarMetadata' because:
+  Caching has been disabled for the task
+Skipping task ':app:checkDebugAarMetadata' as it is up-to-date.
+Resolve mutations for :app:mapDebugSourceSetPaths (Thread[#68,included builds,5,main]) started.
+:app:mapDebugSourceSetPaths (Thread[#68,included builds,5,main]) started.
+
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+Caching disabled for task ':app:mapDebugSourceSetPaths' because:
+  Caching has been disabled for the task
+Skipping task ':app:mapDebugSourceSetPaths' as it is up-to-date.
+Resolve mutations for :app:compileDebugNavigationResources (Thread[#68,included builds,5,main]) started.
+:app:compileDebugNavigationResources (Thread[#68,included builds,5,main]) started.
+
+> Task :app:compileDebugNavigationResources UP-TO-DATE
+Build cache key for task ':app:compileDebugNavigationResources' is 42b543f3923f632bb412c85ce4c5e767
+Skipping task ':app:compileDebugNavigationResources' as it is up-to-date.
+Resolve mutations for :app:mergeDebugResources (Thread[#68,included builds,5,main]) started.
+:app:mergeDebugResources (Thread[#68,included builds,5,main]) started.
+
+> Task :app:mergeDebugResources UP-TO-DATE
+Caching disabled for task ':app:mergeDebugResources' because:
+  Gradle does not know how file 'build\intermediates\incremental\debug\mergeDebugResources\stripped.dir' was created (output property 'incrementalFolder'). Task output caching requires exclusive access to output paths to guarantee correctness (i.e. multiple tasks are not allowed to produce output in the same location).
+Skipping task ':app:mergeDebugResources' as it is up-to-date.
+Resolve mutations for :app:createDebugCompatibleScreenManifests (Thread[#68,included builds,5,main]) started.
+:app:createDebugCompatibleScreenManifests (Thread[#68,included builds,5,main]) started.
+
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+Caching disabled for task ':app:createDebugCompatibleScreenManifests' because:
+  Caching has been disabled for the task
+Skipping task ':app:createDebugCompatibleScreenManifests' as it is up-to-date.
+Resolve mutations for :app:extractDeepLinksDebug (Thread[#68,included builds,5,main]) started.
+:app:extractDeepLinksDebug (Thread[#68,included builds,5,main]) started.
+
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+Build cache key for task ':app:extractDeepLinksDebug' is 9283c238a6f00e0a466d7e8ca6d1c055
+Skipping task ':app:extractDeepLinksDebug' as it is up-to-date.
+work action resolve navigation.json (project :app) (Thread[#68,included builds,5,main]) started.
+Resolve mutations for :app:processDebugMainManifest (Thread[#68,included builds,5,main]) started.
+:app:processDebugMainManifest (Thread[#68,included builds,5,main]) started.
+
+> Task :app:processDebugMainManifest UP-TO-DATE
+Build cache key for task ':app:processDebugMainManifest' is 087c67b4800b85799a16c94b492d40ee
+Skipping task ':app:processDebugMainManifest' as it is up-to-date.
+Resolve mutations for :app:processDebugManifest (Thread[#68,included builds,5,main]) started.
+:app:processDebugManifest (Thread[#68,included builds,5,main]) started.
+
+> Task :app:processDebugManifest UP-TO-DATE
+Build cache key for task ':app:processDebugManifest' is 9f1efae0413e95f01cabb6ea1d52ae1e
+Skipping task ':app:processDebugManifest' as it is up-to-date.
+Resolve mutations for :app:processDebugManifestForPackage (Thread[#68,included builds,5,main]) started.
+:app:processDebugManifestForPackage (Thread[#68,included builds,5,main]) started.
+
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+Custom actions are attached to task ':app:processDebugManifestForPackage'.
+Build cache key for task ':app:processDebugManifestForPackage' is fc2a97d58d8f0b065c20b3e474f1f4ed
+Skipping task ':app:processDebugManifestForPackage' as it is up-to-date.
+Resolve mutations for :app:processDebugResources (Thread[#68,included builds,5,main]) started.
+:app:processDebugResources (Thread[#68,included builds,5,main]) started.
+
+> Task :app:processDebugResources UP-TO-DATE
+Build cache key for task ':app:processDebugResources' is 3fe11c77da3dc287ba80211411d43e4f
+Skipping task ':app:processDebugResources' as it is up-to-date.
+Resolve mutations for :app:bundleDebugClassesToRuntimeJar (Thread[#68,included builds,5,main]) started.
+:app:bundleDebugClassesToRuntimeJar (Thread[#68,included builds,5,main]) started.
+
+> Task :app:bundleDebugClassesToRuntimeJar UP-TO-DATE
+Caching disabled for task ':app:bundleDebugClassesToRuntimeJar' because:
+  Caching has been disabled for the task
+Skipping task ':app:bundleDebugClassesToRuntimeJar' as it is up-to-date.
+work action resolve classes.jar (project :app) (Thread[#68,included builds,5,main]) started.
+Resolve mutations for :app:bundleDebugClassesToCompileJar (Thread[#68,included builds,5,main]) started.
+:app:bundleDebugClassesToCompileJar (Thread[#68,included builds,5,main]) started.
+
+> Task :app:bundleDebugClassesToCompileJar UP-TO-DATE
+Caching disabled for task ':app:bundleDebugClassesToCompileJar' because:
+  Caching has been disabled for the task
+Skipping task ':app:bundleDebugClassesToCompileJar' as it is up-to-date.
+work action resolve classes.jar (project :app) (Thread[#68,included builds,5,main]) started.
+Resolve mutations for :app:kspDebugUnitTestKotlin (Thread[#68,included builds,5,main]) started.
+:app:kspDebugUnitTestKotlin (Thread[#68,included builds,5,main]) started.
+
+> Task :app:kspDebugUnitTestKotlin
+Registered task dependencies: app:debugUnitTestCompileClasspath
+Skipping misunderstood TO dep string: androidx.compose.ui:ui-test-manifest
+Skipping misunderstood TO dep string: org.jetbrains.kotlin:kotlin-stdlib
+Skipping misunderstood TO dep string: org.jetbrains.kotlin:kotlin-stdlib
+Skipping misunderstood TO dep string: androidx.compose.ui:ui-tooling
+Skipping misunderstood TO dep string: project :app
+Skipping misunderstood TO dep string: androidx.compose.material:material-icons-core
+Skipping misunderstood TO dep string: androidx.compose.material:material-icons-extended
+Skipping misunderstood TO dep string: androidx.compose.material3:material3
+Skipping misunderstood TO dep string: androidx.compose.ui:ui
+Skipping misunderstood TO dep string: androidx.compose.ui:ui-graphics
+Skipping misunderstood TO dep string: androidx.compose.ui:ui-tooling-preview
+Skipping misunderstood TO dep string: org.jetbrains.kotlin:kotlin-stdlib
+Skipping misunderstood TO dep string: org.jetbrains.kotlin:kotlin-stdlib
+Skipping misunderstood TO dep string: org.jetbrains.kotlin:kotlin-stdlib
+Skipping misunderstood TO dep string: com.google.firebase:firebase-ai
+Skipping misunderstood TO dep string: com.google.firebase:firebase-appcheck-recaptcha
+Skipping misunderstood TO dep string: androidx.compose.ui:ui-test-junit4
+Starting dependency analysis
+Build cache key for task ':app:kspDebugUnitTestKotlin' is 287ba5145ea637aed5e071792b0dbd08
+Task ':app:kspDebugUnitTestKotlin' is not up-to-date because:
+  Value of input property 'kspConfig.logLevel' has changed for task ':app:kspDebugUnitTestKotlin'
+The input changes require a full rebuild for incremental task ':app:kspDebugUnitTestKotlin'.
+i: [ksp] loaded provider(s): [androidx.room.RoomKspProcessor$Provider, com.squareup.moshi.kotlin.codegen.ksp.JsonClassSymbolProcessorProvider]
+Stored cache entry for task ':app:kspDebugUnitTestKotlin' with cache key 287ba5145ea637aed5e071792b0dbd08
+Resolve mutations for :app:preDebugUnitTestBuild (Thread[#68,included builds,5,main]) started.
+:app:preDebugUnitTestBuild (Thread[#68,included builds,5,main]) started.
+
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+Skipping task ':app:preDebugUnitTestBuild' as it has no actions.
+Resolve mutations for :app:compileDebugUnitTestKotlin (Thread[#68,included builds,5,main]) started.
+:app:compileDebugUnitTestKotlin (Thread[#68,included builds,5,main]) started.
+
+> Task :app:compileDebugUnitTestKotlin UP-TO-DATE
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\kotlin', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\java', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\kotlin', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\java', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\kotlin', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\java', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\kotlin', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\java', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\kotlin', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\java', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\kotlin', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\java', not found
+Registered task dependencies: app:kotlinCompilerPluginClasspathDebugUnitTest
+Starting dependency analysis
+Custom actions are attached to task ':app:compileDebugUnitTestKotlin'.
+Build cache key for task ':app:compileDebugUnitTestKotlin' is 4ff18bc8c52f8c9d780d368ae6567926
+Skipping task ':app:compileDebugUnitTestKotlin' as it is up-to-date.
+Resolve mutations for :app:javaPreCompileDebugUnitTest (Thread[#68,included builds,5,main]) started.
+:app:javaPreCompileDebugUnitTest (Thread[#68,included builds,5,main]) started.
+
+> Task :app:javaPreCompileDebugUnitTest UP-TO-DATE
+Build cache key for task ':app:javaPreCompileDebugUnitTest' is 8cb3770b4d8f41c8da98965e2223f981
+Skipping task ':app:javaPreCompileDebugUnitTest' as it is up-to-date.
+Resolve mutations for :app:compileDebugUnitTestJavaWithJavac (Thread[#68,included builds,5,main]) started.
+:app:compileDebugUnitTestJavaWithJavac (Thread[#68,included builds,5,main]) started.
+
+> Task :app:compileDebugUnitTestJavaWithJavac NO-SOURCE
+Skipping task ':app:compileDebugUnitTestJavaWithJavac' as it has no source files and no previous output files.
+Resolve mutations for :app:generateDebugAssets (Thread[#68,included builds,5,main]) started.
+:app:generateDebugAssets (Thread[#68,included builds,5,main]) started.
+
+> Task :app:generateDebugAssets UP-TO-DATE
+Skipping task ':app:generateDebugAssets' as it has no actions.
+Resolve mutations for :app:mergeDebugAssets (Thread[#68,included builds,5,main]) started.
+:app:mergeDebugAssets (Thread[#68,included builds,5,main]) started.
+
+> Task :app:mergeDebugAssets UP-TO-DATE
+Caching disabled for task ':app:mergeDebugAssets' because:
+  Simple merging task
+Skipping task ':app:mergeDebugAssets' as it is up-to-date.
+Resolve mutations for :app:packageDebugUnitTestForUnitTest (Thread[#68,included builds,5,main]) started.
+:app:packageDebugUnitTestForUnitTest (Thread[#68,included builds,5,main]) started.
+
+> Task :app:packageDebugUnitTestForUnitTest UP-TO-DATE
+Caching disabled for task ':app:packageDebugUnitTestForUnitTest' because:
+  Simple merging task
+Skipping task ':app:packageDebugUnitTestForUnitTest' as it is up-to-date.
+Resolve mutations for :app:processDebugUnitTestManifest (Thread[#68,included builds,5,main]) started.
+:app:processDebugUnitTestManifest (Thread[#68,included builds,5,main]) started.
+
+> Task :app:processDebugUnitTestManifest UP-TO-DATE
+Caching disabled for task ':app:processDebugUnitTestManifest' because:
+  Caching has been disabled for the task
+Skipping task ':app:processDebugUnitTestManifest' as it is up-to-date.
+Resolve mutations for :app:generateDebugUnitTestConfig (Thread[#68,included builds,5,main]) started.
+:app:generateDebugUnitTestConfig (Thread[#68,included builds,5,main]) started.
+
+> Task :app:generateDebugUnitTestConfig UP-TO-DATE
+Caching disabled for task ':app:generateDebugUnitTestConfig' because:
+  Caching has been disabled for the task
+Skipping task ':app:generateDebugUnitTestConfig' as it is up-to-date.
+Resolve mutations for :app:processDebugJavaRes (Thread[#68,included builds,5,main]) started.
+:app:processDebugJavaRes (Thread[#68,included builds,5,main]) started.
+
+> Task :app:processDebugJavaRes UP-TO-DATE
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\main\resources', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\debug\resources', not found
+Caching disabled for task ':app:processDebugJavaRes' because:
+  Caching has been disabled for the task
+Skipping task ':app:processDebugJavaRes' as it is up-to-date.
+work action resolve out (project :app) (Thread[#68,included builds,5,main]) started.
+Resolve mutations for :app:processDebugUnitTestJavaRes (Thread[#68,included builds,5,main]) started.
+:app:processDebugUnitTestJavaRes (Thread[#68,included builds,5,main]) started.
+
+> Task :app:processDebugUnitTestJavaRes UP-TO-DATE
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\resources', not found
+Caching disabled for task ':app:processDebugUnitTestJavaRes' because:
+  Caching has been disabled for the task
+Skipping task ':app:processDebugUnitTestJavaRes' as it is up-to-date.
+Resolve mutations for :app:testDebugUnitTest (Thread[#68,included builds,5,main]) started.
+Roborazzi: Set output dir file collection to test task
+Roborazzi: Set output dir C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\roborazzi to test task
+Roborazzi: Set output dir C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\test-results\roborazzi\debug\results to test task
+Roborazzi: Set output file C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\test-results\roborazzi\debug\results-summary.json to test task
+Roborazzi: Set output file C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\reports\roborazzi\debug\index.html to test task
+:app:testDebugUnitTest (Thread[#68,included builds,5,main]) started.
+
+> Task :app:testDebugUnitTest
+Roborazzi: Set output dir file collection to test task
+Custom actions are attached to task ':app:testDebugUnitTest'.
+Caching disabled for task ':app:testDebugUnitTest' because:
+  Gradle does not know how file 'build\reports\tests\testDebugUnitTest\js' was created (output property 'reports.enabledReports.html.outputLocation'). Task output caching requires exclusive access to output paths to guarantee correctness (i.e. multiple tasks are not allowed to produce output in the same location).
+Task ':app:testDebugUnitTest' is not up-to-date because:
+  Task has failed previously.
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\generated\ksp\debugUnitTest\resources', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\generated\ksp\debugUnitTest\classes', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\javac\debugUnitTest\compileDebugUnitTestJavaWithJavac\classes', not found
+Starting process 'Gradle Test Executor 1'. Working directory: C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app Command: C:\Program Files\Android\Android Studio\jbr\bin\java.exe -Djava.awt.headless=true -Djava.library.path=C:\Program Files\Android\Android Studio\jbr\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell;C:\Users\USER\.codex\tmp\arg0\codex-arg00eBFrm;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\libheif\libheif\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\jxrlib\jxrlib\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\poppler\Library\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\override;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files\nodejs\;C:\flutter\bin;C:\Program Files\Git\cmd;C:\Program Files (x86)\cloudflared\;C:\Users\USER\AppData\Local\hermes\node;C:\Users\USER\AppData\Local\hermes\bin;C:\Users\USER\.grok\bin;C:\Users\USER\.kimi-code\bin;C:\Users\USER\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\USER\AppData\Local\Programs\Python\Python313\;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell;C:\Users\USER\AppData\Local\Microsoft\WindowsApps;C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\USER\AppData\Local\GitHubDesktop\bin;C:\Users\USER\AppData\Roaming\npm;C:\Users\USER\Downloads\flutter_windows_3.44.2-stable\flutter\bin;C:\Users\USER\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\USER\AppData\Local\Programs\Ollama;C:\Users\USER\AppData\Local\Programs\Antigravity IDE\bin;C:\Users\USER\.local\bin;C:\Users\USER\AppData\Local\Microsoft\WinGet\Links;C:\Users\USER\AppData\Local\Programs\Cua\cua-driver\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\fallback;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\git\cmd;C:\Users\USER\AppData\Local\OpenAI\Codex\bin\c0252f2c8d5faf9a;C:\Users\USER\AppData\Local\OpenAI\Codex\bin\fd4c151a749f3ab4;.;C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\jniLibs;C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\jniLibs -Dorg.gradle.internal.worker.tmpdir=C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\tmp\testDebugUnitTest\work -Drobolectric.logging=stdout --add-opens=java.base/java.io=ALL-UNNAMED @C:\Users\USER\.gradle\.tmp\gradle-worker-classpath9877658864067016901txt -Xmx2g -Dfile.encoding=UTF-8 -Duser.country=IN -Duser.language=en -Duser.variant -ea worker.org.gradle.process.internal.worker.GradleWorkerMain 'Gradle Test Executor 1'
+Successfully started process 'Gradle Test Executor 1'
+
+Gradle Test Executor 1 started executing tests.
+
+> Task :app:testDebugUnitTest
+UX_TEST_START com.example.ExampleRobolectricTest :: read string from context
+
+ExampleRobolectricTest > read string from context STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    E/FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.provider.flags cannot be found on the device
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+    E/FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    E/DynamiteModule: Invalid GmsCore APK, remote loading disabled.
+
+Gradle Test Executor 1 finished executing tests.
+
+> Task :app:testDebugUnitTest
+UX_TEST_END read string from context SUCCESS
+Starting process 'Gradle Test Executor 2'. Working directory: C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app Command: C:\Program Files\Android\Android Studio\jbr\bin\java.exe -Djava.awt.headless=true -Djava.library.path=C:\Program Files\Android\Android Studio\jbr\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell;C:\Users\USER\.codex\tmp\arg0\codex-arg00eBFrm;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\libheif\libheif\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\jxrlib\jxrlib\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\poppler\Library\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\override;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files\nodejs\;C:\flutter\bin;C:\Program Files\Git\cmd;C:\Program Files (x86)\cloudflared\;C:\Users\USER\AppData\Local\hermes\node;C:\Users\USER\AppData\Local\hermes\bin;C:\Users\USER\.grok\bin;C:\Users\USER\.kimi-code\bin;C:\Users\USER\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\USER\AppData\Local\Programs\Python\Python313\;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell;C:\Users\USER\AppData\Local\Microsoft\WindowsApps;C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\USER\AppData\Local\GitHubDesktop\bin;C:\Users\USER\AppData\Roaming\npm;C:\Users\USER\Downloads\flutter_windows_3.44.2-stable\flutter\bin;C:\Users\USER\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\USER\AppData\Local\Programs\Ollama;C:\Users\USER\AppData\Local\Programs\Antigravity IDE\bin;C:\Users\USER\.local\bin;C:\Users\USER\AppData\Local\Microsoft\WinGet\Links;C:\Users\USER\AppData\Local\Programs\Cua\cua-driver\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\fallback;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\git\cmd;C:\Users\USER\AppData\Local\OpenAI\Codex\bin\c0252f2c8d5faf9a;C:\Users\USER\AppData\Local\OpenAI\Codex\bin\fd4c151a749f3ab4;.;C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\jniLibs;C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\jniLibs -Dorg.gradle.internal.worker.tmpdir=C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\tmp\testDebugUnitTest\work -Drobolectric.logging=stdout --add-opens=java.base/java.io=ALL-UNNAMED @C:\Users\USER\.gradle\.tmp\gradle-worker-classpath6452927844455478114txt -Xmx2g -Dfile.encoding=UTF-8 -Duser.country=IN -Duser.language=en -Duser.variant -ea worker.org.gradle.process.internal.worker.GradleWorkerMain 'Gradle Test Executor 2'
+Successfully started process 'Gradle Test Executor 2'
+
+Gradle Test Executor 2 started executing tests.
+Gradle Test Executor 2 finished executing tests.
+Gradle Test Executor 3 started executing tests.
+
+> Task :app:testDebugUnitTest
+UX_TEST_START com.example.ExampleUnitTest :: addition_isCorrect
+UX_TEST_END addition_isCorrect SUCCESS
+Starting process 'Gradle Test Executor 3'. Working directory: C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app Command: C:\Program Files\Android\Android Studio\jbr\bin\java.exe -Djava.awt.headless=true -Djava.library.path=C:\Program Files\Android\Android Studio\jbr\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell;C:\Users\USER\.codex\tmp\arg0\codex-arg00eBFrm;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\libheif\libheif\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\jxrlib\jxrlib\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\poppler\Library\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\override;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files\nodejs\;C:\flutter\bin;C:\Program Files\Git\cmd;C:\Program Files (x86)\cloudflared\;C:\Users\USER\AppData\Local\hermes\node;C:\Users\USER\AppData\Local\hermes\bin;C:\Users\USER\.grok\bin;C:\Users\USER\.kimi-code\bin;C:\Users\USER\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\USER\AppData\Local\Programs\Python\Python313\;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell;C:\Users\USER\AppData\Local\Microsoft\WindowsApps;C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\USER\AppData\Local\GitHubDesktop\bin;C:\Users\USER\AppData\Roaming\npm;C:\Users\USER\Downloads\flutter_windows_3.44.2-stable\flutter\bin;C:\Users\USER\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\USER\AppData\Local\Programs\Ollama;C:\Users\USER\AppData\Local\Programs\Antigravity IDE\bin;C:\Users\USER\.local\bin;C:\Users\USER\AppData\Local\Microsoft\WinGet\Links;C:\Users\USER\AppData\Local\Programs\Cua\cua-driver\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\fallback;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\git\cmd;C:\Users\USER\AppData\Local\OpenAI\Codex\bin\c0252f2c8d5faf9a;C:\Users\USER\AppData\Local\OpenAI\Codex\bin\fd4c151a749f3ab4;.;C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\jniLibs;C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\jniLibs -Dorg.gradle.internal.worker.tmpdir=C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\tmp\testDebugUnitTest\work -Drobolectric.logging=stdout --add-opens=java.base/java.io=ALL-UNNAMED @C:\Users\USER\.gradle\.tmp\gradle-worker-classpath1157312433856037078txt -Xmx2g -Dfile.encoding=UTF-8 -Duser.country=IN -Duser.language=en -Duser.variant -ea worker.org.gradle.process.internal.worker.GradleWorkerMain 'Gradle Test Executor 3'
+Successfully started process 'Gradle Test Executor 3'
+UX_TEST_START com.example.GreetingScreenshotTest :: compact_home_entries_open_real_photo_and_video_workspaces
+
+GreetingScreenshotTest > compact_home_entries_open_real_photo_and_video_workspaces STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    E/FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.provider.flags cannot be found on the device
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+    E/FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    W/FileTestStorage: Output properties is not supported.
+    I/Tracing: Tracer added: class androidx.test.platform.tracing.AndroidXTracer
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    E/DynamiteModule: Invalid GmsCore APK, remote loading disabled.
+    D/EventInjectionStrategy: Creating injection strategy with input manager.
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    E/DynamiteModule: Invalid GmsCore APK, remote loading disabled.
+    D/LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@384cade7 in: PRE_ON_CREATE
+    V/ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+    W/Ads: Not retrying to fetch app settings
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    W/GoogleApiManager: The service for com.google.android.gms.internal.appset.zzd is not available: ConnectionResult{statusCode=SERVICE_INVALID, resolution=null, message=null, clientMethodKey=null}
+    D/DesktopModeFlags: Toggle override initialized to: OVERRIDE_UNSET
+    D/LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@384cade7 in: CREATED
+    V/ActivityScenario: Update currentActivityStage to CREATED, currentActivity=androidx.activity.ComponentActivity@384cade7
+    D/LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@384cade7 in: STARTED
+    V/ActivityScenario: Update currentActivityStage to STARTED, currentActivity=androidx.activity.ComponentActivity@384cade7
+    D/LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@384cade7 in: RESUMED
+    V/ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=androidx.activity.ComponentActivity@384cade7
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    E/DynamiteModule: Invalid GmsCore APK, remote loading disabled.
+    D/GASS: Clearcut logging disabled
+    I/Ads: This request is sent from a test device.
+    W/GooglePlayServicesUtil: Google Play services is missing.
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    D/zzbcg: File C:\Users\USER\AppData\Local\Temp\robolectric-GreetingScreenshotTest_compact_home_entries_open_real_photo_and_video_workspaces16614596906503139222\com.aistudio.imagecompressor.qvzkw-dataDir\cache\1762298034389.dex not found. No need for deletion
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    D/GASS: Clearcut logging disabled
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    E/DynamiteModule: Invalid GmsCore APK, remote loading disabled.
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    W/Ads: Invoke Firebase method getInstance error.
+    W/Ads: The Google Mobile Ads SDK will not integrate with Firebase. Admob/Firebase integration requires the latest Firebase SDK jar, but Firebase SDK is either missing or out of date
+    W/Ads: Not retrying to fetch app settings
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    E/DynamiteModule: Invalid GmsCore APK, remote loading disabled.
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    I/Ads: This request is sent from a test device.
+    E/DynamiteModule: Invalid GmsCore APK, remote loading disabled.
+    W/Ads: Not retrying to fetch app settings
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    E/DynamiteModule: Invalid GmsCore APK, remote loading disabled.
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    W/WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+    Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+    I/AlphaPicsPerformance: host=robolectric tone_cube_publish{n=1,p50_ms=16.9764,p95_ms=16.9764} counts={} peak_java_bytes=131262248 peak_native_bytes=0
+    W/WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+    Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+    D/LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@384cade7 in: PAUSED
+    V/ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=androidx.activity.ComponentActivity@384cade7
+    D/LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@384cade7 in: STOPPED
+    V/ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=androidx.activity.ComponentActivity@384cade7
+    D/LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@384cade7 in: DESTROYED
+    V/ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+    W/WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$Lambda/0x0000000100c50230@51f5dd3a
+UX_TEST_END compact_home_entries_open_real_photo_and_video_workspaces SUCCESS
+UX_TEST_START com.example.GreetingScreenshotTest :: alphaPics_photo_workflow_screenshots
+
+GreetingScreenshotTest > alphaPics_photo_workflow_screenshots STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+    D/LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@7ff85947 in: PRE_ON_CREATE
+    V/ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+    D/LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@7ff85947 in: CREATED
+    V/ActivityScenario: Update currentActivityStage to CREATED, currentActivity=androidx.activity.ComponentActivity@7ff85947
+    D/LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@7ff85947 in: STARTED
+    V/ActivityScenario: Update currentActivityStage to STARTED, currentActivity=androidx.activity.ComponentActivity@7ff85947
+    D/LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@7ff85947 in: RESUMED
+    V/ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=androidx.activity.ComponentActivity@7ff85947
+    W/WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+    Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+    W/WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+    Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+    W/WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+    Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    E/DynamiteModule: Invalid GmsCore APK, remote loading disabled.
+    I/Ads: This request is sent from a test device.
+    E/DynamiteModule: Invalid GmsCore APK, remote loading disabled.
+    W/Ads: Not retrying to fetch app settings
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    W/WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+    Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+    W/WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+    Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+    D/LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@7ff85947 in: PAUSED
+    V/ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=androidx.activity.ComponentActivity@7ff85947
+    D/LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@7ff85947 in: STOPPED
+    V/ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=androidx.activity.ComponentActivity@7ff85947
+    D/LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@7ff85947 in: DESTROYED
+    V/ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+    W/WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$Lambda/0x0000000100c50230@735b140a
+UX_TEST_END alphaPics_photo_workflow_screenshots SUCCESS
+
+Gradle Test Executor 3 finished executing tests.
+Gradle Test Executor 4 started executing tests.
+
+> Task :app:testDebugUnitTest
+Starting process 'Gradle Test Executor 4'. Working directory: C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app Command: C:\Program Files\Android\Android Studio\jbr\bin\java.exe -Djava.awt.headless=true -Djava.library.path=C:\Program Files\Android\Android Studio\jbr\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell;C:\Users\USER\.codex\tmp\arg0\codex-arg00eBFrm;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\libheif\libheif\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\jxrlib\jxrlib\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\poppler\Library\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\override;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files\nodejs\;C:\flutter\bin;C:\Program Files\Git\cmd;C:\Program Files (x86)\cloudflared\;C:\Users\USER\AppData\Local\hermes\node;C:\Users\USER\AppData\Local\hermes\bin;C:\Users\USER\.grok\bin;C:\Users\USER\.kimi-code\bin;C:\Users\USER\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\USER\AppData\Local\Programs\Python\Python313\;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell;C:\Users\USER\AppData\Local\Microsoft\WindowsApps;C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\USER\AppData\Local\GitHubDesktop\bin;C:\Users\USER\AppData\Roaming\npm;C:\Users\USER\Downloads\flutter_windows_3.44.2-stable\flutter\bin;C:\Users\USER\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\USER\AppData\Local\Programs\Ollama;C:\Users\USER\AppData\Local\Programs\Antigravity IDE\bin;C:\Users\USER\.local\bin;C:\Users\USER\AppData\Local\Microsoft\WinGet\Links;C:\Users\USER\AppData\Local\Programs\Cua\cua-driver\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\fallback;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\git\cmd;C:\Users\USER\AppData\Local\OpenAI\Codex\bin\c0252f2c8d5faf9a;C:\Users\USER\AppData\Local\OpenAI\Codex\bin\fd4c151a749f3ab4;.;C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\jniLibs;C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\jniLibs -Dorg.gradle.internal.worker.tmpdir=C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\tmp\testDebugUnitTest\work -Drobolectric.logging=stdout --add-opens=java.base/java.io=ALL-UNNAMED @C:\Users\USER\.gradle\.tmp\gradle-worker-classpath11461549904143078675txt -Xmx2g -Dfile.encoding=UTF-8 -Duser.country=IN -Duser.language=en -Duser.variant -ea worker.org.gradle.process.internal.worker.GradleWorkerMain 'Gradle Test Executor 4'
+Successfully started process 'Gradle Test Executor 4'
+UX_TEST_START com.example.ads.DailyTokenManagerTest :: newCycleStartsWithThreeTokens
+
+DailyTokenManagerTest > newCycleStartsWithThreeTokens STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    E/FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.provider.flags cannot be found on the device
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+    E/FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    E/DynamiteModule: Invalid GmsCore APK, remote loading disabled.
+UX_TEST_END newCycleStartsWithThreeTokens SUCCESS
+UX_TEST_START com.example.ads.DailyTokenManagerTest :: earnedRewardAddsOneToken
+
+DailyTokenManagerTest > earnedRewardAddsOneToken STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    E/DynamiteModule: Invalid GmsCore APK, remote loading disabled.
+    W/Ads: Not retrying to fetch app settings
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    W/GoogleApiManager: The service for com.google.android.gms.internal.appset.zzd is not available: ConnectionResult{statusCode=SERVICE_INVALID, resolution=null, message=null, clientMethodKey=null}
+UX_TEST_END earnedRewardAddsOneToken SUCCESS
+UX_TEST_START com.example.ads.DailyTokenManagerTest :: fullTwentyFourHourCycleResetsBalanceToThree
+
+DailyTokenManagerTest > fullTwentyFourHourCycleResetsBalanceToThree STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+UX_TEST_END fullTwentyFourHourCycleResetsBalanceToThree SUCCESS
+UX_TEST_START com.example.ads.DailyTokenManagerTest :: successfulCompressionConsumesExactlyOneToken
+
+DailyTokenManagerTest > successfulCompressionConsumesExactlyOneToken STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+UX_TEST_END successfulCompressionConsumesExactlyOneToken SUCCESS
+
+Gradle Test Executor 4 finished executing tests.
+
+> Task :app:testDebugUnitTest
+Starting process 'Gradle Test Executor 5'. Working directory: C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app Command: C:\Program Files\Android\Android Studio\jbr\bin\java.exe -Djava.awt.headless=true -Djava.library.path=C:\Program Files\Android\Android Studio\jbr\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell;C:\Users\USER\.codex\tmp\arg0\codex-arg00eBFrm;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\libheif\libheif\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\jxrlib\jxrlib\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\poppler\Library\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\override;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files\nodejs\;C:\flutter\bin;C:\Program Files\Git\cmd;C:\Program Files (x86)\cloudflared\;C:\Users\USER\AppData\Local\hermes\node;C:\Users\USER\AppData\Local\hermes\bin;C:\Users\USER\.grok\bin;C:\Users\USER\.kimi-code\bin;C:\Users\USER\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\USER\AppData\Local\Programs\Python\Python313\;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell;C:\Users\USER\AppData\Local\Microsoft\WindowsApps;C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\USER\AppData\Local\GitHubDesktop\bin;C:\Users\USER\AppData\Roaming\npm;C:\Users\USER\Downloads\flutter_windows_3.44.2-stable\flutter\bin;C:\Users\USER\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\USER\AppData\Local\Programs\Ollama;C:\Users\USER\AppData\Local\Programs\Antigravity IDE\bin;C:\Users\USER\.local\bin;C:\Users\USER\AppData\Local\Microsoft\WinGet\Links;C:\Users\USER\AppData\Local\Programs\Cua\cua-driver\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\fallback;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\git\cmd;C:\Users\USER\AppData\Local\OpenAI\Codex\bin\c0252f2c8d5faf9a;C:\Users\USER\AppData\Local\OpenAI\Codex\bin\fd4c151a749f3ab4;.;C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\jniLibs;C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\jniLibs -Dorg.gradle.internal.worker.tmpdir=C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\tmp\testDebugUnitTest\work -Drobolectric.logging=stdout --add-opens=java.base/java.io=ALL-UNNAMED @C:\Users\USER\.gradle\.tmp\gradle-worker-classpath5663515866890733056txt -Xmx2g -Dfile.encoding=UTF-8 -Duser.country=IN -Duser.language=en -Duser.variant -ea worker.org.gradle.process.internal.worker.GradleWorkerMain 'Gradle Test Executor 5'
+Successfully started process 'Gradle Test Executor 5'
+
+Gradle Test Executor 5 started executing tests.
+Gradle Test Executor 5 finished executing tests.
+Gradle Test Executor 6 started executing tests.
+
+> Task :app:testDebugUnitTest
+UX_TEST_START com.example.batch.BatchAccountingTest :: rejected larger final value cannot create negative successful savings
+UX_TEST_END rejected larger final value cannot create negative successful savings SUCCESS
+UX_TEST_START com.example.batch.BatchAccountingTest :: zero original total cannot divide by zero
+UX_TEST_END zero original total cannot divide by zero SUCCESS
+UX_TEST_START com.example.batch.BatchAccountingTest :: mixed outcomes keep skipped and failed images at original size
+UX_TEST_END mixed outcomes keep skipped and failed images at original size SUCCESS
+UX_TEST_START com.example.batch.BatchAccountingTest :: target snapshot reaches every planned request
+UX_TEST_END target snapshot reaches every planned request SUCCESS
+UX_TEST_START com.example.batch.BatchAccountingTest :: quality snapshot reaches every planned request
+UX_TEST_END quality snapshot reaches every planned request SUCCESS
+Starting process 'Gradle Test Executor 6'. Working directory: C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app Command: C:\Program Files\Android\Android Studio\jbr\bin\java.exe -Djava.awt.headless=true -Djava.library.path=C:\Program Files\Android\Android Studio\jbr\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell;C:\Users\USER\.codex\tmp\arg0\codex-arg00eBFrm;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\libheif\libheif\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\jxrlib\jxrlib\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\poppler\Library\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\override;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files\nodejs\;C:\flutter\bin;C:\Program Files\Git\cmd;C:\Program Files (x86)\cloudflared\;C:\Users\USER\AppData\Local\hermes\node;C:\Users\USER\AppData\Local\hermes\bin;C:\Users\USER\.grok\bin;C:\Users\USER\.kimi-code\bin;C:\Users\USER\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\USER\AppData\Local\Programs\Python\Python313\;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell;C:\Users\USER\AppData\Local\Microsoft\WindowsApps;C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\USER\AppData\Local\GitHubDesktop\bin;C:\Users\USER\AppData\Roaming\npm;C:\Users\USER\Downloads\flutter_windows_3.44.2-stable\flutter\bin;C:\Users\USER\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\USER\AppData\Local\Programs\Ollama;C:\Users\USER\AppData\Local\Programs\Antigravity IDE\bin;C:\Users\USER\.local\bin;C:\Users\USER\AppData\Local\Microsoft\WinGet\Links;C:\Users\USER\AppData\Local\Programs\Cua\cua-driver\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\fallback;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\git\cmd;C:\Users\USER\AppData\Local\OpenAI\Codex\bin\c0252f2c8d5faf9a;C:\Users\USER\AppData\Local\OpenAI\Codex\bin\fd4c151a749f3ab4;.;C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\jniLibs;C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\jniLibs -Dorg.gradle.internal.worker.tmpdir=C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\tmp\testDebugUnitTest\work -Drobolectric.logging=stdout --add-opens=java.base/java.io=ALL-UNNAMED @C:\Users\USER\.gradle\.tmp\gradle-worker-classpath16307109131016869219txt -Xmx2g -Dfile.encoding=UTF-8 -Duser.country=IN -Duser.language=en -Duser.variant -ea worker.org.gradle.process.internal.worker.GradleWorkerMain 'Gradle Test Executor 6'
+Successfully started process 'Gradle Test Executor 6'
+UX_TEST_START com.example.batchstudio.BatchStudioEngineTest :: people only solid background replacement preserves foreground and replaces outside mask
+
+BatchStudioEngineTest > people only solid background replacement preserves foreground and replaces outside mask STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    E/FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.provider.flags cannot be found on the device
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+    E/FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    E/DynamiteModule: Invalid GmsCore APK, remote loading disabled.
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    E/DynamiteModule: Invalid GmsCore APK, remote loading disabled.
+    W/Ads: Not retrying to fetch app settings
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    W/GoogleApiManager: The service for com.google.android.gms.internal.appset.zzd is not available: ConnectionResult{statusCode=SERVICE_INVALID, resolution=null, message=null, clientMethodKey=null}
+UX_TEST_END people only solid background replacement preserves foreground and replaces outside mask SUCCESS
+UX_TEST_START com.example.batchstudio.BatchStudioEngineTest :: combined resize padding preset and watermark saves readable output
+
+BatchStudioEngineTest > combined resize padding preset and watermark saves readable output STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+UX_TEST_END combined resize padding preset and watermark saves readable output SUCCESS
+UX_TEST_START com.example.batchstudio.BatchStudioEngineTest :: product crop canvas padding and text save deterministic original source output
+
+BatchStudioEngineTest > product crop canvas padding and text save deterministic original source output STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+UX_TEST_END product crop canvas padding and text save deterministic original source output SUCCESS
+UX_TEST_START com.example.batchstudio.BatchStudioEngineTest :: logo layer is rendered at the selected placement
+
+BatchStudioEngineTest > logo layer is rendered at the selected placement STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+UX_TEST_END logo layer is rendered at the selected placement SUCCESS
+
+Gradle Test Executor 6 finished executing tests.
+Gradle Test Executor 7 started executing tests.
+Gradle Test Executor 7 finished executing tests.
+
+> Task :app:testDebugUnitTest
+Starting process 'Gradle Test Executor 7'. Working directory: C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app Command: C:\Program Files\Android\Android Studio\jbr\bin\java.exe -Djava.awt.headless=true -Djava.library.path=C:\Program Files\Android\Android Studio\jbr\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell;C:\Users\USER\.codex\tmp\arg0\codex-arg00eBFrm;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\libheif\libheif\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\jxrlib\jxrlib\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\poppler\Library\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\override;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files\nodejs\;C:\flutter\bin;C:\Program Files\Git\cmd;C:\Program Files (x86)\cloudflared\;C:\Users\USER\AppData\Local\hermes\node;C:\Users\USER\AppData\Local\hermes\bin;C:\Users\USER\.grok\bin;C:\Users\USER\.kimi-code\bin;C:\Users\USER\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\USER\AppData\Local\Programs\Python\Python313\;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell;C:\Users\USER\AppData\Local\Microsoft\WindowsApps;C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\USER\AppData\Local\GitHubDesktop\bin;C:\Users\USER\AppData\Roaming\npm;C:\Users\USER\Downloads\flutter_windows_3.44.2-stable\flutter\bin;C:\Users\USER\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\USER\AppData\Local\Programs\Ollama;C:\Users\USER\AppData\Local\Programs\Antigravity IDE\bin;C:\Users\USER\.local\bin;C:\Users\USER\AppData\Local\Microsoft\WinGet\Links;C:\Users\USER\AppData\Local\Programs\Cua\cua-driver\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\fallback;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\git\cmd;C:\Users\USER\AppData\Local\OpenAI\Codex\bin\c0252f2c8d5faf9a;C:\Users\USER\AppData\Local\OpenAI\Codex\bin\fd4c151a749f3ab4;.;C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\jniLibs;C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\jniLibs -Dorg.gradle.internal.worker.tmpdir=C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\tmp\testDebugUnitTest\work -Drobolectric.logging=stdout --add-opens=java.base/java.io=ALL-UNNAMED @C:\Users\USER\.gradle\.tmp\gradle-worker-classpath18265046961321274601txt -Xmx2g -Dfile.encoding=UTF-8 -Duser.country=IN -Duser.language=en -Duser.variant -ea worker.org.gradle.process.internal.worker.GradleWorkerMain 'Gradle Test Executor 7'
+Successfully started process 'Gradle Test Executor 7'
+UX_TEST_START com.example.batchstudio.BatchStudioModelTest :: percentage and padding resolve deterministic dimensions
+UX_TEST_END percentage and padding resolve deterministic dimensions SUCCESS
+UX_TEST_START com.example.batchstudio.BatchStudioModelTest :: exact dimensions can intentionally use a free ratio
+UX_TEST_END exact dimensions can intentionally use a free ratio SUCCESS
+UX_TEST_START com.example.batchstudio.BatchStudioModelTest :: same box preserves landscape and portrait aspect ratios
+UX_TEST_END same box preserves landscape and portrait aspect ratios SUCCESS
+UX_TEST_START com.example.batchstudio.BatchStudioModelTest :: unsafe padded output fails before processing
+UX_TEST_END unsafe padded output fails before processing SUCCESS
+UX_TEST_START com.example.batchstudio.BatchStudioModelTest :: keep type resolves supported formats and falls back honestly to JPEG
+UX_TEST_END keep type resolves supported formats and falls back honestly to JPEG SUCCESS
+UX_TEST_START com.example.batchstudio.BatchStudioModelTest :: product crop and canvas ratios resolve without stretching content
+UX_TEST_END product crop and canvas ratios resolve without stretching content SUCCESS
+UX_TEST_START com.example.batchstudio.BatchStudioModelTest :: product settings sanitize people edge and independent text controls
+UX_TEST_END product settings sanitize people edge and independent text controls SUCCESS
+Starting process 'Gradle Test Executor 8'. Working directory: C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app Command: C:\Program Files\Android\Android Studio\jbr\bin\java.exe -Djava.awt.headless=true -Djava.library.path=C:\Program Files\Android\Android Studio\jbr\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell;C:\Users\USER\.codex\tmp\arg0\codex-arg00eBFrm;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\libheif\libheif\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\jxrlib\jxrlib\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\poppler\Library\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\override;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files\nodejs\;C:\flutter\bin;C:\Program Files\Git\cmd;C:\Program Files (x86)\cloudflared\;C:\Users\USER\AppData\Local\hermes\node;C:\Users\USER\AppData\Local\hermes\bin;C:\Users\USER\.grok\bin;C:\Users\USER\.kimi-code\bin;C:\Users\USER\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\USER\AppData\Local\Programs\Python\Python313\;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell;C:\Users\USER\AppData\Local\Microsoft\WindowsApps;C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\USER\AppData\Local\GitHubDesktop\bin;C:\Users\USER\AppData\Roaming\npm;C:\Users\USER\Downloads\flutter_windows_3.44.2-stable\flutter\bin;C:\Users\USER\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\USER\AppData\Local\Programs\Ollama;C:\Users\USER\AppData\Local\Programs\Antigravity IDE\bin;C:\Users\USER\.local\bin;C:\Users\USER\AppData\Local\Microsoft\WinGet\Links;C:\Users\USER\AppData\Local\Programs\Cua\cua-driver\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\fallback;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\git\cmd;C:\Users\USER\AppData\Local\OpenAI\Codex\bin\c0252f2c8d5faf9a;C:\Users\USER\AppData\Local\OpenAI\Codex\bin\fd4c151a749f3ab4;.;C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\jniLibs;C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\jniLibs -Dorg.gradle.internal.worker.tmpdir=C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\tmp\testDebugUnitTest\work -Drobolectric.logging=stdout --add-opens=java.base/java.io=ALL-UNNAMED @C:\Users\USER\.gradle\.tmp\gradle-worker-classpath11024916491978750232txt -Xmx2g -Dfile.encoding=UTF-8 -Duser.country=IN -Duser.language=en -Duser.variant -ea worker.org.gradle.process.internal.worker.GradleWorkerMain 'Gradle Test Executor 8'
+Successfully started process 'Gradle Test Executor 8'
+
+Gradle Test Executor 8 started executing tests.
+
+> Task :app:testDebugUnitTest
+UX_TEST_START com.example.batchstudio.BatchStudioRunnerTest :: runner exposes per item processing states
+
+BatchStudioRunnerTest > runner exposes per item processing states STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    E/FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.provider.flags cannot be found on the device
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+    E/FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    E/DynamiteModule: Invalid GmsCore APK, remote loading disabled.
+UX_TEST_END runner exposes per item processing states SUCCESS
+UX_TEST_START com.example.batchstudio.BatchStudioRunnerTest :: one failed item does not prevent later items from succeeding
+
+BatchStudioRunnerTest > one failed item does not prevent later items from succeeding STANDARD_OUT
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    E/DynamiteModule: Invalid GmsCore APK, remote loading disabled.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+UX_TEST_END one failed item does not prevent later items from succeeding SUCCESS
+
+Gradle Test Executor 8 finished executing tests.
+Gradle Test Executor 9 started executing tests.
+
+> Task :app:testDebugUnitTest
+Starting process 'Gradle Test Executor 9'. Working directory: C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app Command: C:\Program Files\Android\Android Studio\jbr\bin\java.exe -Djava.awt.headless=true -Djava.library.path=C:\Program Files\Android\Android Studio\jbr\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell;C:\Users\USER\.codex\tmp\arg0\codex-arg00eBFrm;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\libheif\libheif\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\jxrlib\jxrlib\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\poppler\Library\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\override;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files\nodejs\;C:\flutter\bin;C:\Program Files\Git\cmd;C:\Program Files (x86)\cloudflared\;C:\Users\USER\AppData\Local\hermes\node;C:\Users\USER\AppData\Local\hermes\bin;C:\Users\USER\.grok\bin;C:\Users\USER\.kimi-code\bin;C:\Users\USER\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\USER\AppData\Local\Programs\Python\Python313\;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell;C:\Users\USER\AppData\Local\Microsoft\WindowsApps;C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\USER\AppData\Local\GitHubDesktop\bin;C:\Users\USER\AppData\Roaming\npm;C:\Users\USER\Downloads\flutter_windows_3.44.2-stable\flutter\bin;C:\Users\USER\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\USER\AppData\Local\Programs\Ollama;C:\Users\USER\AppData\Local\Programs\Antigravity IDE\bin;C:\Users\USER\.local\bin;C:\Users\USER\AppData\Local\Microsoft\WinGet\Links;C:\Users\USER\AppData\Local\Programs\Cua\cua-driver\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\fallback;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\git\cmd;C:\Users\USER\AppData\Local\OpenAI\Codex\bin\c0252f2c8d5faf9a;C:\Users\USER\AppData\Local\OpenAI\Codex\bin\fd4c151a749f3ab4;.;C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\jniLibs;C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\jniLibs -Dorg.gradle.internal.worker.tmpdir=C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\tmp\testDebugUnitTest\work -Drobolectric.logging=stdout --add-opens=java.base/java.io=ALL-UNNAMED @C:\Users\USER\.gradle\.tmp\gradle-worker-classpath10594108956760966967txt -Xmx2g -Dfile.encoding=UTF-8 -Duser.country=IN -Duser.language=en -Duser.variant -ea worker.org.gradle.process.internal.worker.GradleWorkerMain 'Gradle Test Executor 9'
+Successfully started process 'Gradle Test Executor 9'
+UX_TEST_START com.example.collage.CollageEngineTest :: spacing rounded corners border and gradient expose real background pixels
+
+CollageEngineTest > spacing rounded corners border and gradient expose real background pixels STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    E/FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.provider.flags cannot be found on the device
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+    E/FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    E/DynamiteModule: Invalid GmsCore APK, remote loading disabled.
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    E/DynamiteModule: Invalid GmsCore APK, remote loading disabled.
+UX_TEST_END spacing rounded corners border and gradient expose real background pixels SUCCESS
+UX_TEST_START com.example.collage.CollageEngineTest :: two split composites exact sources without stretching or network work
+
+CollageEngineTest > two split composites exact sources without stretching or network work STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    W/GoogleApiManager: The service for com.google.android.gms.internal.appset.zzd is not available: ConnectionResult{statusCode=SERVICE_INVALID, resolution=null, message=null, clientMethodKey=null}
+UX_TEST_END two split composites exact sources without stretching or network work SUCCESS
+UX_TEST_START com.example.collage.CollageEngineTest :: render checkpoints and progress complete for six photo grid
+
+CollageEngineTest > render checkpoints and progress complete for six photo grid STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+UX_TEST_END render checkpoints and progress complete for six photo grid SUCCESS
+UX_TEST_START com.example.collage.CollageEngineTest :: freestyle uses movable frames and renders safe built in stickers
+
+CollageEngineTest > freestyle uses movable frames and renders safe built in stickers STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+UX_TEST_END freestyle uses movable frames and renders safe built in stickers SUCCESS
+
+Gradle Test Executor 9 finished executing tests.
+Gradle Test Executor 10 started executing tests.
+
+> Task :app:testDebugUnitTest
+Starting process 'Gradle Test Executor 10'. Working directory: C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app Command: C:\Program Files\Android\Android Studio\jbr\bin\java.exe -Djava.awt.headless=true -Djava.library.path=C:\Program Files\Android\Android Studio\jbr\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell;C:\Users\USER\.codex\tmp\arg0\codex-arg00eBFrm;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\libheif\libheif\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\jxrlib\jxrlib\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\poppler\Library\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\override;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files\nodejs\;C:\flutter\bin;C:\Program Files\Git\cmd;C:\Program Files (x86)\cloudflared\;C:\Users\USER\AppData\Local\hermes\node;C:\Users\USER\AppData\Local\hermes\bin;C:\Users\USER\.grok\bin;C:\Users\USER\.kimi-code\bin;C:\Users\USER\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\USER\AppData\Local\Programs\Python\Python313\;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell;C:\Users\USER\AppData\Local\Microsoft\WindowsApps;C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\USER\AppData\Local\GitHubDesktop\bin;C:\Users\USER\AppData\Roaming\npm;C:\Users\USER\Downloads\flutter_windows_3.44.2-stable\flutter\bin;C:\Users\USER\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\USER\AppData\Local\Programs\Ollama;C:\Users\USER\AppData\Local\Programs\Antigravity IDE\bin;C:\Users\USER\.local\bin;C:\Users\USER\AppData\Local\Microsoft\WinGet\Links;C:\Users\USER\AppData\Local\Programs\Cua\cua-driver\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\fallback;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\git\cmd;C:\Users\USER\AppData\Local\OpenAI\Codex\bin\c0252f2c8d5faf9a;C:\Users\USER\AppData\Local\OpenAI\Codex\bin\fd4c151a749f3ab4;.;C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\jniLibs;C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\jniLibs -Dorg.gradle.internal.worker.tmpdir=C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\tmp\testDebugUnitTest\work -Drobolectric.logging=stdout --add-opens=java.base/java.io=ALL-UNNAMED @C:\Users\USER\.gradle\.tmp\gradle-worker-classpath13980104672356618763txt -Xmx2g -Dfile.encoding=UTF-8 -Duser.country=IN -Duser.language=en -Duser.variant -ea worker.org.gradle.process.internal.worker.GradleWorkerMain 'Gradle Test Executor 10'
+Successfully started process 'Gradle Test Executor 10'
+UX_TEST_START com.example.collage.CollageExportManagerTest :: export rejects a layout with missing photos before decoding
+
+CollageExportManagerTest > export rejects a layout with missing photos before decoding STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    E/FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.provider.flags cannot be found on the device
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+    E/FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    E/DynamiteModule: Invalid GmsCore APK, remote loading disabled.
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    E/DynamiteModule: Invalid GmsCore APK, remote loading disabled.
+UX_TEST_END export rejects a layout with missing photos before decoding SUCCESS
+UX_TEST_START com.example.collage.CollageExportManagerTest :: export decodes composites encodes and reads back a high resolution collage
+
+CollageExportManagerTest > export decodes composites encodes and reads back a high resolution collage STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    W/GoogleApiManager: The service for com.google.android.gms.internal.appset.zzd is not available: ConnectionResult{statusCode=SERVICE_INVALID, resolution=null, message=null, clientMethodKey=null}
+UX_TEST_END export decodes composites encodes and reads back a high resolution collage SUCCESS
+UX_TEST_START com.example.collage.CollageExportManagerTest :: export rejects fewer than two photos before decoding
+
+CollageExportManagerTest > export rejects fewer than two photos before decoding STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+UX_TEST_END export rejects fewer than two photos before decoding SUCCESS
+
+Gradle Test Executor 10 finished executing tests.
+Gradle Test Executor 11 started executing tests.
+Gradle Test Executor 11 finished executing tests.
+
+> Task :app:testDebugUnitTest
+Starting process 'Gradle Test Executor 11'. Working directory: C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app Command: C:\Program Files\Android\Android Studio\jbr\bin\java.exe -Djava.awt.headless=true -Djava.library.path=C:\Program Files\Android\Android Studio\jbr\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell;C:\Users\USER\.codex\tmp\arg0\codex-arg00eBFrm;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\libheif\libheif\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\jxrlib\jxrlib\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\poppler\Library\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\override;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files\nodejs\;C:\flutter\bin;C:\Program Files\Git\cmd;C:\Program Files (x86)\cloudflared\;C:\Users\USER\AppData\Local\hermes\node;C:\Users\USER\AppData\Local\hermes\bin;C:\Users\USER\.grok\bin;C:\Users\USER\.kimi-code\bin;C:\Users\USER\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\USER\AppData\Local\Programs\Python\Python313\;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell;C:\Users\USER\AppData\Local\Microsoft\WindowsApps;C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\USER\AppData\Local\GitHubDesktop\bin;C:\Users\USER\AppData\Roaming\npm;C:\Users\USER\Downloads\flutter_windows_3.44.2-stable\flutter\bin;C:\Users\USER\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\USER\AppData\Local\Programs\Ollama;C:\Users\USER\AppData\Local\Programs\Antigravity IDE\bin;C:\Users\USER\.local\bin;C:\Users\USER\AppData\Local\Microsoft\WinGet\Links;C:\Users\USER\AppData\Local\Programs\Cua\cua-driver\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\fallback;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\git\cmd;C:\Users\USER\AppData\Local\OpenAI\Codex\bin\c0252f2c8d5faf9a;C:\Users\USER\AppData\Local\OpenAI\Codex\bin\fd4c151a749f3ab4;.;C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\jniLibs;C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\jniLibs -Dorg.gradle.internal.worker.tmpdir=C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\tmp\testDebugUnitTest\work -Drobolectric.logging=stdout --add-opens=java.base/java.io=ALL-UNNAMED @C:\Users\USER\.gradle\.tmp\gradle-worker-classpath6964083892773733773txt -Xmx2g -Dfile.encoding=UTF-8 -Duser.country=IN -Duser.language=en -Duser.variant -ea worker.org.gradle.process.internal.worker.GradleWorkerMain 'Gradle Test Executor 11'
+Successfully started process 'Gradle Test Executor 11'
+UX_TEST_START com.example.collage.CollageModelTest :: photo state is bounded and supports transform swap
+UX_TEST_END photo state is bounded and supports transform swap SUCCESS
+UX_TEST_START com.example.collage.CollageModelTest :: freestyle frames remain inside canvas while moving and scaling
+UX_TEST_END freestyle frames remain inside canvas while moving and scaling SUCCESS
+UX_TEST_START com.example.collage.CollageModelTest :: catalog accounts for two through six photo grids and freestyle
+UX_TEST_END catalog accounts for two through six photo grids and freestyle SUCCESS
+UX_TEST_START com.example.collage.CollageModelTest :: social collage aspects produce exact bounded dimensions
+UX_TEST_END social collage aspects produce exact bounded dimensions SUCCESS
+Starting process 'Gradle Test Executor 12'. Working directory: C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app Command: C:\Program Files\Android\Android Studio\jbr\bin\java.exe -Djava.awt.headless=true -Djava.library.path=C:\Program Files\Android\Android Studio\jbr\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell;C:\Users\USER\.codex\tmp\arg0\codex-arg00eBFrm;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\libheif\libheif\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\jxrlib\jxrlib\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\poppler\Library\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\override;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files\nodejs\;C:\flutter\bin;C:\Program Files\Git\cmd;C:\Program Files (x86)\cloudflared\;C:\Users\USER\AppData\Local\hermes\node;C:\Users\USER\AppData\Local\hermes\bin;C:\Users\USER\.grok\bin;C:\Users\USER\.kimi-code\bin;C:\Users\USER\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\USER\AppData\Local\Programs\Python\Python313\;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell;C:\Users\USER\AppData\Local\Microsoft\WindowsApps;C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\USER\AppData\Local\GitHubDesktop\bin;C:\Users\USER\AppData\Roaming\npm;C:\Users\USER\Downloads\flutter_windows_3.44.2-stable\flutter\bin;C:\Users\USER\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\USER\AppData\Local\Programs\Ollama;C:\Users\USER\AppData\Local\Programs\Antigravity IDE\bin;C:\Users\USER\.local\bin;C:\Users\USER\AppData\Local\Microsoft\WinGet\Links;C:\Users\USER\AppData\Local\Programs\Cua\cua-driver\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\fallback;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\git\cmd;C:\Users\USER\AppData\Local\OpenAI\Codex\bin\c0252f2c8d5faf9a;C:\Users\USER\AppData\Local\OpenAI\Codex\bin\fd4c151a749f3ab4;.;C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\jniLibs;C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\jniLibs -Dorg.gradle.internal.worker.tmpdir=C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\tmp\testDebugUnitTest\work -Drobolectric.logging=stdout --add-opens=java.base/java.io=ALL-UNNAMED @C:\Users\USER\.gradle\.tmp\gradle-worker-classpath13382538645399271418txt -Xmx2g -Dfile.encoding=UTF-8 -Duser.country=IN -Duser.language=en -Duser.variant -ea worker.org.gradle.process.internal.worker.GradleWorkerMain 'Gradle Test Executor 12'
+Successfully started process 'Gradle Test Executor 12'
+
+Gradle Test Executor 12 started executing tests.
+Gradle Test Executor 12 finished executing tests.
+
+> Task :app:testDebugUnitTest
+UX_TEST_START com.example.compression.CompressionPolicyTest :: candidate larger than original is rejected
+UX_TEST_END candidate larger than original is rejected SUCCESS
+UX_TEST_START com.example.compression.CompressionPolicyTest :: original already below target is detected before encoding
+UX_TEST_END original already below target is detected before encoding SUCCESS
+UX_TEST_START com.example.compression.CompressionPolicyTest :: unreachable target returns smallest evaluated attempt honestly
+UX_TEST_END unreachable target returns smallest evaluated attempt honestly SUCCESS
+UX_TEST_START com.example.compression.CompressionPolicyTest :: highest quality evaluated candidate satisfying target wins despite non monotonic sizes
+UX_TEST_END highest quality evaluated candidate satisfying target wins despite non monotonic sizes SUCCESS
+UX_TEST_START com.example.compression.CompressionPolicyTest :: insignificant saving is rejected
+UX_TEST_END insignificant saving is rejected SUCCESS
+UX_TEST_START com.example.compression.CompressionPolicyTest :: candidate equal to original is rejected
+UX_TEST_END candidate equal to original is rejected SUCCESS
+UX_TEST_START com.example.compression.CompressionPolicyTest :: meaningful smaller candidate is accepted
+UX_TEST_END meaningful smaller candidate is accepted SUCCESS
+Starting process 'Gradle Test Executor 13'. Working directory: C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app Command: C:\Program Files\Android\Android Studio\jbr\bin\java.exe -Djava.awt.headless=true -Djava.library.path=C:\Program Files\Android\Android Studio\jbr\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell;C:\Users\USER\.codex\tmp\arg0\codex-arg00eBFrm;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\libheif\libheif\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\jxrlib\jxrlib\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\poppler\Library\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\override;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files\nodejs\;C:\flutter\bin;C:\Program Files\Git\cmd;C:\Program Files (x86)\cloudflared\;C:\Users\USER\AppData\Local\hermes\node;C:\Users\USER\AppData\Local\hermes\bin;C:\Users\USER\.grok\bin;C:\Users\USER\.kimi-code\bin;C:\Users\USER\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\USER\AppData\Local\Programs\Python\Python313\;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell;C:\Users\USER\AppData\Local\Microsoft\WindowsApps;C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\USER\AppData\Local\GitHubDesktop\bin;C:\Users\USER\AppData\Roaming\npm;C:\Users\USER\Downloads\flutter_windows_3.44.2-stable\flutter\bin;C:\Users\USER\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\USER\AppData\Local\Programs\Ollama;C:\Users\USER\AppData\Local\Programs\Antigravity IDE\bin;C:\Users\USER\.local\bin;C:\Users\USER\AppData\Local\Microsoft\WinGet\Links;C:\Users\USER\AppData\Local\Programs\Cua\cua-driver\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\fallback;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\git\cmd;C:\Users\USER\AppData\Local\OpenAI\Codex\bin\c0252f2c8d5faf9a;C:\Users\USER\AppData\Local\OpenAI\Codex\bin\fd4c151a749f3ab4;.;C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\jniLibs;C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\jniLibs -Dorg.gradle.internal.worker.tmpdir=C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\tmp\testDebugUnitTest\work -Drobolectric.logging=stdout --add-opens=java.base/java.io=ALL-UNNAMED @C:\Users\USER\.gradle\.tmp\gradle-worker-classpath8791253339682883221txt -Xmx2g -Dfile.encoding=UTF-8 -Duser.country=IN -Duser.language=en -Duser.variant -ea worker.org.gradle.process.internal.worker.GradleWorkerMain 'Gradle Test Executor 13'
+Successfully started process 'Gradle Test Executor 13'
+
+Gradle Test Executor 13 started executing tests.
+Gradle Test Executor 13 finished executing tests.
+Gradle Test Executor 14 started executing tests.
+
+> Task :app:testDebugUnitTest
+UX_TEST_START com.example.compression.CompressionSettingsTest :: empty target is invalid for processing
+UX_TEST_END empty target is invalid for processing SUCCESS
+UX_TEST_START com.example.compression.CompressionSettingsTest :: unknown stored mode safely maps to supported default
+UX_TEST_END unknown stored mode safely maps to supported default SUCCESS
+UX_TEST_START com.example.compression.CompressionSettingsTest :: slider preserves continuous position while synchronizing text
+UX_TEST_END slider preserves continuous position while synchronizing text SUCCESS
+UX_TEST_START com.example.compression.CompressionSettingsTest :: non digits are removed without inserting a value
+UX_TEST_END non digits are removed without inserting a value SUCCESS
+UX_TEST_START com.example.compression.CompressionSettingsTest :: target input starts empty without a zero
+UX_TEST_END target input starts empty without a zero SUCCESS
+UX_TEST_START com.example.compression.CompressionSettingsTest :: out of range values clamp at commit
+UX_TEST_END out of range values clamp at commit SUCCESS
+UX_TEST_START com.example.compression.CompressionSettingsTest :: common target values remain exact
+UX_TEST_END common target values remain exact SUCCESS
+UX_TEST_START com.example.compression.CompressionSettingsTest :: quality snapshot rounds display value only at processing
+UX_TEST_END quality snapshot rounds display value only at processing SUCCESS
+UX_TEST_START com.example.compression.CompressionSettingsTest :: leading zero is normalized only when committed
+UX_TEST_END leading zero is normalized only when committed SUCCESS
+UX_TEST_START com.example.compression.CompressionSettingsTest :: preset synchronizes text committed value and slider
+UX_TEST_END preset synchronizes text committed value and slider SUCCESS
+Starting process 'Gradle Test Executor 14'. Working directory: C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app Command: C:\Program Files\Android\Android Studio\jbr\bin\java.exe -Djava.awt.headless=true -Djava.library.path=C:\Program Files\Android\Android Studio\jbr\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell;C:\Users\USER\.codex\tmp\arg0\codex-arg00eBFrm;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\libheif\libheif\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\jxrlib\jxrlib\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\poppler\Library\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\override;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files\nodejs\;C:\flutter\bin;C:\Program Files\Git\cmd;C:\Program Files (x86)\cloudflared\;C:\Users\USER\AppData\Local\hermes\node;C:\Users\USER\AppData\Local\hermes\bin;C:\Users\USER\.grok\bin;C:\Users\USER\.kimi-code\bin;C:\Users\USER\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\USER\AppData\Local\Programs\Python\Python313\;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell;C:\Users\USER\AppData\Local\Microsoft\WindowsApps;C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\USER\AppData\Local\GitHubDesktop\bin;C:\Users\USER\AppData\Roaming\npm;C:\Users\USER\Downloads\flutter_windows_3.44.2-stable\flutter\bin;C:\Users\USER\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\USER\AppData\Local\Programs\Ollama;C:\Users\USER\AppData\Local\Programs\Antigravity IDE\bin;C:\Users\USER\.local\bin;C:\Users\USER\AppData\Local\Microsoft\WinGet\Links;C:\Users\USER\AppData\Local\Programs\Cua\cua-driver\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\fallback;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\git\cmd;C:\Users\USER\AppData\Local\OpenAI\Codex\bin\c0252f2c8d5faf9a;C:\Users\USER\AppData\Local\OpenAI\Codex\bin\fd4c151a749f3ab4;.;C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\jniLibs;C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\jniLibs -Dorg.gradle.internal.worker.tmpdir=C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\tmp\testDebugUnitTest\work -Drobolectric.logging=stdout --add-opens=java.base/java.io=ALL-UNNAMED @C:\Users\USER\.gradle\.tmp\gradle-worker-classpath88321741477815908txt -Xmx2g -Dfile.encoding=UTF-8 -Duser.country=IN -Duser.language=en -Duser.variant -ea worker.org.gradle.process.internal.worker.GradleWorkerMain 'Gradle Test Executor 14'
+Successfully started process 'Gradle Test Executor 14'
+UX_TEST_START com.example.editor.EditorBackgroundEngineTest :: raw mask scales to output and custom replacement is center cropped
+
+EditorBackgroundEngineTest > raw mask scales to output and custom replacement is center cropped STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    E/FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.provider.flags cannot be found on the device
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+    E/FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    E/DynamiteModule: Invalid GmsCore APK, remote loading disabled.
+UX_TEST_END raw mask scales to output and custom replacement is center cropped SUCCESS
+UX_TEST_START com.example.editor.EditorBackgroundEngineTest :: solid replacement uses the real confidence edge
+
+EditorBackgroundEngineTest > solid replacement uses the real confidence edge STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+UX_TEST_END solid replacement uses the real confidence edge SUCCESS
+UX_TEST_START com.example.editor.EditorBackgroundEngineTest :: background model bounds refinement and keeps Original neutral
+
+EditorBackgroundEngineTest > background model bounds refinement and keeps Original neutral STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    E/DynamiteModule: Invalid GmsCore APK, remote loading disabled.
+    W/OverlayConfig: partition_order.xml does not exist.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    W/GoogleApiManager: The service for com.google.android.gms.internal.appset.zzd is not available: ConnectionResult{statusCode=SERVICE_INVALID, resolution=null, message=null, clientMethodKey=null}
+UX_TEST_END background model bounds refinement and keeps Original neutral SUCCESS
+UX_TEST_START com.example.editor.EditorBackgroundEngineTest :: person mask rejects invalid storage and reports bounded coverage
+
+EditorBackgroundEngineTest > person mask rejects invalid storage and reports bounded coverage STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+UX_TEST_END person mask rejects invalid storage and reports bounded coverage SUCCESS
+UX_TEST_START com.example.editor.EditorBackgroundEngineTest :: transparent composition preserves foreground alpha and clears background
+
+EditorBackgroundEngineTest > transparent composition preserves foreground alpha and clears background STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+UX_TEST_END transparent composition preserves foreground alpha and clears background SUCCESS
+
+Gradle Test Executor 14 finished executing tests.
+Gradle Test Executor 15 started executing tests.
+
+> Task :app:testDebugUnitTest
+Starting process 'Gradle Test Executor 15'. Working directory: C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app Command: C:\Program Files\Android\Android Studio\jbr\bin\java.exe -Djava.awt.headless=true -Djava.library.path=C:\Program Files\Android\Android Studio\jbr\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell;C:\Users\USER\.codex\tmp\arg0\codex-arg00eBFrm;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\libheif\libheif\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\jxrlib\jxrlib\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\poppler\Library\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\override;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files\nodejs\;C:\flutter\bin;C:\Program Files\Git\cmd;C:\Program Files (x86)\cloudflared\;C:\Users\USER\AppData\Local\hermes\node;C:\Users\USER\AppData\Local\hermes\bin;C:\Users\USER\.grok\bin;C:\Users\USER\.kimi-code\bin;C:\Users\USER\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\USER\AppData\Local\Programs\Python\Python313\;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell;C:\Users\USER\AppData\Local\Microsoft\WindowsApps;C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\USER\AppData\Local\GitHubDesktop\bin;C:\Users\USER\AppData\Roaming\npm;C:\Users\USER\Downloads\flutter_windows_3.44.2-stable\flutter\bin;C:\Users\USER\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\USER\AppData\Local\Programs\Ollama;C:\Users\USER\AppData\Local\Programs\Antigravity IDE\bin;C:\Users\USER\.local\bin;C:\Users\USER\AppData\Local\Microsoft\WinGet\Links;C:\Users\USER\AppData\Local\Programs\Cua\cua-driver\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\fallback;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\git\cmd;C:\Users\USER\AppData\Local\OpenAI\Codex\bin\c0252f2c8d5faf9a;C:\Users\USER\AppData\Local\OpenAI\Codex\bin\fd4c151a749f3ab4;.;C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\jniLibs;C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\jniLibs -Dorg.gradle.internal.worker.tmpdir=C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\tmp\testDebugUnitTest\work -Drobolectric.logging=stdout --add-opens=java.base/java.io=ALL-UNNAMED @C:\Users\USER\.gradle\.tmp\gradle-worker-classpath8502828972912636883txt -Xmx2g -Dfile.encoding=UTF-8 -Duser.country=IN -Duser.language=en -Duser.variant -ea worker.org.gradle.process.internal.worker.GradleWorkerMain 'Gradle Test Executor 15'
+Successfully started process 'Gradle Test Executor 15'
+UX_TEST_START com.example.editor.EditorBitmapRendererTest :: render creates independent bitmap with matching dimensions
+
+EditorBitmapRendererTest > render creates independent bitmap with matching dimensions STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    E/FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.provider.flags cannot be found on the device
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+    E/FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    E/DynamiteModule: Invalid GmsCore APK, remote loading disabled.
+UX_TEST_END render creates independent bitmap with matching dimensions SUCCESS
+UX_TEST_START com.example.editor.EditorBitmapRendererTest :: in-place renderer preserves transparent alpha
+
+EditorBitmapRendererTest > in-place renderer preserves transparent alpha STANDARD_OUT
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    E/DynamiteModule: Invalid GmsCore APK, remote loading disabled.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+UX_TEST_END in-place renderer preserves transparent alpha SUCCESS
+UX_TEST_START com.example.editor.EditorBitmapRendererTest :: preview loader caches a reduced bitmap instead of a full resolution source
+
+EditorBitmapRendererTest > preview loader caches a reduced bitmap instead of a full resolution source STANDARD_OUT
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+UX_TEST_END preview loader caches a reduced bitmap instead of a full resolution source SUCCESS
+UX_TEST_START com.example.editor.EditorBitmapRendererTest :: preview loader accepts a readable device URI
+
+EditorBitmapRendererTest > preview loader accepts a readable device URI STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+UX_TEST_END preview loader accepts a readable device URI SUCCESS
+UX_TEST_START com.example.editor.EditorBitmapRendererTest :: full renderer applies spatial effects without changing bitmap dimensions
+
+EditorBitmapRendererTest > full renderer applies spatial effects without changing bitmap dimensions STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+UX_TEST_END full renderer applies spatial effects without changing bitmap dimensions SUCCESS
+
+Gradle Test Executor 15 finished executing tests.
+Gradle Test Executor 16 started executing tests.
+Gradle Test Executor 16 finished executing tests.
+
+> Task :app:testDebugUnitTest
+Starting process 'Gradle Test Executor 16'. Working directory: C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app Command: C:\Program Files\Android\Android Studio\jbr\bin\java.exe -Djava.awt.headless=true -Djava.library.path=C:\Program Files\Android\Android Studio\jbr\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell;C:\Users\USER\.codex\tmp\arg0\codex-arg00eBFrm;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\libheif\libheif\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\jxrlib\jxrlib\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\poppler\Library\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\override;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files\nodejs\;C:\flutter\bin;C:\Program Files\Git\cmd;C:\Program Files (x86)\cloudflared\;C:\Users\USER\AppData\Local\hermes\node;C:\Users\USER\AppData\Local\hermes\bin;C:\Users\USER\.grok\bin;C:\Users\USER\.kimi-code\bin;C:\Users\USER\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\USER\AppData\Local\Programs\Python\Python313\;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell;C:\Users\USER\AppData\Local\Microsoft\WindowsApps;C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\USER\AppData\Local\GitHubDesktop\bin;C:\Users\USER\AppData\Roaming\npm;C:\Users\USER\Downloads\flutter_windows_3.44.2-stable\flutter\bin;C:\Users\USER\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\USER\AppData\Local\Programs\Ollama;C:\Users\USER\AppData\Local\Programs\Antigravity IDE\bin;C:\Users\USER\.local\bin;C:\Users\USER\AppData\Local\Microsoft\WinGet\Links;C:\Users\USER\AppData\Local\Programs\Cua\cua-driver\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\fallback;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\git\cmd;C:\Users\USER\AppData\Local\OpenAI\Codex\bin\c0252f2c8d5faf9a;C:\Users\USER\AppData\Local\OpenAI\Codex\bin\fd4c151a749f3ab4;.;C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\jniLibs;C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\jniLibs -Dorg.gradle.internal.worker.tmpdir=C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\tmp\testDebugUnitTest\work -Drobolectric.logging=stdout --add-opens=java.base/java.io=ALL-UNNAMED @C:\Users\USER\.gradle\.tmp\gradle-worker-classpath7360914856048635794txt -Xmx2g -Dfile.encoding=UTF-8 -Duser.country=IN -Duser.language=en -Duser.variant -ea worker.org.gradle.process.internal.worker.GradleWorkerMain 'Gradle Test Executor 16'
+Successfully started process 'Gradle Test Executor 16'
+UX_TEST_START com.example.editor.EditorColorEngineTest :: positive exposure increases color matrix offset
+UX_TEST_END positive exposure increases color matrix offset SUCCESS
+UX_TEST_START com.example.editor.EditorColorEngineTest :: desaturation drops to standard luminance weights
+UX_TEST_END desaturation drops to standard luminance weights SUCCESS
+UX_TEST_START com.example.editor.EditorColorEngineTest :: default state builds identity color matrix
+UX_TEST_END default state builds identity color matrix SUCCESS
+UX_TEST_START com.example.editor.EditorColorEngineTest :: warmth adjustment biases red channel up and blue channel down
+UX_TEST_END warmth adjustment biases red channel up and blue channel down SUCCESS
+Starting process 'Gradle Test Executor 17'. Working directory: C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app Command: C:\Program Files\Android\Android Studio\jbr\bin\java.exe -Djava.awt.headless=true -Djava.library.path=C:\Program Files\Android\Android Studio\jbr\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell;C:\Users\USER\.codex\tmp\arg0\codex-arg00eBFrm;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\libheif\libheif\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\jxrlib\jxrlib\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\poppler\Library\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\override;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files\nodejs\;C:\flutter\bin;C:\Program Files\Git\cmd;C:\Program Files (x86)\cloudflared\;C:\Users\USER\AppData\Local\hermes\node;C:\Users\USER\AppData\Local\hermes\bin;C:\Users\USER\.grok\bin;C:\Users\USER\.kimi-code\bin;C:\Users\USER\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\USER\AppData\Local\Programs\Python\Python313\;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell;C:\Users\USER\AppData\Local\Microsoft\WindowsApps;C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\USER\AppData\Local\GitHubDesktop\bin;C:\Users\USER\AppData\Roaming\npm;C:\Users\USER\Downloads\flutter_windows_3.44.2-stable\flutter\bin;C:\Users\USER\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\USER\AppData\Local\Programs\Ollama;C:\Users\USER\AppData\Local\Programs\Antigravity IDE\bin;C:\Users\USER\.local\bin;C:\Users\USER\AppData\Local\Microsoft\WinGet\Links;C:\Users\USER\AppData\Local\Programs\Cua\cua-driver\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\fallback;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\git\cmd;C:\Users\USER\AppData\Local\OpenAI\Codex\bin\c0252f2c8d5faf9a;C:\Users\USER\AppData\Local\OpenAI\Codex\bin\fd4c151a749f3ab4;.;C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\jniLibs;C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\jniLibs -Dorg.gradle.internal.worker.tmpdir=C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\tmp\testDebugUnitTest\work -Drobolectric.logging=stdout --add-opens=java.base/java.io=ALL-UNNAMED @C:\Users\USER\.gradle\.tmp\gradle-worker-classpath15583449214161990617txt -Xmx2g -Dfile.encoding=UTF-8 -Duser.country=IN -Duser.language=en -Duser.variant -ea worker.org.gradle.process.internal.worker.GradleWorkerMain 'Gradle Test Executor 17'
+Successfully started process 'Gradle Test Executor 17'
+
+Gradle Test Executor 17 started executing tests.
+Gradle Test Executor 17 finished executing tests.
+
+> Task :app:testDebugUnitTest
+UX_TEST_START com.example.editor.EditorCurveEngineTest :: smooth S curve remains monotone and fixes endpoints
+UX_TEST_END smooth S curve remains monotone and fixes endpoints SUCCESS
+UX_TEST_START com.example.editor.EditorCurveEngineTest :: red channel curve changes red without changing green or blue
+UX_TEST_END red channel curve changes red without changing green or blue SUCCESS
+UX_TEST_START com.example.editor.EditorCurveEngineTest :: master curve changes all color channels
+UX_TEST_END master curve changes all color channels SUCCESS
+UX_TEST_START com.example.editor.EditorCurveEngineTest :: identity curve maps every byte exactly
+UX_TEST_END identity curve maps every byte exactly SUCCESS
+UX_TEST_START com.example.editor.EditorCurveEngineTest :: editing preserves endpoints and ordered control points
+UX_TEST_END editing preserves endpoints and ordered control points SUCCESS
+Starting process 'Gradle Test Executor 18'. Working directory: C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app Command: C:\Program Files\Android\Android Studio\jbr\bin\java.exe -Djava.awt.headless=true -Djava.library.path=C:\Program Files\Android\Android Studio\jbr\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell;C:\Users\USER\.codex\tmp\arg0\codex-arg00eBFrm;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\libheif\libheif\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\jxrlib\jxrlib\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\poppler\Library\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\override;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files\nodejs\;C:\flutter\bin;C:\Program Files\Git\cmd;C:\Program Files (x86)\cloudflared\;C:\Users\USER\AppData\Local\hermes\node;C:\Users\USER\AppData\Local\hermes\bin;C:\Users\USER\.grok\bin;C:\Users\USER\.kimi-code\bin;C:\Users\USER\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\USER\AppData\Local\Programs\Python\Python313\;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell;C:\Users\USER\AppData\Local\Microsoft\WindowsApps;C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\USER\AppData\Local\GitHubDesktop\bin;C:\Users\USER\AppData\Roaming\npm;C:\Users\USER\Downloads\flutter_windows_3.44.2-stable\flutter\bin;C:\Users\USER\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\USER\AppData\Local\Programs\Ollama;C:\Users\USER\AppData\Local\Programs\Antigravity IDE\bin;C:\Users\USER\.local\bin;C:\Users\USER\AppData\Local\Microsoft\WinGet\Links;C:\Users\USER\AppData\Local\Programs\Cua\cua-driver\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\fallback;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\git\cmd;C:\Users\USER\AppData\Local\OpenAI\Codex\bin\c0252f2c8d5faf9a;C:\Users\USER\AppData\Local\OpenAI\Codex\bin\fd4c151a749f3ab4;.;C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\jniLibs;C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\jniLibs -Dorg.gradle.internal.worker.tmpdir=C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\tmp\testDebugUnitTest\work -Drobolectric.logging=stdout --add-opens=java.base/java.io=ALL-UNNAMED @C:\Users\USER\.gradle\.tmp\gradle-worker-classpath17388366914422052989txt -Xmx2g -Dfile.encoding=UTF-8 -Duser.country=IN -Duser.language=en -Duser.variant -ea worker.org.gradle.process.internal.worker.GradleWorkerMain 'Gradle Test Executor 18'
+Successfully started process 'Gradle Test Executor 18'
+
+Gradle Test Executor 18 started executing tests.
+Gradle Test Executor 18 finished executing tests.
+
+> Task :app:testDebugUnitTest
+UX_TEST_START com.example.editor.EditorDirectManipulationTest :: all crop handles preserve bounds and do not jump on down
+UX_TEST_END all crop handles preserve bounds and do not jump on down SUCCESS
+UX_TEST_START com.example.editor.EditorDirectManipulationTest :: crop coverage clamps never throw during repeated fractional pinch zoom out
+UX_TEST_END crop coverage clamps never throw during repeated fractional pinch zoom out SUCCESS
+UX_TEST_START com.example.editor.EditorDirectManipulationTest :: selection has no undo step and 100 drag samples have exactly one
+UX_TEST_END selection has no undo step and 100 drag samples have exactly one SUCCESS
+UX_TEST_START com.example.editor.EditorDirectManipulationTest :: crop image moves under a stationary frame without affecting navigation viewport
+UX_TEST_END crop image moves under a stationary frame without affecting navigation viewport SUCCESS
+UX_TEST_START com.example.editor.EditorDirectManipulationTest :: focal zoom preserves the photo point under the fingers
+UX_TEST_END focal zoom preserves the photo point under the fingers SUCCESS
+UX_TEST_START com.example.editor.EditorDirectManipulationTest :: selected object moves scales rotates without changing another object
+UX_TEST_END selected object moves scales rotates without changing another object SUCCESS
+UX_TEST_START com.example.editor.EditorDirectManipulationTest :: watermark direct placement scale and rotation preserve unrelated layers and undo once
+UX_TEST_END watermark direct placement scale and rotation preserve unrelated layers and undo once SUCCESS
+UX_TEST_START com.example.editor.EditorDirectManipulationTest :: crop aspect locks and image framing are deterministic
+UX_TEST_END crop aspect locks and image framing are deterministic SUCCESS
+Starting process 'Gradle Test Executor 19'. Working directory: C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app Command: C:\Program Files\Android\Android Studio\jbr\bin\java.exe -Djava.awt.headless=true -Djava.library.path=C:\Program Files\Android\Android Studio\jbr\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell;C:\Users\USER\.codex\tmp\arg0\codex-arg00eBFrm;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\libheif\libheif\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\jxrlib\jxrlib\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\poppler\Library\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\override;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files\nodejs\;C:\flutter\bin;C:\Program Files\Git\cmd;C:\Program Files (x86)\cloudflared\;C:\Users\USER\AppData\Local\hermes\node;C:\Users\USER\AppData\Local\hermes\bin;C:\Users\USER\.grok\bin;C:\Users\USER\.kimi-code\bin;C:\Users\USER\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\USER\AppData\Local\Programs\Python\Python313\;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell;C:\Users\USER\AppData\Local\Microsoft\WindowsApps;C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\USER\AppData\Local\GitHubDesktop\bin;C:\Users\USER\AppData\Roaming\npm;C:\Users\USER\Downloads\flutter_windows_3.44.2-stable\flutter\bin;C:\Users\USER\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\USER\AppData\Local\Programs\Ollama;C:\Users\USER\AppData\Local\Programs\Antigravity IDE\bin;C:\Users\USER\.local\bin;C:\Users\USER\AppData\Local\Microsoft\WinGet\Links;C:\Users\USER\AppData\Local\Programs\Cua\cua-driver\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\fallback;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\git\cmd;C:\Users\USER\AppData\Local\OpenAI\Codex\bin\c0252f2c8d5faf9a;C:\Users\USER\AppData\Local\OpenAI\Codex\bin\fd4c151a749f3ab4;.;C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\jniLibs;C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\jniLibs -Dorg.gradle.internal.worker.tmpdir=C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\tmp\testDebugUnitTest\work -Drobolectric.logging=stdout --add-opens=java.base/java.io=ALL-UNNAMED @C:\Users\USER\.gradle\.tmp\gradle-worker-classpath17018685597875342652txt -Xmx2g -Dfile.encoding=UTF-8 -Duser.country=IN -Duser.language=en -Duser.variant -ea worker.org.gradle.process.internal.worker.GradleWorkerMain 'Gradle Test Executor 19'
+Successfully started process 'Gradle Test Executor 19'
+
+Gradle Test Executor 19 started executing tests.
+
+> Task :app:testDebugUnitTest
+UX_TEST_START com.example.editor.EditorExportManagerTest :: PDF saves a real single page document with cropped original dimensions
+
+EditorExportManagerTest > PDF saves a real single page document with cropped original dimensions STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    E/FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.provider.flags cannot be found on the device
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+    E/FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    E/DynamiteModule: Invalid GmsCore APK, remote loading disabled.
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    E/DynamiteModule: Invalid GmsCore APK, remote loading disabled.
+    W/Ads: Not retrying to fetch app settings
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    W/GoogleApiManager: The service for com.google.android.gms.internal.appset.zzd is not available: ConnectionResult{statusCode=SERVICE_INVALID, resolution=null, message=null, clientMethodKey=null}
+UX_TEST_END PDF saves a real single page document with cropped original dimensions SUCCESS
+UX_TEST_START com.example.editor.EditorExportManagerTest :: PDF row encoding flattens transparency on white without changing source
+
+EditorExportManagerTest > PDF row encoding flattens transparency on white without changing source STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+UX_TEST_END PDF row encoding flattens transparency on white without changing source SUCCESS
+UX_TEST_START com.example.editor.EditorExportManagerTest :: transparent export rejects non PNG before segmentation
+
+EditorExportManagerTest > transparent export rejects non PNG before segmentation STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+UX_TEST_END transparent export rejects non PNG before segmentation SUCCESS
+UX_TEST_START com.example.editor.EditorExportManagerTest :: person cutout export reruns local segmentation and preserves PNG transparency
+
+EditorExportManagerTest > person cutout export reruns local segmentation and preserves PNG transparency STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+UX_TEST_END person cutout export reruns local segmentation and preserves PNG transparency SUCCESS
+UX_TEST_START com.example.editor.EditorExportManagerTest :: jpeg export saves a readable full resolution opaque image
+
+EditorExportManagerTest > jpeg export saves a readable full resolution opaque image STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+UX_TEST_END jpeg export saves a readable full resolution opaque image SUCCESS
+UX_TEST_START com.example.editor.EditorExportManagerTest :: webp export saves a readable full resolution image
+
+EditorExportManagerTest > webp export saves a readable full resolution image STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+UX_TEST_END webp export saves a readable full resolution image SUCCESS
+UX_TEST_START com.example.editor.EditorExportManagerTest :: PDF stream failure propagates without recycling caller bitmap
+
+EditorExportManagerTest > PDF stream failure propagates without recycling caller bitmap STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+UX_TEST_END PDF stream failure propagates without recycling caller bitmap SUCCESS
+UX_TEST_START com.example.editor.EditorExportManagerTest :: portrait finish uses the shared original resolution export path
+
+EditorExportManagerTest > portrait finish uses the shared original resolution export path STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+UX_TEST_END portrait finish uses the shared original resolution export path SUCCESS
+UX_TEST_START com.example.editor.EditorExportManagerTest :: cancelled PDF removes pending MediaStore entry instead of publishing it
+
+EditorExportManagerTest > cancelled PDF removes pending MediaStore entry instead of publishing it STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+UX_TEST_END cancelled PDF removes pending MediaStore entry instead of publishing it SUCCESS
+UX_TEST_START com.example.editor.EditorExportManagerTest :: selective person mask is rerun and applied at original export resolution
+
+EditorExportManagerTest > selective person mask is rerun and applied at original export resolution STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+UX_TEST_END selective person mask is rerun and applied at original export resolution SUCCESS
+UX_TEST_START com.example.editor.EditorExportManagerTest :: PDF encoding honors cancellation without publishing a completed document
+
+EditorExportManagerTest > PDF encoding honors cancellation without publishing a completed document STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+UX_TEST_END PDF encoding honors cancellation without publishing a completed document SUCCESS
+UX_TEST_START com.example.editor.EditorExportManagerTest :: editor export reads URI bounds and saves a readable full resolution image
+
+EditorExportManagerTest > editor export reads URI bounds and saves a readable full resolution image STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+UX_TEST_END editor export reads URI bounds and saves a readable full resolution image SUCCESS
+
+Gradle Test Executor 19 finished executing tests.
+Gradle Test Executor 20 started executing tests.
+
+> Task :app:testDebugUnitTest
+Starting process 'Gradle Test Executor 20'. Working directory: C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app Command: C:\Program Files\Android\Android Studio\jbr\bin\java.exe -Djava.awt.headless=true -Djava.library.path=C:\Program Files\Android\Android Studio\jbr\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell;C:\Users\USER\.codex\tmp\arg0\codex-arg00eBFrm;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\libheif\libheif\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\jxrlib\jxrlib\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\poppler\Library\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\override;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files\nodejs\;C:\flutter\bin;C:\Program Files\Git\cmd;C:\Program Files (x86)\cloudflared\;C:\Users\USER\AppData\Local\hermes\node;C:\Users\USER\AppData\Local\hermes\bin;C:\Users\USER\.grok\bin;C:\Users\USER\.kimi-code\bin;C:\Users\USER\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\USER\AppData\Local\Programs\Python\Python313\;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell;C:\Users\USER\AppData\Local\Microsoft\WindowsApps;C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\USER\AppData\Local\GitHubDesktop\bin;C:\Users\USER\AppData\Roaming\npm;C:\Users\USER\Downloads\flutter_windows_3.44.2-stable\flutter\bin;C:\Users\USER\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\USER\AppData\Local\Programs\Ollama;C:\Users\USER\AppData\Local\Programs\Antigravity IDE\bin;C:\Users\USER\.local\bin;C:\Users\USER\AppData\Local\Microsoft\WinGet\Links;C:\Users\USER\AppData\Local\Programs\Cua\cua-driver\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\fallback;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\git\cmd;C:\Users\USER\AppData\Local\OpenAI\Codex\bin\c0252f2c8d5faf9a;C:\Users\USER\AppData\Local\OpenAI\Codex\bin\fd4c151a749f3ab4;.;C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\jniLibs;C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\jniLibs -Dorg.gradle.internal.worker.tmpdir=C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\tmp\testDebugUnitTest\work -Drobolectric.logging=stdout --add-opens=java.base/java.io=ALL-UNNAMED @C:\Users\USER\.gradle\.tmp\gradle-worker-classpath13713155690742572084txt -Xmx2g -Dfile.encoding=UTF-8 -Duser.country=IN -Duser.language=en -Duser.variant -ea worker.org.gradle.process.internal.worker.GradleWorkerMain 'Gradle Test Executor 20'
+Successfully started process 'Gradle Test Executor 20'
+UX_TEST_START com.example.editor.EditorExportPerformanceTest :: cancelled original render exits cooperatively and leaves source readable
+
+EditorExportPerformanceTest > cancelled original render exits cooperatively and leaves source readable STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    E/FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.provider.flags cannot be found on the device
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+    E/FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    E/DynamiteModule: Invalid GmsCore APK, remote loading disabled.
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    E/DynamiteModule: Invalid GmsCore APK, remote loading disabled.
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    W/GoogleApiManager: The service for com.google.android.gms.internal.appset.zzd is not available: ConnectionResult{statusCode=SERVICE_INVALID, resolution=null, message=null, clientMethodKey=null}
+UX_TEST_END cancelled original render exits cooperatively and leaves source readable SUCCESS
+UX_TEST_START com.example.editor.EditorExportPerformanceTest :: actual original source exports at 3 12 and 24 megapixels are measured
+
+EditorExportPerformanceTest > actual original source exports at 3 12 and 24 megapixels are measured STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+    P0_REAL_EXPORT width=2000 height=1500 ms=318 encoded_bytes=849885
+    P0_REAL_EXPORT width=4000 height=3000 ms=640 encoded_bytes=3257929
+    P0_REAL_EXPORT width=6000 height=4000 ms=1187 encoded_bytes=6418746
+UX_TEST_END actual original source exports at 3 12 and 24 megapixels are measured SUCCESS
+
+Gradle Test Executor 20 finished executing tests.
+Gradle Test Executor 21 started executing tests.
+
+> Task :app:testDebugUnitTest
+Starting process 'Gradle Test Executor 21'. Working directory: C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app Command: C:\Program Files\Android\Android Studio\jbr\bin\java.exe -Djava.awt.headless=true -Djava.library.path=C:\Program Files\Android\Android Studio\jbr\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell;C:\Users\USER\.codex\tmp\arg0\codex-arg00eBFrm;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\libheif\libheif\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\jxrlib\jxrlib\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\poppler\Library\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\override;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files\nodejs\;C:\flutter\bin;C:\Program Files\Git\cmd;C:\Program Files (x86)\cloudflared\;C:\Users\USER\AppData\Local\hermes\node;C:\Users\USER\AppData\Local\hermes\bin;C:\Users\USER\.grok\bin;C:\Users\USER\.kimi-code\bin;C:\Users\USER\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\USER\AppData\Local\Programs\Python\Python313\;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell;C:\Users\USER\AppData\Local\Microsoft\WindowsApps;C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\USER\AppData\Local\GitHubDesktop\bin;C:\Users\USER\AppData\Roaming\npm;C:\Users\USER\Downloads\flutter_windows_3.44.2-stable\flutter\bin;C:\Users\USER\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\USER\AppData\Local\Programs\Ollama;C:\Users\USER\AppData\Local\Programs\Antigravity IDE\bin;C:\Users\USER\.local\bin;C:\Users\USER\AppData\Local\Microsoft\WinGet\Links;C:\Users\USER\AppData\Local\Programs\Cua\cua-driver\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\fallback;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\git\cmd;C:\Users\USER\AppData\Local\OpenAI\Codex\bin\c0252f2c8d5faf9a;C:\Users\USER\AppData\Local\OpenAI\Codex\bin\fd4c151a749f3ab4;.;C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\jniLibs;C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\jniLibs -Dorg.gradle.internal.worker.tmpdir=C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\tmp\testDebugUnitTest\work -Drobolectric.logging=stdout --add-opens=java.base/java.io=ALL-UNNAMED @C:\Users\USER\.gradle\.tmp\gradle-worker-classpath5757112441787383310txt -Xmx2g -Dfile.encoding=UTF-8 -Duser.country=IN -Duser.language=en -Duser.variant -ea worker.org.gradle.process.internal.worker.GradleWorkerMain 'Gradle Test Executor 21'
+Successfully started process 'Gradle Test Executor 21'
+UX_TEST_START com.example.editor.EditorGeometryEngineTest :: horizontal flip returns independent bitmap with unchanged dimensions
+
+EditorGeometryEngineTest > horizontal flip returns independent bitmap with unchanged dimensions STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    E/FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.provider.flags cannot be found on the device
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+    E/FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    W/GooglePlayServicesUtil: com.aistudio.imagecompressor.qvzkw requires the Google Play Store, but it is missing.
+    E/DynamiteModule: Invalid GmsCore APK, remote loading disabled.
+UX_TEST_END horizontal flip returns independent bitmap with unchanged dimensions SUCCESS
+UX_TEST_START com.example.editor.EditorGeometryEngineTest :: free crop uses all four normalized edges
+
+EditorGeometryEngineTest > free crop uses all four normalized edges STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+    E/MyApplication: Uncaught exception on thread: DefaultDispatcher-worker-1 @coroutine#1
+    java.lang.NullPointerException: Cannot invoke "android.app.ActivityThread.getInstrumentation()" because "activityThread" is null
+    	at org.robolectric.shadows.ShadowContextImpl.getShadowInstrumentation(ShadowContextImpl.java:441)
+    	at org.robolectric.shadows.ShadowContextImpl.registerReceiver(ShadowContextImpl.java:293)
+    	at android.app.ContextImpl.registerReceiver(ContextImpl.java)
+    	at android.content.ContextWrapper.registerReceiver(ContextWrapper.java:784)
+    	at com.google.android.gms.ads.internal.util.zzs.zzc(com.google.android.gms:play-services-ads@@25.4.0:8)
+    	at com.google.android.gms.internal.ads.zzcob.zzH(com.google.android.gms:play-services-ads@@25.4.0:26)
+    	at com.google.android.gms.internal.ads.zzcob.zza(com.google.android.gms:play-services-ads@@25.4.0:1)
+    	at com.google.android.gms.ads.internal.ClientApi.zzh(com.google.android.gms:play-services-ads@@25.4.0:2)
+    	at com.google.android.gms.ads.internal.client.zzat.zzc(com.google.android.gms:play-services-ads-api@@25.4.0:2)
+    	at com.google.android.gms.ads.internal.client.zzax.zze(com.google.android.gms:play-services-ads-api@@25.4.0:1)
+    	at com.google.android.gms.ads.internal.client.zzax.zzd(com.google.android.gms:play-services-ads-api@@25.4.0:9)
+    	at com.google.android.gms.ads.internal.client.zzeu.zzD(com.google.android.gms:play-services-ads-api@@25.4.0:3)
+    	at com.google.android.gms.ads.internal.client.zzeu.zzc(com.google.android.gms:play-services-ads-api@@25.4.0:8)
+    	at com.google.android.gms.ads.MobileAds.initialize(com.google.android.gms:play-services-ads-api@@25.4.0:3)
+    	at com.example.MyApplication$onCreate$1.invokeSuspend(MyApplication.kt:29)
+    	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:33)
+    	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)
+    	at kotlinx.coroutines.internal.LimitedDispatcher$Worker.run(LimitedDispatcher.kt:124)
+    	at kotlinx.coroutines.scheduling.TaskImpl.run(Tasks.kt:89)
+    	at kotlinx.coroutines.scheduling.CoroutineScheduler.runSafely(CoroutineScheduler.kt:586)
+    	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.executeTask(CoroutineScheduler.kt:820)
+    	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runWorker(CoroutineScheduler.kt:717)
+    	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(CoroutineScheduler.kt:704)
+    	Suppressed: kotlinx.coroutines.internal.DiagnosticCoroutineContextException: [CoroutineId(1), "coroutine#1":StandaloneCoroutine{Cancelling}@56229834, Dispatchers.IO]
+UX_TEST_END free crop uses all four normalized edges SUCCESS
+UX_TEST_START com.example.editor.EditorGeometryEngineTest :: perspective and manual lens corrections produce real local warp
+
+EditorGeometryEngineTest > perspective and manual lens corrections produce real local warp STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/PackageParser: Unknown element under <manifest>: queries at C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\apk_for_local_test\debugUnitTest\packageDebugUnitTestForUnitTest\apk-for-local-test.ap_ Binary XML file line #16
+UX_TEST_END perspective and manual lens corrections produce real local warp FAILURE
+
+EditorGeometryEngineTest > perspective and manual lens corrections produce real local warp FAILED
+    java.lang.RuntimeException: java.nio.file.NoSuchFileException: C:\Users\USER\AppData\Local\Temp\robolectric-EditorGeometryEngineTest_perspective_and_manual_lens_corrections_produce_real_local_warp539330162102332292\com.aistudio.imagecompressor.qvzkw-dataDir
+        at org.robolectric.util.TempDirectory.createIfNotExists(TempDirectory.java:134)
+        at org.robolectric.android.internal.AndroidTestEnvironment.createTempDir(AndroidTestEnvironment.java:640)
+        at org.robolectric.android.internal.AndroidTestEnvironment.setUpPackageStorage(AndroidTestEnvironment.java:630)
+        at org.robolectric.android.internal.AndroidTestEnvironment.installAndCreateApplication(AndroidTestEnvironment.java:318)
+        at org.robolectric.android.internal.AndroidTestEnvironment.lambda$createApplicationSupplier$0(AndroidTestEnvironment.java:275)
+        at org.robolectric.util.PerfStatsCollector.measure(PerfStatsCollector.java:52)
+        at org.robolectric.android.internal.AndroidTestEnvironment.lambda$createApplicationSupplier$1(AndroidTestEnvironment.java:272)
+        at com.google.common.base.Suppliers$NonSerializableMemoizingSupplier.get(Suppliers.java:198)
+        at org.robolectric.RuntimeEnvironment.lambda$getApplication$0(RuntimeEnvironment.java:75)
+        at org.robolectric.shadows.ShadowInstrumentation.runOnMainSyncNoIdle(ShadowInstrumentation.java:1183)
+        at org.robolectric.RuntimeEnvironment.getApplication(RuntimeEnvironment.java:75)
+        at org.robolectric.android.internal.AndroidTestEnvironment.setUpApplicationState(AndroidTestEnvironment.java:242)
+        at org.robolectric.RobolectricTestRunner.beforeTest(RobolectricTestRunner.java:309)
+        at org.robolectric.internal.SandboxTestRunner.executeInSandbox(SandboxTestRunner.java:489)
+        at org.robolectric.internal.SandboxTestRunner.access$900(SandboxTestRunner.java:67)
+        at org.robolectric.internal.SandboxTestRunner$7.evaluate(SandboxTestRunner.java:442)
+        at org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)
+        at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)
+        at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)
+        at org.robolectric.internal.SandboxTestRunner.access$600(SandboxTestRunner.java:67)
+        at org.robolectric.internal.SandboxTestRunner$6.evaluate(SandboxTestRunner.java:333)
+        at org.robolectric.internal.SandboxTestRunner$3.evaluate(SandboxTestRunner.java:233)
+        at org.robolectric.internal.SandboxTestRunner$5.lambda$evaluate$0(SandboxTestRunner.java:317)
+        at org.robolectric.internal.bytecode.Sandbox.lambda$runOnMainThread$0(Sandbox.java:101)
+        at java.base/java.util.concurrent.FutureTask.run(Unknown Source)
+        at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+        at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+        at java.base/java.lang.Thread.run(Unknown Source)
+
+        Caused by:
+        java.nio.file.NoSuchFileException: C:\Users\USER\AppData\Local\Temp\robolectric-EditorGeometryEngineTest_perspective_and_manual_lens_corrections_produce_real_local_warp539330162102332292\com.aistudio.imagecompressor.qvzkw-dataDir
+            at java.base/sun.nio.fs.WindowsException.translateToIOException(Unknown Source)
+            at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(Unknown Source)
+            at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(Unknown Source)
+            at java.base/sun.nio.fs.WindowsFileSystemProvider.createDirectory(Unknown Source)
+            at java.base/java.nio.file.Files.createDirectory(Unknown Source)
+            at org.robolectric.util.TempDirectory.createIfNotExists(TempDirectory.java:129)
+            ... 27 more
+UX_TEST_START com.example.editor.EditorGeometryEngineTest :: custom aspect ratio uses user width and height
+
+EditorGeometryEngineTest > custom aspect ratio uses user width and height STANDARD_OUT
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    W/OverlayConfig: partition_order.xml does not exist.
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+    V/Configuration: Updating configuration, locales updated from [] to [en_US]
+UX_TEST_END custom aspect ratio uses user width and height SKIPPED
+
+EditorGeometryEngineTest > custom aspect ratio uses user width and height SKIPPED
+
+99 tests completed, 1 failed, 1 skipped
+Generating HTML test report...
+Finished generating test html results (0.298 secs) into: C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\reports\tests\testDebugUnitTest
+Finished generating test XML results (0.044 secs) into: C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\test-results\testDebugUnitTest
+
+> Task :app:testDebugUnitTest FAILED
+Resolve mutations for :app:finalizeTestRoborazziDebug (Thread[#68,included builds,5,main]) started.
+:app:finalizeTestRoborazziDebug (Thread[#68,included builds,5,main]) started.
+
+> Task :app:finalizeTestRoborazziDebug SKIPPED
+Roborazzi: roborazziTestFinalizer.onlyIf doesRoborazziRun false
+Skipping task ':app:finalizeTestRoborazziDebug' as task onlyIf 'Task satisfies onlyIf spec' is false.
+Build 7afcbc05-56a7-4f87-97e8-080715e52b5e is closed
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:testDebugUnitTest'.
+> There were failing tests. See the report at: file:///C:/Users/USER/Downloads/ALPHAPICS%20AI%20PROJECT/app/build/reports/tests/testDebugUnitTest/index.html
+
+* Try:
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+
+BUILD FAILED in 2m 48s
+33 actionable tasks: 3 executed, 30 up-to-date
+Watched directory hierarchies: [C:\Users\USER\Downloads\ALPHAPICS AI PROJECT]
+Build cache (C:\Users\USER\.gradle\caches\build-cache-1) removing files not accessed on or after Thu Sep 03 08:02:05 IST 2026.
+Build cache (C:\Users\USER\.gradle\caches\build-cache-1) cleanup deleted 0 files/directories.
+Build cache (C:\Users\USER\.gradle\caches\build-cache-1) cleaned up in 0.112 secs.
+VCS Checkout Cache (C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\.gradle\vcs-1) removing files not accessed on or after Thu Sep 03 08:02:06 IST 2026.
+VCS Checkout Cache (C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\.gradle\vcs-1) cleanup deleted 0 files/directories.
+VCS Checkout Cache (C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\.gradle\vcs-1) cleaned up in 0.0 secs.
+dependencies-accessors (C:\Users\USER\.gradle\caches\9.3.1\dependencies-accessors) removing files not accessed on or after Thu Sep 03 08:02:06 IST 2026.
+dependencies-accessors (C:\Users\USER\.gradle\caches\9.3.1\dependencies-accessors) cleanup deleted 0 files/directories.
+dependencies-accessors (C:\Users\USER\.gradle\caches\9.3.1\dependencies-accessors) cleaned up in 0.0 secs.

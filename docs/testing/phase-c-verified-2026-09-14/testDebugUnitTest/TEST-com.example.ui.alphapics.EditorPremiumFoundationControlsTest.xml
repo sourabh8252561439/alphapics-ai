@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.ui.alphapics.EditorPremiumFoundationControlsTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-09-14T15:51:38.150Z" hostname="DESKTOP-04JVNT8" time="13.519">
+  <properties/>
+  <testcase name="family selection is navigation and filter tap makes one undo" classname="com.example.ui.alphapics.EditorPremiumFoundationControlsTest" time="11.52"/>
+  <testcase name="beauty controls fit a narrow short phone" classname="com.example.ui.alphapics.EditorPremiumFoundationControlsTest" time="0.343"/>
+  <testcase name="individual makeup remains effective after reducing a look to zero" classname="com.example.ui.alphapics.EditorPremiumFoundationControlsTest" time="0.191"/>
+  <testcase name="face drag uses one full width control and one history step" classname="com.example.ui.alphapics.EditorPremiumFoundationControlsTest" time="0.635"/>
+  <testcase name="makeup look is a real edit and its intensity is independently undoable" classname="com.example.ui.alphapics.EditorPremiumFoundationControlsTest" time="0.632"/>
+  <system-out><![CDATA[Roborazzi: editor_premium_filters.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=334443, width=393, height=851) changed:false
+Roborazzi: editor_portrait_beauty_compact.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=230400, width=360, height=640) changed:false
+Roborazzi: editor_portrait_reshape.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=334443, width=393, height=851) changed:false
+Roborazzi: editor_portrait_makeup.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=334443, width=393, height=851) changed:false
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

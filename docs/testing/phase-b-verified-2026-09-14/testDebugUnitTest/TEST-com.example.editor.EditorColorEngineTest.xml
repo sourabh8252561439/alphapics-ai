@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.editor.EditorColorEngineTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-09-14T05:03:13.989Z" hostname="DESKTOP-04JVNT8" time="0.046">
+  <properties/>
+  <testcase name="positive exposure increases color matrix offset" classname="com.example.editor.EditorColorEngineTest" time="0.036"/>
+  <testcase name="desaturation drops to standard luminance weights" classname="com.example.editor.EditorColorEngineTest" time="0.001"/>
+  <testcase name="default state builds identity color matrix" classname="com.example.editor.EditorColorEngineTest" time="0.0"/>
+  <testcase name="warmth adjustment biases red channel up and blue channel down" classname="com.example.editor.EditorColorEngineTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

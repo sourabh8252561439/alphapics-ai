@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.GreetingScreenshotTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-09-15T03:01:52.311Z" hostname="DESKTOP-04JVNT8" time="14.136">
+  <properties/>
+  <testcase name="compact_home_opens_photo_preserves_utilities_and_has_no_video_entry" classname="com.example.GreetingScreenshotTest" time="9.424"/>
+  <testcase name="alphaPics_photo_workflow_screenshots" classname="com.example.GreetingScreenshotTest" time="4.489"/>
+  <system-out><![CDATA[Roborazzi: greeting.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: enhance.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: home_tools.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: settings.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: compressor.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: batch.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: history.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

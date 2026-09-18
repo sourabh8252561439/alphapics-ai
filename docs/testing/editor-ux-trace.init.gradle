@@ -1,0 +1,8 @@
+allprojects {
+    tasks.withType(Test).configureEach {
+        systemProperty 'robolectric.logging', 'stdout'
+        beforeTest { descriptor -> println("UX_TEST_START ${descriptor.className} :: ${descriptor.name}") }
+        afterTest { descriptor, result -> println("UX_TEST_END ${descriptor.name} ${result.resultType}") }
+        testLogging { events 'failed', 'skipped'; showStandardStreams = true; exceptionFormat = 'full' }
+    }
+}

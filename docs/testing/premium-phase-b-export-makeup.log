@@ -1,0 +1,477 @@
+Initialized native services in: C:\Users\USER\.gradle\native
+Initialized jansi services in: C:\Users\USER\.gradle\native
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.3.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Starting process 'command 'C:\Program Files (x86)\Java\jre6\bin\java.exe''. Working directory: C:\Users\USER\.gradle\.tmp\tmp-jvm16028945637676698547probe Command: C:\Program Files (x86)\Java\jre6\bin\java.exe -Xmx32m -Xms32m -cp . JavaProbe
+Starting process 'command 'C:\Program Files (x86)\Java\jdk1.6.0_24\bin\java.exe''. Working directory: C:\Users\USER\.gradle\.tmp\tmp-jvm3349561447135271682probe Command: C:\Program Files (x86)\Java\jdk1.6.0_24\bin\java.exe -Xmx32m -Xms32m -cp . JavaProbe
+Successfully started process 'command 'C:\Program Files (x86)\Java\jre6\bin\java.exe''
+Successfully started process 'command 'C:\Program Files (x86)\Java\jdk1.6.0_24\bin\java.exe''
+Received JVM installation metadata from 'C:\Program Files (x86)\Java\jre6': {JAVA_HOME=C:\Program Files (x86)\Java\jre6, JAVA_VERSION=1.6.0_24, JAVA_VENDOR=Sun Microsystems Inc., RUNTIME_NAME=Java(TM) SE Runtime Environment, RUNTIME_VERSION=1.6.0_24-b07, VM_NAME=Java HotSpot(TM) Client VM, VM_VERSION=19.1-b02, VM_VENDOR=Sun Microsystems Inc., OS_ARCH=x86}
+Received JVM installation metadata from 'C:\Program Files (x86)\Java\jdk1.6.0_24': {JAVA_HOME=C:\Program Files (x86)\Java\jdk1.6.0_24\jre, JAVA_VERSION=1.6.0_24, JAVA_VENDOR=Sun Microsystems Inc., RUNTIME_NAME=Java(TM) SE Runtime Environment, RUNTIME_VERSION=1.6.0_24-b07, VM_NAME=Java HotSpot(TM) Client VM, VM_VERSION=19.1-b02, VM_VENDOR=Sun Microsystems Inc., OS_ARCH=x86}
+Received JVM installation metadata from 'C:\Program Files\Android\Android Studio\jbr': {JAVA_HOME=C:\Program Files\Android\Android Studio\jbr, JAVA_VERSION=21.0.10, JAVA_VENDOR=JetBrains s.r.o., RUNTIME_NAME=OpenJDK Runtime Environment, RUNTIME_VERSION=21.0.10+-14961533-b1163.108, VM_NAME=OpenJDK 64-Bit Server VM, VM_VERSION=21.0.10+-14961533-b1163.108, VM_VENDOR=JetBrains s.r.o., OS_ARCH=amd64}
+Starting process 'command 'C:\Users\USER\.jdks\openjdk-26.0.1\bin\java.exe''. Working directory: C:\Users\USER\.gradle\.tmp\tmp-jvm543277127424549332probe Command: C:\Users\USER\.jdks\openjdk-26.0.1\bin\java.exe -Xmx32m -Xms32m -cp . JavaProbe
+Successfully started process 'command 'C:\Users\USER\.jdks\openjdk-26.0.1\bin\java.exe''
+Received JVM installation metadata from 'C:\Users\USER\.jdks\openjdk-26.0.1': {JAVA_HOME=C:\Users\USER\.jdks\openjdk-26.0.1, JAVA_VERSION=26.0.1, JAVA_VENDOR=Oracle Corporation, RUNTIME_NAME=OpenJDK Runtime Environment, RUNTIME_VERSION=26.0.1+8-34, VM_NAME=OpenJDK 64-Bit Server VM, VM_VERSION=26.0.1+8-34, VM_VENDOR=Oracle Corporation, OS_ARCH=amd64}
+Starting process 'Gradle build daemon'. Working directory: C:\Users\USER\.gradle\daemon\9.3.1 Command: C:\Program Files\Android\Android Studio\jbr\bin\java.exe --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.prefs/java.util.prefs=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.api=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.util=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.prefs/java.util.prefs=ALL-UNNAMED --add-opens=java.base/java.nio.charset=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED --add-opens=java.xml/javax.xml.namespace=ALL-UNNAMED --add-opens=java.base/java.time=ALL-UNNAMED -Xmx4g -Dfile.encoding=UTF-8 -Duser.country=IN -Duser.language=en -Duser.variant -cp C:\Users\USER\.gradle\wrapper\dists\gradle-9.3.1-bin\23ovyewtku6u96viwx3xl3oks\gradle-9.3.1\lib\gradle-daemon-main-9.3.1.jar -javaagent:C:\Users\USER\.gradle\wrapper\dists\gradle-9.3.1-bin\23ovyewtku6u96viwx3xl3oks\gradle-9.3.1\lib\agents\gradle-instrumentation-agent-9.3.1.jar org.gradle.launcher.daemon.bootstrap.GradleDaemon 9.3.1
+Successfully started process 'Gradle build daemon'
+An attempt to start the daemon took 1.448 secs.
+The client will now receive all logging from the daemon (pid: 15452). The daemon log file: C:\Users\USER\.gradle\daemon\9.3.1\daemon-15452.out.log
+Daemon will be stopped at the end of the build 
+Using 4 worker leases.
+Operational build model parameters: {requiresToolingModels=false, parallelProjectExecution=true, configureOnDemand=false, configurationCache=true, configurationCacheParallelStore=false, configurationCacheParallelLoad=true, isolatedProjects=false, parallelProjectConfiguration=false, intermediateModelCache=false, parallelToolingApiActions=true, invalidateCoupledProjects=false, modelAsProjectDependency=false, resilientModelBuilding=false}
+Received JVM installation metadata from 'C:\Program Files\Android\Android Studio\jbr': {JAVA_HOME=C:\Program Files\Android\Android Studio\jbr, JAVA_VERSION=21.0.10, JAVA_VENDOR=JetBrains s.r.o., RUNTIME_NAME=OpenJDK Runtime Environment, RUNTIME_VERSION=21.0.10+-14961533-b1163.108, VM_NAME=OpenJDK 64-Bit Server VM, VM_VERSION=21.0.10+-14961533-b1163.108, VM_VENDOR=JetBrains s.r.o., OS_ARCH=amd64}
+Encryption key source: default Gradle keystore (pkcs12)
+Calculating task graph as no cached configuration is available for tasks: :app:testDebugUnitTest --tests *EditorPremiumFoundationControlsTest --tests *EditorPremiumExportTest
+Watching the file system is configured to be enabled if available
+Now considering [C:\Users\USER\Downloads\ALPHAPICS AI PROJECT] as hierarchies to watch
+File system watching is active
+Starting Build
+Resolved plugin [id: 'org.gradle.toolchains.foojay-resolver-convention', version: '1.0.0']
+Settings evaluated using settings file 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\settings.gradle.kts'.
+Using local directory build cache for the root build (location = C:\Users\USER\.gradle\caches\build-cache-1, remove unused entries = after 7 days).
+Projects loaded. Root project using build file 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\build.gradle.kts'.
+Included projects: [root project 'My Application', project ':app']
+
+> Configure project :
+Evaluating root project 'My Application' using build file 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\build.gradle.kts'.
+Resolved plugin [id: 'com.android.application', version: '9.1.1', apply: false]
+Resolved plugin [id: 'org.jetbrains.kotlin.plugin.compose', version: '2.2.10', apply: false]
+Resolved plugin [id: 'com.google.devtools.ksp', version: '2.3.5', apply: false]
+Resolved plugin [id: 'io.github.takahirom.roborazzi', version: '1.59.0', apply: false]
+Resolved plugin [id: 'com.google.android.libraries.mapsplatform.secrets-gradle-plugin', version: '2.0.1', apply: false]
+Resolved plugin [id: 'com.google.gms.google-services', version: '4.5.0', apply: false]
+
+> Configure project :app
+Evaluating project ':app' using build file 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build.gradle.kts'.
+Resolved plugin [id: 'com.android.application', version: '9.1.1']
+Resolved plugin [id: 'org.jetbrains.kotlin.plugin.compose', version: '2.2.10']
+Resolved plugin [id: 'com.google.devtools.ksp', version: '2.3.5']
+Resolved plugin [id: 'io.github.takahirom.roborazzi', version: '1.59.0']
+Resolved plugin [id: 'com.google.android.libraries.mapsplatform.secrets-gradle-plugin', version: '2.0.1']
+Resolved plugin [id: 'com.google.gms.google-services', version: '4.5.0']
+Build d0244c18-f300-4218-b9c1-3881310539c4 is started
+Using default execution profile
+Detected Android Gradle Plugin compose compiler configuration
+Detected Android Gradle Plugin compose compiler configuration
+Detected Android Gradle Plugin compose compiler configuration
+Detected Android Gradle Plugin compose compiler configuration
+All projects evaluated.
+Task path ':app:testDebugUnitTest' matched project ':app'
+Task name matched 'testDebugUnitTest'
+Selected primary task 'testDebugUnitTest' from project :app
+Warning: SDK processing. This version only understands SDK XML versions up to 3 but an SDK XML file of version 4 was encountered. This can happen if you use versions of Android Studio and the command-line tools that were released at different times.
+Adding -Xuse-inline-scopes-numbers Kotlin compiler flag for task :app:compileDebugKotlin
+Tasks to be executed: [task ':app:preBuild', task ':app:preDebugBuild', task ':app:generateDebugBuildConfig', task ':app:generateDebugResources', task ':app:processDebugGoogleServices', task ':app:packageDebugResources', task ':app:processDebugNavigationResources', task ':app:parseDebugLocalResources', task ':app:generateDebugRFile', task ':app:kspDebugKotlin', task ':app:compileDebugKotlin', task ':app:javaPreCompileDebug', task ':app:compileDebugJavaWithJavac', task ':app:checkDebugAarMetadata', task ':app:mapDebugSourceSetPaths', task ':app:compileDebugNavigationResources', task ':app:mergeDebugResources', task ':app:createDebugCompatibleScreenManifests', task ':app:extractDeepLinksDebug', task ':app:processDebugMainManifest', task ':app:processDebugManifest', task ':app:processDebugManifestForPackage', task ':app:processDebugResources', task ':app:bundleDebugClassesToRuntimeJar', task ':app:bundleDebugClassesToCompileJar', task ':app:kspDebugUnitTestKotlin', task ':app:preDebugUnitTestBuild', task ':app:compileDebugUnitTestKotlin', task ':app:javaPreCompileDebugUnitTest', task ':app:compileDebugUnitTestJavaWithJavac', task ':app:generateDebugAssets', task ':app:mergeDebugAssets', task ':app:packageDebugUnitTestForUnitTest', task ':app:processDebugUnitTestManifest', task ':app:generateDebugUnitTestConfig', task ':app:processDebugJavaRes', task ':app:processDebugUnitTestJavaRes', task ':app:testDebugUnitTest', task ':app:finalizeTestRoborazziDebug']
+Tasks that were excluded: []
+Registered task dependencies: app:debugCompileClasspath
+Skipping misunderstood TO dep string: androidx.compose.ui:ui-test-manifest
+Skipping misunderstood TO dep string: org.jetbrains.kotlin:kotlin-stdlib
+Skipping misunderstood TO dep string: org.jetbrains.kotlin:kotlin-stdlib
+Skipping misunderstood TO dep string: androidx.compose.ui:ui-tooling
+Skipping misunderstood TO dep string: androidx.compose.material:material-icons-core
+Skipping misunderstood TO dep string: androidx.compose.material:material-icons-extended
+Skipping misunderstood TO dep string: androidx.compose.material3:material3
+Skipping misunderstood TO dep string: androidx.compose.ui:ui
+Skipping misunderstood TO dep string: androidx.compose.ui:ui-graphics
+Skipping misunderstood TO dep string: androidx.compose.ui:ui-tooling-preview
+Skipping misunderstood TO dep string: org.jetbrains.kotlin:kotlin-stdlib
+Skipping misunderstood TO dep string: org.jetbrains.kotlin:kotlin-stdlib
+Skipping misunderstood TO dep string: org.jetbrains.kotlin:kotlin-stdlib
+Skipping misunderstood TO dep string: com.google.firebase:firebase-ai
+Skipping misunderstood TO dep string: com.google.firebase:firebase-appcheck-recaptcha
+Starting dependency analysis
+Registered task dependencies: app:kotlinCompilerPluginClasspath
+Starting dependency analysis
+Registered task dependencies: app:kotlinCompilerPluginClasspathDebug
+Starting dependency analysis
+Registered task dependencies: app:kotlinCompilerClasspath
+Starting dependency analysis
+Registered task dependencies: app:debugUnitTestCompileClasspath
+Skipping misunderstood TO dep string: androidx.compose.ui:ui-test-manifest
+Skipping misunderstood TO dep string: org.jetbrains.kotlin:kotlin-stdlib
+Skipping misunderstood TO dep string: org.jetbrains.kotlin:kotlin-stdlib
+Skipping misunderstood TO dep string: androidx.compose.ui:ui-tooling
+Skipping misunderstood TO dep string: project :app
+Skipping misunderstood TO dep string: androidx.compose.material:material-icons-core
+Skipping misunderstood TO dep string: androidx.compose.material:material-icons-extended
+Skipping misunderstood TO dep string: androidx.compose.material3:material3
+Skipping misunderstood TO dep string: androidx.compose.ui:ui
+Skipping misunderstood TO dep string: androidx.compose.ui:ui-graphics
+Skipping misunderstood TO dep string: androidx.compose.ui:ui-tooling-preview
+Skipping misunderstood TO dep string: org.jetbrains.kotlin:kotlin-stdlib
+Skipping misunderstood TO dep string: org.jetbrains.kotlin:kotlin-stdlib
+Skipping misunderstood TO dep string: org.jetbrains.kotlin:kotlin-stdlib
+Skipping misunderstood TO dep string: com.google.firebase:firebase-ai
+Skipping misunderstood TO dep string: com.google.firebase:firebase-appcheck-recaptcha
+Skipping misunderstood TO dep string: androidx.compose.ui:ui-test-junit4
+Starting dependency analysis
+Registered task dependencies: app:kotlinCompilerPluginClasspathDebugUnitTest
+Starting dependency analysis
+Roborazzi: Set output dir file collection to test task
+Roborazzi: Set output dir C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\roborazzi to test task
+Roborazzi: Set output dir C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\test-results\roborazzi\debug\results to test task
+Roborazzi: Set output file C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\test-results\roborazzi\debug\results-summary.json to test task
+Roborazzi: Set output file C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\reports\roborazzi\debug\index.html to test task
+Build d0244c18-f300-4218-b9c1-3881310539c4 is closed
+Using local directory build cache for the root build (location = C:\Users\USER\.gradle\caches\build-cache-1, remove unused entries = after 7 days).
+Ignoring listeners of task graph ready event, as this build (:) has already executed work.
+Resolve mutations for :app:preBuild (Thread[#89,Execution worker,5,main]) started.
+Resolve mutations for :app:generateDebugAssets (Thread[#91,Execution worker Thread 3,5,main]) started.
+Resolve mutations for :app:processDebugGoogleServices (Thread[#88,included builds,5,main]) started.
+:app:preBuild (Thread[#89,Execution worker,5,main]) started.
+:app:generateDebugAssets (Thread[#91,Execution worker Thread 3,5,main]) started.
+:app:processDebugGoogleServices (Thread[#88,included builds,5,main]) started.
+
+> Task :app:preBuild UP-TO-DATE
+Skipping task ':app:preBuild' as it has no actions.
+
+> Task :app:generateDebugAssets UP-TO-DATE
+Skipping task ':app:generateDebugAssets' as it has no actions.
+Resolve mutations for :app:preDebugBuild (Thread[#89,Execution worker,5,main]) started.
+Resolve mutations for :app:preDebugUnitTestBuild (Thread[#90,Execution worker Thread 2,5,main]) started.
+:app:preDebugUnitTestBuild (Thread[#91,Execution worker Thread 3,5,main]) started.
+:app:preDebugBuild (Thread[#89,Execution worker,5,main]) started.
+
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+Skipping task ':app:preDebugUnitTestBuild' as it has no actions.
+
+> Task :app:preDebugBuild UP-TO-DATE
+Skipping task ':app:preDebugBuild' as it has no actions.
+Resolve mutations for :app:javaPreCompileDebugUnitTest (Thread[#91,Execution worker Thread 3,5,main]) started.
+Resolve mutations for :app:generateDebugBuildConfig (Thread[#89,Execution worker,5,main]) started.
+Resolve mutations for :app:generateDebugResources (Thread[#90,Execution worker Thread 2,5,main]) started.
+Resolve mutations for :app:processDebugNavigationResources (Thread[#91,Execution worker Thread 3,5,main]) started.
+:app:generateDebugBuildConfig (Thread[#89,Execution worker,5,main]) started.
+:app:generateDebugResources (Thread[#90,Execution worker Thread 2,5,main]) started.
+:app:processDebugNavigationResources (Thread[#91,Execution worker Thread 3,5,main]) started.
+
+> Task :app:generateDebugResources UP-TO-DATE
+Build cache key for task ':app:generateDebugResources' is 58fc1b2fabb295da83d75298a8a68fbe
+Skipping task ':app:generateDebugResources' as it is up-to-date.
+
+> Task :app:processDebugGoogleServices UP-TO-DATE
+Build cache key for task ':app:processDebugGoogleServices' is 0955f0a8985151089e1bee84d5cdaa42
+Skipping task ':app:processDebugGoogleServices' as it is up-to-date.
+
+> Task :app:generateDebugBuildConfig UP-TO-DATE
+Build cache key for task ':app:generateDebugBuildConfig' is 3e3d7bc973b39cb1570c0ebebea7c287
+Skipping task ':app:generateDebugBuildConfig' as it is up-to-date.
+Resolve mutations for :app:kspDebugKotlin (Thread[#89,Execution worker,5,main]) started.
+Resolve mutations for :app:javaPreCompileDebug (Thread[#88,included builds,5,main]) started.
+Resolve mutations for :app:packageDebugResources (Thread[#90,Execution worker Thread 2,5,main]) started.
+:app:javaPreCompileDebug (Thread[#88,included builds,5,main]) started.
+:app:kspDebugKotlin (Thread[#89,Execution worker,5,main]) started.
+:app:packageDebugResources (Thread[#90,Execution worker Thread 2,5,main]) started.
+
+> Task :app:javaPreCompileDebug UP-TO-DATE
+Build cache key for task ':app:javaPreCompileDebug' is 78cb2f6f604b583fb6b5bffe53346731
+Skipping task ':app:javaPreCompileDebug' as it is up-to-date.
+Resolve mutations for :app:checkDebugAarMetadata (Thread[#88,included builds,5,main]) started.
+:app:checkDebugAarMetadata (Thread[#88,included builds,5,main]) started.
+
+> Task :app:packageDebugResources UP-TO-DATE
+Caching disabled for task ':app:packageDebugResources' because:
+  Gradle does not know how file 'build\intermediates\incremental\debug\packageDebugResources\stripped.dir' was created (output property 'incrementalFolder'). Task output caching requires exclusive access to output paths to guarantee correctness (i.e. multiple tasks are not allowed to produce output in the same location).
+Skipping task ':app:packageDebugResources' as it is up-to-date.
+Resolve mutations for :app:mapDebugSourceSetPaths (Thread[#90,Execution worker Thread 2,5,main]) started.
+:app:mapDebugSourceSetPaths (Thread[#90,Execution worker Thread 2,5,main]) started.
+
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+Caching disabled for task ':app:mapDebugSourceSetPaths' because:
+  Caching has been disabled for the task
+Skipping task ':app:mapDebugSourceSetPaths' as it is up-to-date.
+Resolve mutations for :app:mergeDebugResources (Thread[#90,Execution worker Thread 2,5,main]) started.
+:app:mergeDebugResources (Thread[#90,Execution worker Thread 2,5,main]) started.
+
+> Task :app:processDebugNavigationResources UP-TO-DATE
+Build cache key for task ':app:processDebugNavigationResources' is 7c1f80db07afe99125a10b79f5ec3b89
+Skipping task ':app:processDebugNavigationResources' as it is up-to-date.
+Resolve mutations for :app:parseDebugLocalResources (Thread[#91,Execution worker Thread 3,5,main]) started.
+
+> Task :app:mergeDebugResources UP-TO-DATE
+Caching disabled for task ':app:mergeDebugResources' because:
+  Gradle does not know how file 'build\intermediates\incremental\debug\mergeDebugResources\stripped.dir' was created (output property 'incrementalFolder'). Task output caching requires exclusive access to output paths to guarantee correctness (i.e. multiple tasks are not allowed to produce output in the same location).
+Skipping task ':app:mergeDebugResources' as it is up-to-date.
+Resolve mutations for :app:compileDebugNavigationResources (Thread[#90,Execution worker Thread 2,5,main]) started.
+:app:parseDebugLocalResources (Thread[#91,Execution worker Thread 3,5,main]) started.
+:app:compileDebugNavigationResources (Thread[#90,Execution worker Thread 2,5,main]) started.
+
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+Caching disabled for task ':app:checkDebugAarMetadata' because:
+  Caching has been disabled for the task
+Skipping task ':app:checkDebugAarMetadata' as it is up-to-date.
+Resolve mutations for :app:createDebugCompatibleScreenManifests (Thread[#88,included builds,5,main]) started.
+
+> Task :app:compileDebugNavigationResources UP-TO-DATE
+Build cache key for task ':app:compileDebugNavigationResources' is 42b543f3923f632bb412c85ce4c5e767
+Skipping task ':app:compileDebugNavigationResources' as it is up-to-date.
+:app:createDebugCompatibleScreenManifests (Thread[#88,included builds,5,main]) started.
+Resolve mutations for :app:extractDeepLinksDebug (Thread[#90,Execution worker Thread 2,5,main]) started.
+:app:extractDeepLinksDebug (Thread[#90,Execution worker Thread 2,5,main]) started.
+
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+Build cache key for task ':app:extractDeepLinksDebug' is 9283c238a6f00e0a466d7e8ca6d1c055
+Skipping task ':app:extractDeepLinksDebug' as it is up-to-date.
+
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+Caching disabled for task ':app:createDebugCompatibleScreenManifests' because:
+  Caching has been disabled for the task
+Skipping task ':app:createDebugCompatibleScreenManifests' as it is up-to-date.
+Resolve mutations for :app:processDebugMainManifest (Thread[#90,Execution worker Thread 2,5,main]) started.
+:app:javaPreCompileDebugUnitTest (Thread[#88,included builds,5,main]) started.
+:app:processDebugMainManifest (Thread[#90,Execution worker Thread 2,5,main]) started.
+
+> Task :app:javaPreCompileDebugUnitTest UP-TO-DATE
+Build cache key for task ':app:javaPreCompileDebugUnitTest' is 8cb3770b4d8f41c8da98965e2223f981
+Skipping task ':app:javaPreCompileDebugUnitTest' as it is up-to-date.
+Resolve mutations for :app:mergeDebugAssets (Thread[#88,included builds,5,main]) started.
+:app:mergeDebugAssets (Thread[#88,included builds,5,main]) started.
+
+> Task :app:parseDebugLocalResources UP-TO-DATE
+Build cache key for task ':app:parseDebugLocalResources' is 48fe088a69dde0af33a53fc46757aa9e
+Skipping task ':app:parseDebugLocalResources' as it is up-to-date.
+Resolve mutations for :app:generateDebugRFile (Thread[#91,Execution worker Thread 3,5,main]) started.
+:app:generateDebugRFile (Thread[#91,Execution worker Thread 3,5,main]) started.
+
+> Task :app:generateDebugRFile UP-TO-DATE
+Build cache key for task ':app:generateDebugRFile' is 70f33de63e555f2c33ce06cefba42007
+Skipping task ':app:generateDebugRFile' as it is up-to-date.
+work action resolve navigation.json (project :app) (Thread[#91,Execution worker Thread 3,5,main]) started.
+
+> Task :app:mergeDebugAssets UP-TO-DATE
+Caching disabled for task ':app:mergeDebugAssets' because:
+  Simple merging task
+Skipping task ':app:mergeDebugAssets' as it is up-to-date.
+
+> Task :app:kspDebugKotlin
+Build cache key for task ':app:kspDebugKotlin' is 622e659415c60f3f224c5d987fe3065e
+Task ':app:kspDebugKotlin' is not up-to-date because:
+  Value of input property 'kspConfig.logLevel' has changed for task ':app:kspDebugKotlin'
+The input changes require a full rebuild for incremental task ':app:kspDebugKotlin'.
+
+> Task :app:processDebugMainManifest UP-TO-DATE
+Build cache key for task ':app:processDebugMainManifest' is 087c67b4800b85799a16c94b492d40ee
+Skipping task ':app:processDebugMainManifest' as it is up-to-date.
+Resolve mutations for :app:processDebugManifest (Thread[#90,Execution worker Thread 2,5,main]) started.
+Resolve mutations for :app:processDebugUnitTestManifest (Thread[#88,included builds,5,main]) started.
+:app:processDebugUnitTestManifest (Thread[#88,included builds,5,main]) started.
+:app:processDebugManifest (Thread[#90,Execution worker Thread 2,5,main]) started.
+
+> Task :app:processDebugManifest UP-TO-DATE
+Build cache key for task ':app:processDebugManifest' is 9f1efae0413e95f01cabb6ea1d52ae1e
+Skipping task ':app:processDebugManifest' as it is up-to-date.
+Resolve mutations for :app:processDebugManifestForPackage (Thread[#90,Execution worker Thread 2,5,main]) started.
+:app:processDebugManifestForPackage (Thread[#90,Execution worker Thread 2,5,main]) started.
+
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+Build cache key for task ':app:processDebugManifestForPackage' is fc2a97d58d8f0b065c20b3e474f1f4ed
+Skipping task ':app:processDebugManifestForPackage' as it is up-to-date.
+Resolve mutations for :app:processDebugResources (Thread[#90,Execution worker Thread 2,5,main]) started.
+:app:processDebugResources (Thread[#90,Execution worker Thread 2,5,main]) started.
+
+> Task :app:processDebugResources UP-TO-DATE
+Build cache key for task ':app:processDebugResources' is 3fe11c77da3dc287ba80211411d43e4f
+Skipping task ':app:processDebugResources' as it is up-to-date.
+Resolve mutations for :app:packageDebugUnitTestForUnitTest (Thread[#90,Execution worker Thread 2,5,main]) started.
+
+> Task :app:processDebugUnitTestManifest UP-TO-DATE
+Caching disabled for task ':app:processDebugUnitTestManifest' because:
+  Caching has been disabled for the task
+Skipping task ':app:processDebugUnitTestManifest' as it is up-to-date.
+:app:packageDebugUnitTestForUnitTest (Thread[#90,Execution worker Thread 2,5,main]) started.
+
+> Task :app:packageDebugUnitTestForUnitTest UP-TO-DATE
+Caching disabled for task ':app:packageDebugUnitTestForUnitTest' because:
+  Simple merging task
+Skipping task ':app:packageDebugUnitTestForUnitTest' as it is up-to-date.
+Resolve mutations for :app:generateDebugUnitTestConfig (Thread[#90,Execution worker Thread 2,5,main]) started.
+:app:generateDebugUnitTestConfig (Thread[#90,Execution worker Thread 2,5,main]) started.
+
+> Task :app:generateDebugUnitTestConfig UP-TO-DATE
+Caching disabled for task ':app:generateDebugUnitTestConfig' because:
+  Caching has been disabled for the task
+Skipping task ':app:generateDebugUnitTestConfig' as it is up-to-date.
+
+> Task :app:kspDebugKotlin
+i: [ksp] loaded provider(s): [androidx.room.RoomKspProcessor$Provider, com.squareup.moshi.kotlin.codegen.ksp.JsonClassSymbolProcessorProvider]
+Stored cache entry for task ':app:kspDebugKotlin' with cache key 622e659415c60f3f224c5d987fe3065e
+Resolve mutations for :app:compileDebugKotlin (Thread[#89,Execution worker,5,main]) started.
+:app:compileDebugKotlin (Thread[#89,Execution worker,5,main]) started.
+
+> Task :app:compileDebugKotlin UP-TO-DATE
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\main\kotlin', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\debug\java', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\debug\kotlin', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\debug\java', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\main\kotlin', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\debug\java', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\debug\kotlin', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\debug\java', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\main\kotlin', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\debug\java', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\debug\kotlin', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\debug\java', not found
+Build cache key for task ':app:compileDebugKotlin' is 45be0bdad89a6d094e0f48a0b9f96172
+Skipping task ':app:compileDebugKotlin' as it is up-to-date.
+Resolve mutations for :app:compileDebugJavaWithJavac (Thread[#89,Execution worker,5,main]) started.
+Resolve mutations for :app:processDebugJavaRes (Thread[#91,Execution worker Thread 3,5,main]) started.
+:app:processDebugJavaRes (Thread[#91,Execution worker Thread 3,5,main]) started.
+:app:compileDebugJavaWithJavac (Thread[#89,Execution worker,5,main]) started.
+
+> Task :app:processDebugJavaRes UP-TO-DATE
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\main\resources', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\debug\resources', not found
+Caching disabled for task ':app:processDebugJavaRes' because:
+  Caching has been disabled for the task
+Skipping task ':app:processDebugJavaRes' as it is up-to-date.
+work action resolve out (project :app) (Thread[#91,Execution worker Thread 3,5,main]) started.
+
+> Task :app:compileDebugJavaWithJavac UP-TO-DATE
+Build cache key for task ':app:compileDebugJavaWithJavac' is d6f9664d347ffa028ce16b38919f83c0
+Skipping task ':app:compileDebugJavaWithJavac' as it is up-to-date.
+No compile result for :app:compileDebugJavaWithJavac
+No compile result for :app:compileDebugJavaWithJavac
+Resolve mutations for :app:bundleDebugClassesToRuntimeJar (Thread[#89,Execution worker,5,main]) started.
+Resolve mutations for :app:bundleDebugClassesToCompileJar (Thread[#91,Execution worker Thread 3,5,main]) started.
+:app:bundleDebugClassesToRuntimeJar (Thread[#89,Execution worker,5,main]) started.
+:app:bundleDebugClassesToCompileJar (Thread[#91,Execution worker Thread 3,5,main]) started.
+
+> Task :app:bundleDebugClassesToRuntimeJar UP-TO-DATE
+Caching disabled for task ':app:bundleDebugClassesToRuntimeJar' because:
+  Caching has been disabled for the task
+Skipping task ':app:bundleDebugClassesToRuntimeJar' as it is up-to-date.
+
+> Task :app:bundleDebugClassesToCompileJar UP-TO-DATE
+Caching disabled for task ':app:bundleDebugClassesToCompileJar' because:
+  Caching has been disabled for the task
+Skipping task ':app:bundleDebugClassesToCompileJar' as it is up-to-date.
+work action resolve classes.jar (project :app) (Thread[#91,Execution worker Thread 3,5,main]) started.
+work action resolve classes.jar (project :app) (Thread[#89,Execution worker,5,main]) started.
+Resolve mutations for :app:kspDebugUnitTestKotlin (Thread[#91,Execution worker Thread 3,5,main]) started.
+:app:kspDebugUnitTestKotlin (Thread[#91,Execution worker Thread 3,5,main]) started.
+
+> Task :app:kspDebugUnitTestKotlin
+Build cache key for task ':app:kspDebugUnitTestKotlin' is d115511d836a8e19b3acfd4a59dcd4a6
+Task ':app:kspDebugUnitTestKotlin' is not up-to-date because:
+  Value of input property 'kspConfig.logLevel' has changed for task ':app:kspDebugUnitTestKotlin'
+The input changes require a full rebuild for incremental task ':app:kspDebugUnitTestKotlin'.
+i: [ksp] loaded provider(s): [androidx.room.RoomKspProcessor$Provider, com.squareup.moshi.kotlin.codegen.ksp.JsonClassSymbolProcessorProvider]
+Stored cache entry for task ':app:kspDebugUnitTestKotlin' with cache key d115511d836a8e19b3acfd4a59dcd4a6
+Resolve mutations for :app:compileDebugUnitTestKotlin (Thread[#91,Execution worker Thread 3,5,main]) started.
+:app:compileDebugUnitTestKotlin (Thread[#91,Execution worker Thread 3,5,main]) started.
+
+> Task :app:compileDebugUnitTestKotlin
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\kotlin', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\java', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\kotlin', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\java', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\kotlin', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\java', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\kotlin', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\java', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\kotlin', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\java', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\kotlin', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\java', not found
+Build cache key for task ':app:compileDebugUnitTestKotlin' is 1fc38fc1bad296b9a4125b35e02eb873
+Task ':app:compileDebugUnitTestKotlin' is not up-to-date because:
+  Input property 'sources' file C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\ui\alphapics\EditorPremiumFoundationControlsTest.kt has changed.
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\kotlin', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\kotlin', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\java', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\java', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\kotlin', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\kotlin', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\java', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\java', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\generated\ksp\debugUnitTest\java', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\generated\ksp\debugUnitTest\kotlin', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\kotlin', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\kotlin', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\java', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\java', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\kotlin', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\kotlin', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\java', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\java', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\generated\ksp\debugUnitTest\java', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\generated\ksp\debugUnitTest\kotlin', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\kotlin', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\kotlin', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\java', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\java', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\kotlin', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\kotlin', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\java', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\java', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\generated\ksp\debugUnitTest\java', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\generated\ksp\debugUnitTest\kotlin', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\kotlin', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\kotlin', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\java', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\java', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\kotlin', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\kotlin', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\java', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\java', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\generated\ksp\debugUnitTest\java', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\generated\ksp\debugUnitTest\kotlin', not found
+Kotlin source files: C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\ads\DailyTokenManagerTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\batch\BatchAccountingTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\batchstudio\BatchStudioEngineTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\batchstudio\BatchStudioModelTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\batchstudio\BatchStudioRunnerTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\collage\CollageEngineTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\collage\CollageExportManagerTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\collage\CollageModelTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\compression\CompressionPolicyTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\compression\CompressionSettingsTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\editor\EditorBackgroundEngineTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\editor\EditorBitmapRendererTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\editor\EditorColorEngineTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\editor\EditorCurveEngineTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\editor\EditorDirectManipulationTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\editor\EditorExportManagerTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\editor\EditorExportPerformanceTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\editor\EditorGeometryEngineTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\editor\EditorHistogramEngineTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\editor\EditorHistogramSamplingTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\editor\EditorInteractionStabilizationTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\editor\EditorInteractivePreviewTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\editor\EditorOverlayEngineTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\editor\EditorOverlayNativeEngineTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\editor\EditorPixelEngineTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\editor\EditorPortraitEngineTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\editor\EditorPortraitFoundationTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\editor\EditorPortraitPerformanceTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\editor\EditorPremiumColorTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\editor\EditorPremiumExportTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\editor\EditorPremiumFilterTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\editor\EditorPremiumPerformanceTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\editor\EditorPresetStoreTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\editor\EditorPreviewPerformanceRegressionTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\editor\EditorRetouchEngineTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\editor\EditorSelectiveEngineTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\editor\EditorSessionTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\editor\EditorShareTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\editor\EditorSpatialEngineTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\editor\EditorViewportStateTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\editor\LatestEditorRenderPipelineTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\editor\LocalVisionModelTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\enhance\EnhancementEngineTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\ExampleRobolectricTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\ExampleUnitTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\GreetingScreenshotTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\photo\PhotoMetadataReaderTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\photo\PhotoResamplerTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\photo\PhotoUtilityEngineTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\photo\PhotoUtilityModelTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\ui\alphapics\AlphaPicsBackgroundScreenshotTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\ui\alphapics\AlphaPicsBatchStudioScreenshotTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\ui\alphapics\AlphaPicsCollageScreenshotTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\ui\alphapics\AlphaPicsEditorInteractionTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\ui\alphapics\AlphaPicsFeatureCatalogTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\ui\alphapics\AlphaPicsLocalVideoScreenshotTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\ui\alphapics\AlphaPicsNavigationTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\ui\alphapics\AlphaPicsPhotoUtilityScreenshotTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\ui\alphapics\AlphaPicsPortraitScreenshotTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\ui\alphapics\AlphaPicsSelectiveScreenshotTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\ui\alphapics\AlphaPicsStateScreenshotTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\ui\alphapics\AlphaPicsWorkspaceScreenshotTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\ui\alphapics\EditorDirectCanvasInteractionTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\ui\alphapics\EditorPremiumControlsTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\ui\alphapics\EditorPremiumFoundationControlsTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\ui\alphapics\EditorSharpPreviewTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\ui\alphapics\EditorUxPhaseOneTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\ui\alphapics\P0SliderInteractionTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\ui\alphapics\StudioLivePreviewTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\video\LocalVideoEffectsTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\video\LocalVideoModelTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\video\LocalVideoPlanBuilderTest.kt, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\java\com\example\video\LocalVideoTransferTest.kt
+Java source files: 
+Script source files: 
+Script file extensions: 
+Using Kotlin/JVM incremental compilation
+[KOTLIN] Kotlin compilation 'jdkHome' argument: C:\Program Files\Android\Android Studio\jbr
+i: starting the daemon as: C:\Program Files\Android\Android Studio\jbr\bin\java -cp C:\Users\USER\.gradle\caches\modules-2\files-2.1\org.jetbrains.kotlin\kotlin-compiler-embeddable\2.2.10\6882d39ef03b18879c1a5d2a83c2212361bed5fe\kotlin-compiler-embeddable-2.2.10.jar;C:\Users\USER\.gradle\caches\modules-2\files-2.1\org.jetbrains.kotlin\kotlin-stdlib\2.2.10\30de6faa127a4a012db8e71bf1b9c0a99b1402b2\kotlin-stdlib-2.2.10.jar;C:\Users\USER\.gradle\caches\modules-2\files-2.1\org.jetbrains.kotlin\kotlin-script-runtime\2.2.10\712f9bc08f378c13a4a00f0bbb28c76e59183e83\kotlin-script-runtime-2.2.10.jar;C:\Users\USER\.gradle\caches\modules-2\files-2.1\org.jetbrains.kotlin\kotlin-reflect\1.6.10\1cbe9c92c12a94eea200d23c2bbaedaf3daf5132\kotlin-reflect-1.6.10.jar;C:\Users\USER\.gradle\caches\modules-2\files-2.1\org.jetbrains.kotlin\kotlin-daemon-embeddable\2.2.10\212fd3c2c6e4e5d0f4db3c4191233e2b622380cc\kotlin-daemon-embeddable-2.2.10.jar;C:\Users\USER\.gradle\caches\modules-2\files-2.1\org.jetbrains.kotlinx\kotlinx-coroutines-core-jvm\1.8.0\ac1dc37a30a93150b704022f8d895ee1bd3a36b3\kotlinx-coroutines-core-jvm-1.8.0.jar;C:\Users\USER\.gradle\caches\modules-2\files-2.1\org.jetbrains\annotations\13.0\919f0dfe192fb4e063e7dacadee7f8bb9a2672a9\annotations-13.0.jar -Djava.awt.headless=true -Djava.rmi.server.hostname=127.0.0.1 -Xmx4g -XX:ReservedCodeCacheSize=320m -Dkotlin.environment.keepalive -ea -XX:+UseCodeCacheFlushing -XX:+UseParallelGC -Dkotlin.daemon.initiator.marker.file=C:\Users\USER\AppData\Local\Temp\kotlin-compiler-in-ypplication-4381786807691115987.alive --add-exports java.base/sun.nio.ch=ALL-UNNAMED org.jetbrains.kotlin.daemon.KotlinCompileDaemon --daemon-runFilesPath C:\Users\USER\AppData\Local\kotlin\daemon --daemon-autoshutdownIdleSeconds=7200 --daemon-compilerClasspath C:\Users\USER\.gradle\caches\modules-2\files-2.1\org.jetbrains.kotlin\kotlin-compiler-embeddable\2.2.10\6882d39ef03b18879c1a5d2a83c2212361bed5fe\kotlin-compiler-embeddable-2.2.10.jar;C:\Users\USER\.gradle\caches\modules-2\files-2.1\org.jetbrains.kotlin\kotlin-stdlib\2.2.10\30de6faa127a4a012db8e71bf1b9c0a99b1402b2\kotlin-stdlib-2.2.10.jar;C:\Users\USER\.gradle\caches\modules-2\files-2.1\org.jetbrains.kotlin\kotlin-script-runtime\2.2.10\712f9bc08f378c13a4a00f0bbb28c76e59183e83\kotlin-script-runtime-2.2.10.jar;C:\Users\USER\.gradle\caches\modules-2\files-2.1\org.jetbrains.kotlin\kotlin-reflect\1.6.10\1cbe9c92c12a94eea200d23c2bbaedaf3daf5132\kotlin-reflect-1.6.10.jar;C:\Users\USER\.gradle\caches\modules-2\files-2.1\org.jetbrains.kotlin\kotlin-daemon-embeddable\2.2.10\212fd3c2c6e4e5d0f4db3c4191233e2b622380cc\kotlin-daemon-embeddable-2.2.10.jar;C:\Users\USER\.gradle\caches\modules-2\files-2.1\org.jetbrains.kotlinx\kotlinx-coroutines-core-jvm\1.8.0\ac1dc37a30a93150b704022f8d895ee1bd3a36b3\kotlinx-coroutines-core-jvm-1.8.0.jar;C:\Users\USER\.gradle\caches\modules-2\files-2.1\org.jetbrains\annotations\13.0\919f0dfe192fb4e063e7dacadee7f8bb9a2672a9\annotations-13.0.jar
+i: #1 retrying connecting to the daemon 
+Options for KOTLIN DAEMON: IncrementalCompilationOptions(super=CompilationOptions(compilerMode=INCREMENTAL_COMPILER, targetPlatform=JVM, reportCategories=[0, 3], reportSeverity=2, requestedCompilationResults=[0], kotlinScriptExtensions=[]), sourceChanges=org.jetbrains.kotlin.buildtools.api.SourcesChanges$Known@38074d1, classpathChanges=NoChanges, workingDir=C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\kotlin\compileDebugUnitTestKotlin\cacheable, multiModuleICSettings=MultiModuleICSettings(buildHistoryFile=C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\kotlin\compileDebugUnitTestKotlin\local-state\build-history.bin, useModuleDetection=true), icFeatures=IncrementalCompilationFeatures(usePreciseJavaTracking=true, withAbiSnapshot=false, preciseCompilationResultsBackup=true, keepIncrementalCompilationCachesInMemory=true, enableUnsafeIncrementalCompilationForMultiplatform=false, enableMonotonousIncrementalCompileSetExpansion=true), outputFiles=[C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\built_in_kotlinc\debugUnitTest\compileDebugUnitTestKotlin\classes, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\kotlin\compileDebugUnitTestKotlin\cacheable, C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\kotlin\compileDebugUnitTestKotlin\local-state])
+Finished executing kotlin compiler using DAEMON strategy
+Stored cache entry for task ':app:compileDebugUnitTestKotlin' with cache key 1fc38fc1bad296b9a4125b35e02eb873
+Resolve mutations for :app:compileDebugUnitTestJavaWithJavac (Thread[#91,Execution worker Thread 3,5,main]) started.
+Resolve mutations for :app:processDebugUnitTestJavaRes (Thread[#89,Execution worker,5,main]) started.
+:app:processDebugUnitTestJavaRes (Thread[#90,Execution worker Thread 2,5,main]) started.
+:app:compileDebugUnitTestJavaWithJavac (Thread[#91,Execution worker Thread 3,5,main]) started.
+
+> Task :app:compileDebugUnitTestJavaWithJavac NO-SOURCE
+Skipping task ':app:compileDebugUnitTestJavaWithJavac' as it has no source files and no previous output files.
+
+> Task :app:processDebugUnitTestJavaRes UP-TO-DATE
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\resources', not found
+Caching disabled for task ':app:processDebugUnitTestJavaRes' because:
+  Caching has been disabled for the task
+Skipping task ':app:processDebugUnitTestJavaRes' as it is up-to-date.
+Resolve mutations for :app:testDebugUnitTest (Thread[#90,Execution worker Thread 2,5,main]) started.
+:app:testDebugUnitTest (Thread[#90,Execution worker Thread 2,5,main]) started.
+
+> Task :app:testDebugUnitTest
+Caching disabled for task ':app:testDebugUnitTest' because:
+  Gradle does not know how file 'build\reports\tests\testDebugUnitTest\js' was created (output property 'reports.enabledReports.html.outputLocation'). Task output caching requires exclusive access to output paths to guarantee correctness (i.e. multiple tasks are not allowed to produce output in the same location).
+Task ':app:testDebugUnitTest' is not up-to-date because:
+  Task has failed previously.
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\generated\ksp\debugUnitTest\resources', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\generated\ksp\debugUnitTest\classes', not found
+file or directory 'C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\intermediates\javac\debugUnitTest\compileDebugUnitTestJavaWithJavac\classes', not found
+Starting process 'Gradle Test Executor 1'. Working directory: C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app Command: C:\Program Files\Android\Android Studio\jbr\bin\java.exe -Djava.awt.headless=true -Djava.library.path=C:\Program Files\Android\Android Studio\jbr\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell;C:\Users\USER\.codex\tmp\arg0\codex-arg0FrO3QC;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\libheif\libheif\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\jxrlib\jxrlib\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\poppler\Library\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\override;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files\nodejs\;C:\flutter\bin;C:\Program Files\Git\cmd;C:\Program Files (x86)\cloudflared\;C:\Users\USER\AppData\Local\hermes\node;C:\Users\USER\AppData\Local\hermes\bin;C:\Users\USER\.grok\bin;C:\Users\USER\.kimi-code\bin;C:\Users\USER\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\USER\AppData\Local\Programs\Python\Python313\;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell;C:\Users\USER\AppData\Local\Microsoft\WindowsApps;C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\USER\AppData\Local\GitHubDesktop\bin;C:\Users\USER\AppData\Roaming\npm;C:\Users\USER\Downloads\flutter_windows_3.44.2-stable\flutter\bin;C:\Users\USER\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\USER\AppData\Local\Programs\Ollama;C:\Users\USER\AppData\Local\Programs\Antigravity IDE\bin;C:\Users\USER\.local\bin;C:\Users\USER\AppData\Local\Microsoft\WinGet\Links;C:\Users\USER\AppData\Local\Programs\Cua\cua-driver\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\fallback;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\bin;C:\Users\USER\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\git\cmd;C:\Users\USER\AppData\Local\OpenAI\Codex\bin\c60635126245daef;C:\Users\USER\AppData\Local\OpenAI\Codex\bin\8e5b6932251c2c1c;.;C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\testDebug\jniLibs;C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\src\test\jniLibs -Dorg.gradle.internal.worker.tmpdir=C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\tmp\testDebugUnitTest\work --add-opens=java.base/java.io=ALL-UNNAMED @C:\Users\USER\.gradle\.tmp\gradle-worker-classpath13167910753464329767txt -Xmx2g -Dfile.encoding=UTF-8 -Duser.country=IN -Duser.language=en -Duser.variant -ea worker.org.gradle.process.internal.worker.GradleWorkerMain 'Gradle Test Executor 1'
+Successfully started process 'Gradle Test Executor 1'
+
+Gradle Test Executor 1 started executing tests.
+Gradle Test Executor 1 finished executing tests.
+
+> Task :app:testDebugUnitTest
+Generating HTML test report...
+Finished generating test html results (0.037 secs) into: C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\reports\tests\testDebugUnitTest
+Finished generating test XML results (0.006 secs) into: C:\Users\USER\Downloads\ALPHAPICS AI PROJECT\app\build\test-results\testDebugUnitTest
+Resolve mutations for :app:finalizeTestRoborazziDebug (Thread[#90,Execution worker Thread 2,5,main]) started.
+:app:finalizeTestRoborazziDebug (Thread[#90,Execution worker Thread 2,5,main]) started.
+
+> Task :app:finalizeTestRoborazziDebug SKIPPED
+Roborazzi: roborazziTestFinalizer.onlyIf doesRoborazziRun false
+Skipping task ':app:finalizeTestRoborazziDebug' as task onlyIf 'Task satisfies onlyIf spec' is false.
+Build 193f1094-ff88-4db7-b4d8-0050e6d9aa2f is started
+Build 193f1094-ff88-4db7-b4d8-0050e6d9aa2f is closed
+
+See the complete report at file:///C:/Users/USER/Downloads/ALPHAPICS%20AI%20PROJECT/build/reports/configuration-cache/51y5rz0bmz97iv5s7ruhnfoez/chfo4i5rgyuxiq85cqqmwmxme/configuration-cache-report.html
+
+BUILD SUCCESSFUL in 52s
+33 actionable tasks: 4 executed, 29 up-to-date
+Watched directory hierarchies: [C:\Users\USER\Downloads\ALPHAPICS AI PROJECT]
+Configuration cache entry stored.

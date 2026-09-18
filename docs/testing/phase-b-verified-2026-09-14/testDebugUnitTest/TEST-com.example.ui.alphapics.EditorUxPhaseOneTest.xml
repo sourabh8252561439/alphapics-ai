@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.ui.alphapics.EditorUxPhaseOneTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-09-14T05:11:32.188Z" hostname="DESKTOP-04JVNT8" time="10.176">
+  <properties/>
+  <testcase name="crop system back never pops route and is ignored during image manipulation" classname="com.example.ui.alphapics.EditorUxPhaseOneTest" time="7.455"/>
+  <testcase name="narrow editor keeps controls separate and exposes real PDF option" classname="com.example.ui.alphapics.EditorUxPhaseOneTest" time="1.626"/>
+  <testcase name="collapsing controls expands canvas and keeps tools save and state reachable" classname="com.example.ui.alphapics.EditorUxPhaseOneTest" time="0.511"/>
+  <testcase name="zoom overlay appears on movement and expires without changing viewport" classname="com.example.ui.alphapics.EditorUxPhaseOneTest" time="0.179"/>
+  <testcase name="landscape retains canvas and scrollable controls without clipping save" classname="com.example.ui.alphapics.EditorUxPhaseOneTest" time="0.206"/>
+  <system-out><![CDATA[Roborazzi: editor_compact_phone.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=230400, width=360, height=640) changed:false
+Roborazzi: It seems that there are multiple windows.We capture all windows using captureScreenRoboImage(). We can add a flag to disable this behavior so please let us know if you need it.
+Roborazzi: editor_export_pdf.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=230400, width=360, height=640) changed:false
+Roborazzi: editor_fullscreen.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: editor_landscape.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=288000, width=800, height=360) changed:false
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

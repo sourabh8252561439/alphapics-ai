@@ -1,0 +1,79 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.3.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+Warning: SDK processing. This version only understands SDK XML versions up to 3 but an SDK XML file of version 4 was encountered. This can happen if you use versions of Android Studio and the command-line tools that were released at different times.
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:generateDebugBuildConfig UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:processDebugGoogleServices UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:processDebugNavigationResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:generateDebugRFile UP-TO-DATE
+> Task :app:kspDebugKotlin UP-TO-DATE
+> Task :app:compileDebugKotlin UP-TO-DATE
+> Task :app:javaPreCompileDebug
+> Task :app:compileDebugJavaWithJavac
+> Task :app:checkDebugAarMetadata
+> Task :app:mapDebugSourceSetPaths
+> Task :app:compileDebugNavigationResources
+> Task :app:mergeDebugResources
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug
+> Task :app:processDebugMainManifest
+> Task :app:processDebugManifest
+> Task :app:processDebugManifestForPackage
+> Task :app:processDebugResources FROM-CACHE
+> Task :app:bundleDebugClassesToRuntimeJar
+> Task :app:bundleDebugClassesToCompileJar
+> Task :app:kspDebugUnitTestKotlin
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+> Task :app:compileDebugUnitTestKotlin
+w: file:///F:/ALPHAPICS%20AI%20PROJECT/app/src/test/java/com/example/editor/EditorExportManagerTest.kt:138:32 'val insertStatements: (Mutable)List<ShadowContentResolver.InsertStatement!>!' is deprecated. Deprecated in Java.
+w: file:///F:/ALPHAPICS%20AI%20PROJECT/app/src/test/java/com/example/editor/EditorExportManagerTest.kt:141:36 'val deletedUris: (Mutable)List<Uri!>!' is deprecated. Deprecated in Java.
+w: file:///F:/ALPHAPICS%20AI%20PROJECT/app/src/test/java/com/example/editor/EditorExportManagerTest.kt:142:31 'val updateStatements: (Mutable)List<ShadowContentResolver.UpdateStatement!>!' is deprecated. Deprecated in Java.
+w: file:///F:/ALPHAPICS%20AI%20PROJECT/app/src/test/java/com/example/editor/EditorShareTest.kt:27:12 'fun addResolveInfoForIntent(p0: Intent!, p1: (Mutable)List<ResolveInfo!>!): Unit' is deprecated. Deprecated in Java.
+
+> Task :app:javaPreCompileDebugUnitTest
+> Task :app:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:mergeDebugAssets
+> Task :app:packageDebugUnitTestForUnitTest
+
+> Task :app:processDebugUnitTestManifest
+F:\ALPHAPICS AI PROJECT\app\src\test\AndroidManifest.xml:21:9-24:35 Warning:
+	provider#com.google.mlkit.common.internal.MlKitInitProvider was tagged at AndroidManifest.xml:21 to remove other declarations but no other declaration present
+F:\ALPHAPICS AI PROJECT\app\src\test\AndroidManifest.xml:26:9-28:35 Warning:
+	service#com.google.mlkit.common.internal.MlKitComponentDiscoveryService was tagged at AndroidManifest.xml:26 to remove other declarations but no other declaration present
+
+> Task :app:generateDebugUnitTestConfig
+> Task :app:processDebugJavaRes
+> Task :app:processDebugUnitTestJavaRes
+
+> Task :app:testDebugUnitTest
+
+DiscoveryCatalogTest > every discovery card has a real stable local recipe or existing tool FAILED
+    java.lang.AssertionError at DiscoveryCatalogTest.kt:16
+
+DiscoveryExperienceTest > sections open full grids and real try callbacks while bottom navigation persists FAILED
+    androidx.compose.ui.test.ComposeTimeoutException at DiscoveryExperienceTest.kt:65
+
+DiscoveryExperienceTest > launch ends promptly and does not replay after recomposition FAILED
+    java.lang.AssertionError at DiscoveryExperienceTest.kt:62
+
+4 tests completed, 3 failed
+
+> Task :app:testDebugUnitTest FAILED
+> Task :app:finalizeTestRoborazziDebug SKIPPED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:testDebugUnitTest'.
+> There were failing tests. See the report at: file:///F:/ALPHAPICS%20AI%20PROJECT/app/build/reports/tests/testDebugUnitTest/index.html
+
+* Try:
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+
+BUILD FAILED in 5m 19s
+33 actionable tasks: 23 executed, 1 from cache, 9 up-to-date

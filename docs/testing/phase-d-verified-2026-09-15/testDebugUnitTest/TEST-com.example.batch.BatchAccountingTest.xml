@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.batch.BatchAccountingTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-09-15T03:02:36.172Z" hostname="DESKTOP-04JVNT8" time="0.03">
+  <properties/>
+  <testcase name="rejected larger final value cannot create negative successful savings" classname="com.example.batch.BatchAccountingTest" time="0.01"/>
+  <testcase name="zero original total cannot divide by zero" classname="com.example.batch.BatchAccountingTest" time="0.0"/>
+  <testcase name="mixed outcomes keep skipped and failed images at original size" classname="com.example.batch.BatchAccountingTest" time="0.009"/>
+  <testcase name="target snapshot reaches every planned request" classname="com.example.batch.BatchAccountingTest" time="0.004"/>
+  <testcase name="quality snapshot reaches every planned request" classname="com.example.batch.BatchAccountingTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

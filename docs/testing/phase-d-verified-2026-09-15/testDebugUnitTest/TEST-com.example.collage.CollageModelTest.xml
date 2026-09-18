@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.collage.CollageModelTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-09-15T03:03:08.630Z" hostname="DESKTOP-04JVNT8" time="0.032">
+  <properties/>
+  <testcase name="photo state is bounded and supports transform swap" classname="com.example.collage.CollageModelTest" time="0.024"/>
+  <testcase name="freestyle frames remain inside canvas while moving and scaling" classname="com.example.collage.CollageModelTest" time="0.001"/>
+  <testcase name="catalog accounts for two through six photo grids and freestyle" classname="com.example.collage.CollageModelTest" time="0.0"/>
+  <testcase name="social collage aspects produce exact bounded dimensions" classname="com.example.collage.CollageModelTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

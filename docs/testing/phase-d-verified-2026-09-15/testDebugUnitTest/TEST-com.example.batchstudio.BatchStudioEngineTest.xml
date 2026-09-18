@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.batchstudio.BatchStudioEngineTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-09-15T03:02:37.723Z" hostname="DESKTOP-04JVNT8" time="6.315">
+  <properties/>
+  <testcase name="people only solid background replacement preserves foreground and replaces outside mask" classname="com.example.batchstudio.BatchStudioEngineTest" time="5.587"/>
+  <testcase name="combined resize padding preset and watermark saves readable output" classname="com.example.batchstudio.BatchStudioEngineTest" time="0.271"/>
+  <testcase name="product crop canvas padding and text save deterministic original source output" classname="com.example.batchstudio.BatchStudioEngineTest" time="0.127"/>
+  <testcase name="logo layer is rendered at the selected placement" classname="com.example.batchstudio.BatchStudioEngineTest" time="0.118"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

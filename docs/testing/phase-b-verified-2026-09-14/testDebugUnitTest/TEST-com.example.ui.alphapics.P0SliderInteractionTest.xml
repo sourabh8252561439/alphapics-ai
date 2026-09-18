@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.ui.alphapics.P0SliderInteractionTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-09-14T05:11:44.406Z" hostname="DESKTOP-04JVNT8" time="7.255">
+  <properties/>
+  <testcase name="thumb and value update during drag and cancellation ends one history operation" classname="com.example.ui.alphapics.P0SliderInteractionTest" time="6.909"/>
+  <testcase name="removing an active inspector cannot strand its gesture" classname="com.example.ui.alphapics.P0SliderInteractionTest" time="0.155"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.editor.EditorExportManagerTest" tests="14" skipped="0" failures="0" errors="0" timestamp="2026-09-15T03:03:40.702Z" hostname="DESKTOP-04JVNT8" time="7.517">
+  <properties/>
+  <testcase name="PDF saves a real single page document with cropped original dimensions" classname="com.example.editor.EditorExportManagerTest" time="5.751"/>
+  <testcase name="PDF row encoding flattens transparency on white without changing source" classname="com.example.editor.EditorExportManagerTest" time="0.079"/>
+  <testcase name="transparent export rejects non PNG before segmentation" classname="com.example.editor.EditorExportManagerTest" time="0.076"/>
+  <testcase name="person cutout export reruns local segmentation and preserves PNG transparency" classname="com.example.editor.EditorExportManagerTest" time="0.107"/>
+  <testcase name="jpeg export saves a readable full resolution opaque image" classname="com.example.editor.EditorExportManagerTest" time="0.117"/>
+  <testcase name="background photo blur and expanded format match original resolution PNG export" classname="com.example.editor.EditorExportManagerTest" time="0.368"/>
+  <testcase name="webp export saves a readable full resolution image" classname="com.example.editor.EditorExportManagerTest" time="0.094"/>
+  <testcase name="PDF stream failure propagates without recycling caller bitmap" classname="com.example.editor.EditorExportManagerTest" time="0.056"/>
+  <testcase name="portrait finish uses the shared original resolution export path" classname="com.example.editor.EditorExportManagerTest" time="0.094"/>
+  <testcase name="background canvas exports original pixels and exact preview parity without person analysis" classname="com.example.editor.EditorExportManagerTest" time="0.216"/>
+  <testcase name="cancelled PDF removes pending MediaStore entry instead of publishing it" classname="com.example.editor.EditorExportManagerTest" time="0.085"/>
+  <testcase name="selective person mask is rerun and applied at original export resolution" classname="com.example.editor.EditorExportManagerTest" time="0.112"/>
+  <testcase name="PDF encoding honors cancellation without publishing a completed document" classname="com.example.editor.EditorExportManagerTest" time="0.056"/>
+  <testcase name="editor export reads URI bounds and saves a readable full resolution image" classname="com.example.editor.EditorExportManagerTest" time="0.1"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

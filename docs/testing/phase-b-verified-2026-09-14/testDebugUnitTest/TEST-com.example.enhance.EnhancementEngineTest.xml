@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.enhance.EnhancementEngineTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-09-14T05:05:39.128Z" hostname="DESKTOP-04JVNT8" time="5.163">
+  <properties/>
+  <testcase name="local enhancement reads a device URI and produces a real result" classname="com.example.enhance.EnhancementEngineTest" time="4.799"/>
+  <testcase name="catalog falls back safely to auto for unknown mode" classname="com.example.enhance.EnhancementEngineTest" time="0.063"/>
+  <testcase name="histogram stats returns valid ranges" classname="com.example.enhance.EnhancementEngineTest" time="0.055"/>
+  <testcase name="catalog provides all 9 enhancement modes" classname="com.example.enhance.EnhancementEngineTest" time="0.055"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

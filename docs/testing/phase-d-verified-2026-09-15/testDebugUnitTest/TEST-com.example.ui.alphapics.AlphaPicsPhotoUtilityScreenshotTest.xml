@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.ui.alphapics.AlphaPicsPhotoUtilityScreenshotTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-09-15T03:10:20.331Z" hostname="DESKTOP-04JVNT8" time="12.582">
+  <properties/>
+  <testcase name="photo_utility_undo_and_redo_restore_settings" classname="com.example.ui.alphapics.AlphaPicsPhotoUtilityScreenshotTest" time="8.694"/>
+  <testcase name="photo_utility_convert_workspace" classname="com.example.ui.alphapics.AlphaPicsPhotoUtilityScreenshotTest" time="1.951"/>
+  <testcase name="photo_utility_info_workspace" classname="com.example.ui.alphapics.AlphaPicsPhotoUtilityScreenshotTest" time="0.443"/>
+  <testcase name="photo_utility_percentage_workspace" classname="com.example.ui.alphapics.AlphaPicsPhotoUtilityScreenshotTest" time="0.453"/>
+  <testcase name="photo_utility_resize_workspace" classname="com.example.ui.alphapics.AlphaPicsPhotoUtilityScreenshotTest" time="0.445"/>
+  <testcase name="photo_utility_empty_state" classname="com.example.ui.alphapics.AlphaPicsPhotoUtilityScreenshotTest" time="0.334"/>
+  <system-out><![CDATA[Roborazzi: photo_utility_convert.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: photo_utility_info.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: photo_utility_percentage.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: photo_utility_resize.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: photo_utility_empty.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.compression.CompressionSettingsTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-09-14T15:42:23.810Z" hostname="DESKTOP-04JVNT8" time="0.045">
+  <properties/>
+  <testcase name="empty target is invalid for processing" classname="com.example.compression.CompressionSettingsTest" time="0.016"/>
+  <testcase name="unknown stored mode safely maps to supported default" classname="com.example.compression.CompressionSettingsTest" time="0.0"/>
+  <testcase name="slider preserves continuous position while synchronizing text" classname="com.example.compression.CompressionSettingsTest" time="0.001"/>
+  <testcase name="non digits are removed without inserting a value" classname="com.example.compression.CompressionSettingsTest" time="0.0"/>
+  <testcase name="target input starts empty without a zero" classname="com.example.compression.CompressionSettingsTest" time="0.0"/>
+  <testcase name="out of range values clamp at commit" classname="com.example.compression.CompressionSettingsTest" time="0.002"/>
+  <testcase name="common target values remain exact" classname="com.example.compression.CompressionSettingsTest" time="0.014"/>
+  <testcase name="quality snapshot rounds display value only at processing" classname="com.example.compression.CompressionSettingsTest" time="0.002"/>
+  <testcase name="leading zero is normalized only when committed" classname="com.example.compression.CompressionSettingsTest" time="0.0"/>
+  <testcase name="preset synchronizes text committed value and slider" classname="com.example.compression.CompressionSettingsTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

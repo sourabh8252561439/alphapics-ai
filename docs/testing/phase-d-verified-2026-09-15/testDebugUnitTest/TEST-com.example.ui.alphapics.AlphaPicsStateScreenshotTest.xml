@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.ui.alphapics.AlphaPicsStateScreenshotTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-09-15T03:11:47.551Z" hostname="DESKTOP-04JVNT8" time="10.397">
+  <properties/>
+  <testcase name="photo_empty_state" classname="com.example.ui.alphapics.AlphaPicsStateScreenshotTest" time="9.429"/>
+  <testcase name="photo_loading_state" classname="com.example.ui.alphapics.AlphaPicsStateScreenshotTest" time="0.452"/>
+  <testcase name="photo_error_state" classname="com.example.ui.alphapics.AlphaPicsStateScreenshotTest" time="0.305"/>
+  <system-out><![CDATA[Roborazzi: state_empty.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2360616, width=984, height=2399) changed:false
+Roborazzi: state_loading.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2360616, width=984, height=2399) changed:false
+Roborazzi: state_error.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2360616, width=984, height=2399) changed:false
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

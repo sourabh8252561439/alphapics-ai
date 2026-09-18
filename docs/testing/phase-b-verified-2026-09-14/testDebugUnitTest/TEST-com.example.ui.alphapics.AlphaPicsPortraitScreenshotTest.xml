@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.ui.alphapics.AlphaPicsPortraitScreenshotTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-09-14T05:09:08.571Z" hostname="DESKTOP-04JVNT8" time="10.997">
+  <properties/>
+  <testcase name="portrait_features_state" classname="com.example.ui.alphapics.AlphaPicsPortraitScreenshotTest" time="8.879"/>
+  <testcase name="portrait_frame_state" classname="com.example.ui.alphapics.AlphaPicsPortraitScreenshotTest" time="0.505"/>
+  <testcase name="portrait_focus_state" classname="com.example.ui.alphapics.AlphaPicsPortraitScreenshotTest" time="0.65"/>
+  <testcase name="portrait_skin_state" classname="com.example.ui.alphapics.AlphaPicsPortraitScreenshotTest" time="0.557"/>
+  <testcase name="portrait_blemish_action_opens_the_existing_real_brush" classname="com.example.ui.alphapics.AlphaPicsPortraitScreenshotTest" time="0.215"/>
+  <system-out><![CDATA[Roborazzi: editor_portrait_features.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: editor_portrait_frame.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: editor_portrait_focus.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: editor_portrait_skin.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

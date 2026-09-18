@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.editor.EditorPremiumColorTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-09-15T03:05:19.489Z" hostname="DESKTOP-04JVNT8" time="0.103">
+  <properties/>
+  <testcase name="HSL center hue has a useful full range and preserves alpha" classname="com.example.editor.EditorPremiumColorTest" time="0.058"/>
+  <testcase name="each HSL center fully desaturates without affecting the opposite color" classname="com.example.editor.EditorPremiumColorTest" time="0.004"/>
+  <testcase name="grading saturation has visible strength while keeping remote range neutral" classname="com.example.editor.EditorPremiumColorTest" time="0.001"/>
+  <testcase name="HSL positive saturation fills headroom and zero is exact" classname="com.example.editor.EditorPremiumColorTest" time="0.0"/>
+  <testcase name="adjacent hue ramp remains continuous under extreme edits" classname="com.example.editor.EditorPremiumColorTest" time="0.035"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

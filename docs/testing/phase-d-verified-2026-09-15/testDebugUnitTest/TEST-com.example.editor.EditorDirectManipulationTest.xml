@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.editor.EditorDirectManipulationTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-09-15T03:03:39.075Z" hostname="DESKTOP-04JVNT8" time="0.102">
+  <properties/>
+  <testcase name="all crop handles preserve bounds and do not jump on down" classname="com.example.editor.EditorDirectManipulationTest" time="0.018"/>
+  <testcase name="crop coverage clamps never throw during repeated fractional pinch zoom out" classname="com.example.editor.EditorDirectManipulationTest" time="0.011"/>
+  <testcase name="selection has no undo step and 100 drag samples have exactly one" classname="com.example.editor.EditorDirectManipulationTest" time="0.065"/>
+  <testcase name="crop image moves under a stationary frame without affecting navigation viewport" classname="com.example.editor.EditorDirectManipulationTest" time="0.001"/>
+  <testcase name="focal zoom preserves the photo point under the fingers" classname="com.example.editor.EditorDirectManipulationTest" time="0.0"/>
+  <testcase name="selected object moves scales rotates without changing another object" classname="com.example.editor.EditorDirectManipulationTest" time="0.0"/>
+  <testcase name="watermark direct placement scale and rotation preserve unrelated layers and undo once" classname="com.example.editor.EditorDirectManipulationTest" time="0.001"/>
+  <testcase name="crop aspect locks and image framing are deterministic" classname="com.example.editor.EditorDirectManipulationTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

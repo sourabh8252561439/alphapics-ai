@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.ui.alphapics.EditorFilterThumbnailRecoveryTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-09-15T03:12:42.496Z" hostname="DESKTOP-04JVNT8" time="12.553">
+  <properties/>
+  <testcase name="more than 48 favorites remain available when scrolling back to the first look" classname="com.example.ui.alphapics.EditorFilterThumbnailRecoveryTest" time="12.365"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

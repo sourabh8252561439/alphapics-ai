@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.editor.EditorPixelEngineTest" tests="19" skipped="0" failures="0" errors="0" timestamp="2026-09-14T15:43:56.919Z" hostname="DESKTOP-04JVNT8" time="0.073">
+  <properties/>
+  <testcase name="full desaturation produces luminance gray" classname="com.example.editor.EditorPixelEngineTest" time="0.056"/>
+  <testcase name="processing always preserves source alpha" classname="com.example.editor.EditorPixelEngineTest" time="0.004"/>
+  <testcase name="vibrance leaves neutral gray stable and increases muted color separation" classname="com.example.editor.EditorPixelEngineTest" time="0.001"/>
+  <testcase name="split toning targets warm highlights independently" classname="com.example.editor.EditorPixelEngineTest" time="0.0"/>
+  <testcase name="all eight HSL channels retain independent adjustments" classname="com.example.editor.EditorPixelEngineTest" time="0.0"/>
+  <testcase name="midtone color grading adds the selected hue to middle gray" classname="com.example.editor.EditorPixelEngineTest" time="0.001"/>
+  <testcase name="split toning targets blue shadows without tinting bright highlights" classname="com.example.editor.EditorPixelEngineTest" time="0.0"/>
+  <testcase name="shadows target dark pixels more than bright pixels" classname="com.example.editor.EditorPixelEngineTest" time="0.0"/>
+  <testcase name="highlights target bright pixels more than dark pixels" classname="com.example.editor.EditorPixelEngineTest" time="0.0"/>
+  <testcase name="RGB color mix changes only the selected channel gain" classname="com.example.editor.EditorPixelEngineTest" time="0.001"/>
+  <testcase name="all color grading regions retain independent settings" classname="com.example.editor.EditorPixelEngineTest" time="0.0"/>
+  <testcase name="red HSL hue rotates the selected color" classname="com.example.editor.EditorPixelEngineTest" time="0.0"/>
+  <testcase name="red HSL luminance targets red more than blue" classname="com.example.editor.EditorPixelEngineTest" time="0.001"/>
+  <testcase name="red HSL saturation targets muted red without changing blue" classname="com.example.editor.EditorPixelEngineTest" time="0.001"/>
+  <testcase name="temperature warms red and cools blue channels" classname="com.example.editor.EditorPixelEngineTest" time="0.0"/>
+  <testcase name="neutral state preserves every argb channel exactly" classname="com.example.editor.EditorPixelEngineTest" time="0.0"/>
+  <testcase name="positive gamma brightens midtones while retaining endpoints" classname="com.example.editor.EditorPixelEngineTest" time="0.001"/>
+  <testcase name="positive exposure increases midtone luminance" classname="com.example.editor.EditorPixelEngineTest" time="0.0"/>
+  <testcase name="grading luminance honors the selected tonal range" classname="com.example.editor.EditorPixelEngineTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

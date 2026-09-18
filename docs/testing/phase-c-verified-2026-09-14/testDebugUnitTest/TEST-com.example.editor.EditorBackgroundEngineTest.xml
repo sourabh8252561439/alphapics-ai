@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.editor.EditorBackgroundEngineTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-09-14T15:42:34.125Z" hostname="DESKTOP-04JVNT8" time="5.583">
+  <properties/>
+  <testcase name="raw mask scales to output and custom replacement is center cropped" classname="com.example.editor.EditorBackgroundEngineTest" time="5.023"/>
+  <testcase name="solid replacement uses the real confidence edge" classname="com.example.editor.EditorBackgroundEngineTest" time="0.073"/>
+  <testcase name="background model bounds refinement and keeps Original neutral" classname="com.example.editor.EditorBackgroundEngineTest" time="0.148"/>
+  <testcase name="person mask rejects invalid storage and reports bounded coverage" classname="com.example.editor.EditorBackgroundEngineTest" time="0.068"/>
+  <testcase name="transparent composition preserves foreground alpha and clears background" classname="com.example.editor.EditorBackgroundEngineTest" time="0.066"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

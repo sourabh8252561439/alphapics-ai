@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.photo.PhotoUtilityModelTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-09-14T05:06:07.971Z" hostname="DESKTOP-04JVNT8" time="0.013">
+  <properties/>
+  <testcase name="unsafe dimensions fail with an actionable limit" classname="com.example.photo.PhotoUtilityModelTest" time="0.004"/>
+  <testcase name="dimensions mode uses explicit width and height" classname="com.example.photo.PhotoUtilityModelTest" time="0.0"/>
+  <testcase name="long edge preset preserves landscape and portrait aspect" classname="com.example.photo.PhotoUtilityModelTest" time="0.002"/>
+  <testcase name="percentage mode scales both axes" classname="com.example.photo.PhotoUtilityModelTest" time="0.0"/>
+  <testcase name="utility tab lookup fails closed to resize" classname="com.example.photo.PhotoUtilityModelTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

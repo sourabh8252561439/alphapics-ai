@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.ui.alphapics.AlphaPicsCollageScreenshotTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-09-14T05:07:56.982Z" hostname="DESKTOP-04JVNT8" time="11.74">
+  <properties/>
+  <testcase name="collage_undo_and_redo_restore_document_states" classname="com.example.ui.alphapics.AlphaPicsCollageScreenshotTest" time="7.24"/>
+  <testcase name="collage_text_and_sticker_controls" classname="com.example.ui.alphapics.AlphaPicsCollageScreenshotTest" time="1.847"/>
+  <testcase name="collage_four_photo_grid" classname="com.example.ui.alphapics.AlphaPicsCollageScreenshotTest" time="0.437"/>
+  <testcase name="collage_canvas_controls" classname="com.example.ui.alphapics.AlphaPicsCollageScreenshotTest" time="0.595"/>
+  <testcase name="collage_empty_state" classname="com.example.ui.alphapics.AlphaPicsCollageScreenshotTest" time="0.404"/>
+  <testcase name="collage_freestyle_controls" classname="com.example.ui.alphapics.AlphaPicsCollageScreenshotTest" time="0.543"/>
+  <testcase name="collage_export_controls" classname="com.example.ui.alphapics.AlphaPicsCollageScreenshotTest" time="0.48"/>
+  <system-out><![CDATA[Roborazzi: collage_decorate.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: collage_grid.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: collage_canvas.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: collage_empty.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: collage_freestyle.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: collage_export.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

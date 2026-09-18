@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.editor.EditorShareTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-09-14T05:05:27.437Z" hostname="DESKTOP-04JVNT8" time="4.811">
+  <properties/>
+  <testcase name="unsafe file URI does not escape through sharing" classname="com.example.editor.EditorShareTest" time="4.233"/>
+  <testcase name="quick targets include only installed exported compatible apps and empty list has More fallback" classname="com.example.editor.EditorShareTest" time="0.316"/>
+  <testcase name="sharing grants only content URI read access with exact MIME and resolved target" classname="com.example.editor.EditorShareTest" time="0.047"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

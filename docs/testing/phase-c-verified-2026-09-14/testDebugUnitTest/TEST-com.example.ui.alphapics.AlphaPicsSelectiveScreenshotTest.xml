@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.ui.alphapics.AlphaPicsSelectiveScreenshotTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-09-14T15:50:13.307Z" hostname="DESKTOP-04JVNT8" time="11.212">
+  <properties/>
+  <testcase name="selective_radial_state_exposes_geometry_and_adjustments" classname="com.example.ui.alphapics.AlphaPicsSelectiveScreenshotTest" time="9.899"/>
+  <testcase name="selective_empty_state_is_compact_and_honest" classname="com.example.ui.alphapics.AlphaPicsSelectiveScreenshotTest" time="0.555"/>
+  <testcase name="one_brush_drag_creates_one_history_step" classname="com.example.ui.alphapics.AlphaPicsSelectiveScreenshotTest" time="0.315"/>
+  <testcase name="person_mask_is_named_honestly_and_requests_analysis" classname="com.example.ui.alphapics.AlphaPicsSelectiveScreenshotTest" time="0.235"/>
+  <system-out><![CDATA[Roborazzi: editor_selective_radial.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: editor_selective_empty.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

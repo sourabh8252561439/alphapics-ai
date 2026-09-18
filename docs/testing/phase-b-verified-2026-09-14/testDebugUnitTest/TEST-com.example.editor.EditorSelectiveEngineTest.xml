@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.editor.EditorSelectiveEngineTest" tests="19" skipped="0" failures="0" errors="0" timestamp="2026-09-14T05:05:19.172Z" hostname="DESKTOP-04JVNT8" time="5.295">
+  <properties/>
+  <testcase name="duplicate copies geometry and adjustments below the cap" classname="com.example.editor.EditorSelectiveEngineTest" time="4.105"/>
+  <testcase name="subject mask applies inside the person confidence and background is its inverse" classname="com.example.editor.EditorSelectiveEngineTest" time="0.095"/>
+  <testcase name="warming temperature raises red and lowers blue" classname="com.example.editor.EditorSelectiveEngineTest" time="0.058"/>
+  <testcase name="selective adjustments preserve source alpha" classname="com.example.editor.EditorSelectiveEngineTest" time="0.05"/>
+  <testcase name="neutral bundle leaves the bitmap untouched and reports full progress" classname="com.example.editor.EditorSelectiveEngineTest" time="0.048"/>
+  <testcase name="layer sanitize clamps controls and bounds stroke history" classname="com.example.editor.EditorSelectiveEngineTest" time="0.06"/>
+  <testcase name="renderer reports progress and cancellation checkpoints across layers" classname="com.example.editor.EditorSelectiveEngineTest" time="0.062"/>
+  <testcase name="adjustments model caps layers and manages active selection" classname="com.example.editor.EditorSelectiveEngineTest" time="0.049"/>
+  <testcase name="saturation reduction pushes the region toward gray" classname="com.example.editor.EditorSelectiveEngineTest" time="0.046"/>
+  <testcase name="state model wires selective into isDefault and render parameters strip only chrome" classname="com.example.editor.EditorSelectiveEngineTest" time="0.081"/>
+  <testcase name="linear mask ramps from the start edge to the end edge" classname="com.example.editor.EditorSelectiveEngineTest" time="0.052"/>
+  <testcase name="brush layer with only an erase stroke defines no region" classname="com.example.editor.EditorSelectiveEngineTest" time="0.048"/>
+  <testcase name="subject mask is a no-op when segmentation finds no usable person" classname="com.example.editor.EditorSelectiveEngineTest" time="0.05"/>
+  <testcase name="subject mask is a no-op without a person mask" classname="com.example.editor.EditorSelectiveEngineTest" time="0.048"/>
+  <testcase name="renderable and person-mask predicates gate work correctly" classname="com.example.editor.EditorSelectiveEngineTest" time="0.045"/>
+  <testcase name="radial mask feathers within its ellipse and leaves the corners untouched" classname="com.example.editor.EditorSelectiveEngineTest" time="0.05"/>
+  <testcase name="blur softens a bright point and sharpen preserves alpha" classname="com.example.editor.EditorSelectiveEngineTest" time="0.058"/>
+  <testcase name="brush mask changes only the painted region" classname="com.example.editor.EditorSelectiveEngineTest" time="0.047"/>
+  <testcase name="invert flips the covered region" classname="com.example.editor.EditorSelectiveEngineTest" time="0.048"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.ui.alphapics.AlphaPicsWorkspaceScreenshotTest" tests="28" skipped="0" failures="0" errors="0" timestamp="2026-09-14T05:10:17.777Z" hostname="DESKTOP-04JVNT8" time="18.912">
+  <properties/>
+  <testcase name="editor_adjust_state" classname="com.example.ui.alphapics.AlphaPicsWorkspaceScreenshotTest" time="8.345"/>
+  <testcase name="editor_histogram_removed" classname="com.example.ui.alphapics.AlphaPicsWorkspaceScreenshotTest" time="0.236"/>
+  <testcase name="editor_crop_state" classname="com.example.ui.alphapics.AlphaPicsWorkspaceScreenshotTest" time="0.413"/>
+  <testcase name="editor_shape_state" classname="com.example.ui.alphapics.AlphaPicsWorkspaceScreenshotTest" time="0.381"/>
+  <testcase name="editor_crop_grid_state" classname="com.example.ui.alphapics.AlphaPicsWorkspaceScreenshotTest" time="0.383"/>
+  <testcase name="editor_text_state" classname="com.example.ui.alphapics.AlphaPicsWorkspaceScreenshotTest" time="0.485"/>
+  <testcase name="editor_curves_state" classname="com.example.ui.alphapics.AlphaPicsWorkspaceScreenshotTest" time="0.471"/>
+  <testcase name="editor_geometry_state" classname="com.example.ui.alphapics.AlphaPicsWorkspaceScreenshotTest" time="0.39"/>
+  <testcase name="editor_color_mix_state" classname="com.example.ui.alphapics.AlphaPicsWorkspaceScreenshotTest" time="0.321"/>
+  <testcase name="editor_lens_state" classname="com.example.ui.alphapics.AlphaPicsWorkspaceScreenshotTest" time="0.321"/>
+  <testcase name="editor_sticker_state" classname="com.example.ui.alphapics.AlphaPicsWorkspaceScreenshotTest" time="0.287"/>
+  <testcase name="editor_retouch_mask_state" classname="com.example.ui.alphapics.AlphaPicsWorkspaceScreenshotTest" time="0.385"/>
+  <testcase name="editor_hsl_state" classname="com.example.ui.alphapics.AlphaPicsWorkspaceScreenshotTest" time="0.318"/>
+  <testcase name="editor_retouch_clone_state" classname="com.example.ui.alphapics.AlphaPicsWorkspaceScreenshotTest" time="0.273"/>
+  <testcase name="enhancement_workspace_selected_photo_shell" classname="com.example.ui.alphapics.AlphaPicsWorkspaceScreenshotTest" time="0.511"/>
+  <testcase name="editor_watermark_state" classname="com.example.ui.alphapics.AlphaPicsWorkspaceScreenshotTest" time="0.356"/>
+  <testcase name="editor_background_state" classname="com.example.ui.alphapics.AlphaPicsWorkspaceScreenshotTest" time="0.281"/>
+  <testcase name="editor_preset_save_state" classname="com.example.ui.alphapics.AlphaPicsWorkspaceScreenshotTest" time="0.484"/>
+  <testcase name="editor_remove_state" classname="com.example.ui.alphapics.AlphaPicsWorkspaceScreenshotTest" time="0.267"/>
+  <testcase name="editor_split_tone_state" classname="com.example.ui.alphapics.AlphaPicsWorkspaceScreenshotTest" time="0.316"/>
+  <testcase name="editor_effects_state" classname="com.example.ui.alphapics.AlphaPicsWorkspaceScreenshotTest" time="0.308"/>
+  <testcase name="editor_retouch_state" classname="com.example.ui.alphapics.AlphaPicsWorkspaceScreenshotTest" time="0.31"/>
+  <testcase name="editor_draw_state" classname="com.example.ui.alphapics.AlphaPicsWorkspaceScreenshotTest" time="0.3"/>
+  <testcase name="editor_color_grading_state" classname="com.example.ui.alphapics.AlphaPicsWorkspaceScreenshotTest" time="0.315"/>
+  <testcase name="editor_frame_state" classname="com.example.ui.alphapics.AlphaPicsWorkspaceScreenshotTest" time="0.38"/>
+  <testcase name="editor_history_state" classname="com.example.ui.alphapics.AlphaPicsWorkspaceScreenshotTest" time="1.219"/>
+  <testcase name="editor_filters_state" classname="com.example.ui.alphapics.AlphaPicsWorkspaceScreenshotTest" time="0.315"/>
+  <testcase name="editor_detail_state" classname="com.example.ui.alphapics.AlphaPicsWorkspaceScreenshotTest" time="0.344"/>
+  <system-out><![CDATA[Roborazzi: editor_adjust.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: editor_crop.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: editor_shape.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: editor_crop_grid.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: editor_text.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: editor_curves.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: editor_geometry.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: editor_color_mix.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: editor_lens.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: editor_sticker.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: editor_retouch_mask.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: editor_hsl.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: editor_retouch_clone.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: enhancement_workspace.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: editor_watermark.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: editor_background.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: editor_preset_save.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: editor_remove.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: editor_split_tone.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: editor_effects.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: editor_retouch.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: editor_draw.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: editor_color_grading.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: editor_frame.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: editor_history.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: editor_filters.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+Roborazzi: editor_detail.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

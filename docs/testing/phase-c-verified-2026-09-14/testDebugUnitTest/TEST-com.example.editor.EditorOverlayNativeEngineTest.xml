@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.editor.EditorOverlayNativeEngineTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-09-14T15:43:50.077Z" hostname="DESKTOP-04JVNT8" time="5.435">
+  <properties/>
+  <testcase name="draw eraser removes only the drawing layer" classname="com.example.editor.EditorOverlayNativeEngineTest" time="5.238"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.ui.alphapics.AlphaPicsLocalVideoEmptyScreenshotTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-09-14T05:08:23.550Z" hostname="DESKTOP-04JVNT8" time="8.154">
+  <properties/>
+  <testcase name="local_video_empty_state" classname="com.example.ui.alphapics.AlphaPicsLocalVideoEmptyScreenshotTest" time="7.958"/>
+  <system-out><![CDATA[Roborazzi: local_video_empty.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

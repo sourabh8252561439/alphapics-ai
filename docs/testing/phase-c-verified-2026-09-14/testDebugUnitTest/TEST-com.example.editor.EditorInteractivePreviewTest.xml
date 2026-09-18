@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.editor.EditorInteractivePreviewTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-09-14T15:43:33.670Z" hostname="DESKTOP-04JVNT8" time="6.988">
+  <properties/>
+  <testcase name="platform shader compiles and takes the real production color cube" classname="com.example.editor.EditorInteractivePreviewTest" time="5.05"/>
+  <testcase name="real interactive cube and CPU frame p50 p95 are measured" classname="com.example.editor.EditorInteractivePreviewTest" time="1.682"/>
+  <testcase name="adaptive source never changes the export state" classname="com.example.editor.EditorInteractivePreviewTest" time="0.061"/>
+  <system-out><![CDATA[EDITOR_UX_REAL_PREVIEW cube=EditorRenderLatencySnapshot(sampleCount=30, p50Millis=0, p95Millis=0, maximumMillis=1) cpu512=EditorRenderLatencySnapshot(sampleCount=30, p50Millis=44, p95Millis=55, maximumMillis=198)
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

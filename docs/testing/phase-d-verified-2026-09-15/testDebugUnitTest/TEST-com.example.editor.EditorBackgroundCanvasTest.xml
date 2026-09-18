@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.editor.EditorBackgroundCanvasTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-09-15T03:03:12.936Z" hostname="DESKTOP-04JVNT8" time="7.219">
+  <properties/>
+  <testcase name="cancellation leaves borrowed source and replacement alive" classname="com.example.editor.EditorBackgroundCanvasTest" time="5.184"/>
+  <testcase name="format and continuous blur changes preserve stepwise history" classname="com.example.editor.EditorBackgroundCanvasTest" time="0.213"/>
+  <testcase name="photo blur changes background but never blurs opaque person" classname="com.example.editor.EditorBackgroundCanvasTest" time="0.132"/>
+  <testcase name="all ten formats expand without losing original pixels" classname="com.example.editor.EditorBackgroundCanvasTest" time="0.071"/>
+  <testcase name="transparent expansion retains source alpha and padding transparency" classname="com.example.editor.EditorBackgroundCanvasTest" time="0.061"/>
+  <testcase name="background preview host timings use real bounded blur and composition" classname="com.example.editor.EditorBackgroundCanvasTest" time="1.268"/>
+  <testcase name="source coordinate preview does not change stored format or export parameters" classname="com.example.editor.EditorBackgroundCanvasTest" time="0.059"/>
+  <system-out><![CDATA[PHASE_C_BACKGROUND_HOST source=768x512 samples=30 p50_ms=30.9879 p95_ms=37.4522 HOST_ONLY
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

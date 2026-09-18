@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.ui.alphapics.AlphaPicsFeatureCatalogTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-09-15T03:09:39.106Z" hostname="DESKTOP-04JVNT8" time="0.036">
+  <properties/>
+  <testcase name="consumer catalog stays photo only" classname="com.example.ui.alphapics.AlphaPicsFeatureCatalogTest" time="0.026"/>
+  <testcase name="unknown routes fail closed instead of opening an unrelated feature" classname="com.example.ui.alphapics.AlphaPicsFeatureCatalogTest" time="0.0"/>
+  <testcase name="every published feature route resolves to the same catalog entry" classname="com.example.ui.alphapics.AlphaPicsFeatureCatalogTest" time="0.004"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

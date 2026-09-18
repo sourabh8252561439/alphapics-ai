@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Unit-test-only manifest overlay (local JVM / Robolectric).
+
+    ML Kit registers `MlKitInitProvider`, a ContentProvider that eagerly brings up the ML Kit
+    component registry (selfie-segmentation + face detection, both native/threaded) inside
+    Application init. Keep that external native runtime out of sandboxed unit tests. This
+    overlay alone did not cure the worker exits; the retained Phase B diagnostic identifies
+    Ads initialization outliving its sandbox. Test-application isolation addresses that path.
+
+    Stripping the provider (and its component-discovery service) here removes the eager ML Kit
+    init from the *unit-test* manifest ONLY. The release and debug APKs keep the provider and
+    initialize ML Kit exactly as before — this overlay is not part of any shipped artifact.
+    Unit tests exercise selective/vision logic through fakes and our own PersonSegmentationMask,
+    so nothing under test needs the real ML Kit runtime.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application>
+        <provider
+            android:name="com.google.mlkit.common.internal.MlKitInitProvider"
+            android:authorities="${applicationId}.mlkitinitprovider"
+            tools:node="remove" />
+
+        <service
+            android:name="com.google.mlkit.common.internal.MlKitComponentDiscoveryService"
+            tools:node="remove" />
+    </application>
+</manifest>

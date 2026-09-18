@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.ui.alphapics.EditorPremiumControlsTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-09-15T03:12:57.607Z" hostname="DESKTOP-04JVNT8" time="11.976">
+  <properties/>
+  <testcase name="histogram is absent and selecting HSL controls makes no edit" classname="com.example.ui.alphapics.EditorPremiumControlsTest" time="8.847"/>
+  <testcase name="portrait HSL saturation shows photo and one full width control" classname="com.example.ui.alphapics.EditorPremiumControlsTest" time="1.987"/>
+  <testcase name="grade has one wide slider and neutral guidance without automatic tint" classname="com.example.ui.alphapics.EditorPremiumControlsTest" time="0.344"/>
+  <testcase name="HSL drag makes one undo and parameter switching preserves its value" classname="com.example.ui.alphapics.EditorPremiumControlsTest" time="0.292"/>
+  <testcase name="compact grade keeps hue guidance reachable without a larger inspector" classname="com.example.ui.alphapics.EditorPremiumControlsTest" time="0.266"/>
+  <system-out><![CDATA[Roborazzi: editor_hsl_portrait.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=334443, width=393, height=851) changed:false
+Roborazzi: editor_grade_compact.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=230400, width=360, height=640) changed:false
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.ui.alphapics.PremiumPhaseDHomeTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-09-15T03:14:15.409Z" hostname="DESKTOP-04JVNT8" time="12.097">
+  <properties/>
+  <testcase name="home photo camera tools and protected essentials dispatch exact callbacks" classname="com.example.ui.alphapics.PremiumPhaseDHomeTest" time="7.82"/>
+  <testcase name="narrow home keeps primary photo and camera actions accessible" classname="com.example.ui.alphapics.PremiumPhaseDHomeTest" time="2.843"/>
+  <testcase name="large type keeps settings and primary actions within screen bounds" classname="com.example.ui.alphapics.PremiumPhaseDHomeTest" time="0.18"/>
+  <testcase name="landscape home scrolls to every working studio action" classname="com.example.ui.alphapics.PremiumPhaseDHomeTest" time="0.954"/>
+  <testcase name="visible studio tools have real destinations not placeholders" classname="com.example.ui.alphapics.PremiumPhaseDHomeTest" time="0.09"/>
+  <system-out><![CDATA[Roborazzi: phase_d_home_narrow.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=230400, width=360, height=640) changed:false
+Roborazzi: phase_d_home_large_type.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=230400, width=360, height=640) changed:false
+Roborazzi: phase_d_home_landscape.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=334443, width=851, height=393) changed:false
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.editor.EditorPresetStoreTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-09-15T03:05:40.744Z" hostname="DESKTOP-04JVNT8" time="5.47">
+  <properties/>
+  <testcase name="favorite toggles and custom delete remain local" classname="com.example.editor.EditorPresetStoreTest" time="4.77"/>
+  <testcase name="custom library is bounded and corrupt storage falls back safely" classname="com.example.editor.EditorPresetStoreTest" time="0.347"/>
+  <testcase name="custom preset persists global look and reapplies it" classname="com.example.editor.EditorPresetStoreTest" time="0.086"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

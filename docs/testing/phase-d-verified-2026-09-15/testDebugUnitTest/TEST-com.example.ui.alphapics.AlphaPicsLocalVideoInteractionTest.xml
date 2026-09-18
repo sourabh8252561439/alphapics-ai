@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.ui.alphapics.AlphaPicsLocalVideoInteractionTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-09-15T03:09:52.266Z" hostname="DESKTOP-04JVNT8" time="11.731">
+  <properties/>
+  <testcase name="mute_history_and_unsupported_gif_are_honest" classname="com.example.ui.alphapics.AlphaPicsLocalVideoInteractionTest" time="10.346"/>
+  <testcase name="typing_finishes_as_one_group_when_switching_tools" classname="com.example.ui.alphapics.AlphaPicsLocalVideoInteractionTest" time="0.839"/>
+  <testcase name="crop_cancel_and_speed_each_keep_one_history_step" classname="com.example.ui.alphapics.AlphaPicsLocalVideoInteractionTest" time="0.332"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

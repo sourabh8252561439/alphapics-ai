@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.ui.alphapics.PremiumPhaseCControlsTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-09-15T03:14:02.295Z" hostname="DESKTOP-04JVNT8" time="10.885">
+  <properties/>
+  <testcase name="landscape utility keeps photo and export visible" classname="com.example.ui.alphapics.PremiumPhaseCControlsTest" time="8.608"/>
+  <testcase name="format works without person analysis and survives crop workspace round trip" classname="com.example.ui.alphapics.PremiumPhaseCControlsTest" time="1.141"/>
+  <testcase name="narrow utility keeps photo and export visible" classname="com.example.ui.alphapics.PremiumPhaseCControlsTest" time="0.209"/>
+  <testcase name="photo blur uses one wide live slider with one drag history" classname="com.example.ui.alphapics.PremiumPhaseCControlsTest" time="0.712"/>
+  <system-out><![CDATA[Roborazzi: phase_c_utility_landscape.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=334443, width=851, height=393) changed:false
+Roborazzi: editor_background_format.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=334443, width=393, height=851) changed:false
+Roborazzi: phase_c_utility_narrow.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=230400, width=360, height=640) changed:false
+Roborazzi: editor_background_blur.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=334443, width=393, height=851) changed:false
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

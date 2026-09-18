@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.editor.EditorPreviewPerformanceRegressionTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-09-14T05:05:05.123Z" hostname="DESKTOP-04JVNT8" time="6.129">
+  <properties/>
+  <testcase name="cached preview renderer records tone filter and heavy p50 p95" classname="com.example.editor.EditorPreviewPerformanceRegressionTest" time="5.938"/>
+  <system-out><![CDATA[EDITOR_PREVIEW_LATENCY tone_p50=17ms tone_p95=33ms filter_p50=18ms filter_p95=19ms heavy_p50=102ms heavy_p95=104ms
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

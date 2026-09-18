@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.editor.EditorGeometryEngineTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-09-15T03:04:00.701Z" hostname="DESKTOP-04JVNT8" time="5.844">
+  <properties/>
+  <testcase name="horizontal flip returns independent bitmap with unchanged dimensions" classname="com.example.editor.EditorGeometryEngineTest" time="4.901"/>
+  <testcase name="free crop uses all four normalized edges" classname="com.example.editor.EditorGeometryEngineTest" time="0.069"/>
+  <testcase name="perspective and manual lens corrections produce real local warp" classname="com.example.editor.EditorGeometryEngineTest" time="0.088"/>
+  <testcase name="custom aspect ratio uses user width and height" classname="com.example.editor.EditorGeometryEngineTest" time="0.074"/>
+  <testcase name="neutral render is independent and pixel identical" classname="com.example.editor.EditorGeometryEngineTest" time="0.069"/>
+  <testcase name="transform reset clears geometry while grid remains non-exporting state" classname="com.example.editor.EditorGeometryEngineTest" time="0.136"/>
+  <testcase name="geometry renderer reports completion and exposes cancellation checkpoints" classname="com.example.editor.EditorGeometryEngineTest" time="0.055"/>
+  <testcase name="preset and social aspect ratios crop at full resolution" classname="com.example.editor.EditorGeometryEngineTest" time="0.054"/>
+  <testcase name="quarter rotation swaps output dimensions" classname="com.example.editor.EditorGeometryEngineTest" time="0.051"/>
+  <testcase name="straighten keeps dimensions and auto fills opaque corners" classname="com.example.editor.EditorGeometryEngineTest" time="0.129"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

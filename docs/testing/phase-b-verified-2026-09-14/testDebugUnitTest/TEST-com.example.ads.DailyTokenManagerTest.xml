@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.ads.DailyTokenManagerTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-09-14T05:02:21.375Z" hostname="DESKTOP-04JVNT8" time="4.633">
+  <properties/>
+  <testcase name="newCycleStartsWithThreeTokens" classname="com.example.ads.DailyTokenManagerTest" time="4.163"/>
+  <testcase name="earnedRewardAddsOneToken" classname="com.example.ads.DailyTokenManagerTest" time="0.106"/>
+  <testcase name="fullTwentyFourHourCycleResetsBalanceToThree" classname="com.example.ads.DailyTokenManagerTest" time="0.093"/>
+  <testcase name="successfulCompressionConsumesExactlyOneToken" classname="com.example.ads.DailyTokenManagerTest" time="0.081"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

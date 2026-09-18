@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.editor.LatestEditorRenderPipelineTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-09-14T05:05:36.097Z" hostname="DESKTOP-04JVNT8" time="0.285">
+  <properties/>
+  <testcase name="latency tracker reports bounded p50 and p95 samples" classname="com.example.editor.LatestEditorRenderPipelineTest" time="0.022"/>
+  <testcase name="clear invalidates continuous in flight output and disposes it" classname="com.example.editor.LatestEditorRenderPipelineTest" time="0.154"/>
+  <testcase name="continuous worker makes progress during faster input and ends at newest sample" classname="com.example.editor.LatestEditorRenderPipelineTest" time="0.007"/>
+  <testcase name="obsolete non cooperative result is rejected and disposed" classname="com.example.editor.LatestEditorRenderPipelineTest" time="0.028"/>
+  <testcase name="rapid requests publish only the latest completed preview" classname="com.example.editor.LatestEditorRenderPipelineTest" time="0.009"/>
+  <testcase name="failed render reports error and the next request still publishes" classname="com.example.editor.LatestEditorRenderPipelineTest" time="0.011"/>
+  <testcase name="input state remains immediate while preview rendering is independent" classname="com.example.editor.LatestEditorRenderPipelineTest" time="0.04"/>
+  <testcase name="clear prevents an in flight frame from becoming visible" classname="com.example.editor.LatestEditorRenderPipelineTest" time="0.008"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

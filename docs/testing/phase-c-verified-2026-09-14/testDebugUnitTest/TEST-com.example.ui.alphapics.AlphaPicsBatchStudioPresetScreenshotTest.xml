@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.ui.alphapics.AlphaPicsBatchStudioPresetScreenshotTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-09-14T15:47:21.031Z" hostname="DESKTOP-04JVNT8" time="11.845">
+  <properties/>
+  <testcase name="batch_studio_preset_workspace" classname="com.example.ui.alphapics.AlphaPicsBatchStudioPresetScreenshotTest" time="11.644"/>
+  <system-out><![CDATA[Roborazzi: batch_studio_preset.png The differ result :ComparisonResult(pixelDifferences=0, pixelCount=2586122, width=1078, height=2399) changed:false
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

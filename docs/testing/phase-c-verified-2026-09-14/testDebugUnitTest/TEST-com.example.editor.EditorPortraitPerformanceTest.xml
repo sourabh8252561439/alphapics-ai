@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.editor.EditorPortraitPerformanceTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-09-14T15:44:14.433Z" hostname="DESKTOP-04JVNT8" time="6.871">
+  <properties/>
+  <testcase name="report real portrait foundation host renderer timings" classname="com.example.editor.EditorPortraitPerformanceTest" time="6.677"/>
+  <system-out><![CDATA[HOST_NATIVE_PORTRAIT 384x512 samples=30 p50_ms=22.2732 p95_ms=127.8053
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

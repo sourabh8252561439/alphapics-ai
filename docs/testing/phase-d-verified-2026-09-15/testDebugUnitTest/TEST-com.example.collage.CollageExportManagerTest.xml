@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.collage.CollageExportManagerTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-09-15T03:03:01.419Z" hostname="DESKTOP-04JVNT8" time="5.751">
+  <properties/>
+  <testcase name="export rejects a layout with missing photos before decoding" classname="com.example.collage.CollageExportManagerTest" time="4.786"/>
+  <testcase name="export decodes composites encodes and reads back a high resolution collage" classname="com.example.collage.CollageExportManagerTest" time="0.676"/>
+  <testcase name="export rejects fewer than two photos before decoding" classname="com.example.collage.CollageExportManagerTest" time="0.074"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
