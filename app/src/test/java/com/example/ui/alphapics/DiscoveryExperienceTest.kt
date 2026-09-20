@@ -4,8 +4,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.runtime.*
-import androidx.activity.ComponentActivity
-import androidx.compose.ui.platform.LocalContext
+import androidx.activity.OnBackPressedDispatcher
+import androidx.activity.compose.LocalOnBackPressedDispatcherOwner
 import androidx.compose.ui.semantics.getOrNull
 import androidx.compose.ui.test.junit4.StateRestorationTester
 import com.example.ui.alphapics.editor.AlphaPicsEditorScreen
@@ -32,7 +32,8 @@ class DiscoveryExperienceTest {
 
     @Test fun `sections open full grids and real try callbacks while bottom navigation persists`() {
         val selected = mutableListOf<String>()
-        home(selected)
+        val restoration = StateRestorationTester(compose)
+        home(selected, restoration)
         compose.onNodeWithTag("discovery_nav_looks").performClick()
         compose.onNodeWithTag("see_more_editorial").performClick()
         compose.onNodeWithTag("discovery_category_editorial").assertIsDisplayed()
@@ -48,6 +49,11 @@ class DiscoveryExperienceTest {
         compose.onNodeWithTag("discovery_nav_tools").assertIsDisplayed().performClick()
         compose.onNodeWithTag("alphapics_feature_collage").assertIsDisplayed()
         compose.onNodeWithTag("discovery_nav_portrait").performClick()
+        compose.onNodeWithTag("see_more_portrait").assertIsDisplayed()
+        // Retain the real touch-flow assertions above, then verify saved navigation and capture
+        // a restored idle screen without Android RenderThread's transient native ripple state.
+        restoration.emulateSavedInstanceStateRestore()
+        compose.onNodeWithTag("discovery_nav_portrait").assertIsSelected()
         compose.onNodeWithTag("see_more_portrait").assertIsDisplayed()
         awaitPreview("portrait_1")
         awaitPreview("portrait_2")
@@ -140,16 +146,16 @@ class DiscoveryExperienceTest {
     }
 
     @Test fun `system back returns from category then tab without leaving home`() {
-        lateinit var activity: ComponentActivity
+        lateinit var backDispatcher: OnBackPressedDispatcher
         compose.setContent {
-            activity = LocalContext.current as ComponentActivity
+            backDispatcher = checkNotNull(LocalOnBackPressedDispatcherOwner.current).onBackPressedDispatcher
             HomeForTest()
         }
         compose.onNodeWithTag("discovery_nav_looks").performClick()
         compose.onNodeWithTag("see_more_editorial").performClick()
-        compose.runOnIdle { activity.onBackPressedDispatcher.onBackPressed() }
+        compose.runOnIdle { backDispatcher.onBackPressed() }
         compose.onNodeWithTag("alphapics_discovery_looks").assertExists()
-        compose.runOnIdle { activity.onBackPressedDispatcher.onBackPressed() }
+        compose.runOnIdle { backDispatcher.onBackPressed() }
         compose.onNodeWithTag("edit_photo_entry").assertIsDisplayed()
     }
 
@@ -159,10 +165,13 @@ class DiscoveryExperienceTest {
             onChooseEditorPhoto = {}, onOpenEditorCamera = {})
     }
 
-    private fun home(selected: MutableList<String>) = compose.setContent {
+    private fun home(selected: MutableList<String>, restoration: StateRestorationTester? = null) {
+        val content: @Composable () -> Unit = {
         AlphaPicsHomeScreen(onOpenFeature = {}, onChooseEnhancementPhoto = {}, onOpenEnhancementCamera = {},
             onOpenCompressor = {}, onOpenBatch = {}, onOpenHistory = {}, onOpenSettings = {},
             onChooseEditorPhoto = {}, onOpenEditorCamera = {}, onTryTemplate = { selected += it.id })
+        }
+        if (restoration == null) compose.setContent(content) else restoration.setContent(content)
     }
 }
 

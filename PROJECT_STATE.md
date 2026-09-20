@@ -5,8 +5,25 @@
 > Update after every major successful implementation checkpoint so another AI coding
 > model can continue without chat history.
 
-Last updated: 2026-09-15
-Last updated by: Codex — Premium Phase D GREEN; final discovery experience next
+Last updated: 2026-09-20
+Last updated by: Codex — final Discovery/Home verification recovery
+
+## CURRENT — final Discovery/Home verification (2026-09-20)
+
+Continue on `wip/final-discovery-recovery`, implementation checkpoint `4252af3`.
+Do not redo A–D or start the audit PDF's new P0/P1/P2 work. Production implementation is preserved.
+Focused discovery/Home checks passed 20/20 (`final-discovery-visual-review-3.log`).
+The first full gate ran all 426 tests: 425 passed, one Portrait screenshot captured a transient
+native tab ripple. All original touch assertions remain; its capture now follows saved-state
+restoration, with additional selected-tab assertions. A test-only lint Activity cast was replaced
+with the back-dispatcher owner; no lint suppression or threshold changes.
+Current verification: `docs/testing/final-discovery-restored-portrait.log` (focused discovery,
+lint, APK assembly, Android-test compile). After it passes, accept ONLY the settled Portrait
+reference, rerun the full six-task gate, verify fresh APK manifest/signature/hash, document results,
+commit/push and merge to main ONLY if green. Then STOP. Physical-device testing remains required.
+Visual acceptance details: `docs/testing/final-discovery-visual-acceptance.md`.
+
+## Historical completed checkpoints (do not repeat implementation)
 
 ## CURRENT VERIFIED — A / B / C / D GREEN (2026-09-15)
 
