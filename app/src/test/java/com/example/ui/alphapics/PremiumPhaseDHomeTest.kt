@@ -76,8 +76,11 @@ class PremiumPhaseDHomeTest {
         return compose.onNodeWithTag(tag)
     }
 
-    private fun awaitPhoto() = compose.waitUntil(10_000) {
-        compose.onAllNodesWithTag("home_photo_ready").fetchSemanticsNodes().isNotEmpty()
+    private fun awaitPhoto() {
+        compose.waitUntil(10_000) {
+            compose.onAllNodesWithTag("home_photo_ready").fetchSemanticsNodes().isNotEmpty()
+        }
+        waitForDiscoveryPreviews(compose)
     }
 
     @Test @Config(qualifiers = "w360dp-h640dp-mdpi")

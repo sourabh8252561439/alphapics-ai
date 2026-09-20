@@ -16,6 +16,7 @@ import com.example.ui.theme.MyApplicationTheme
 import com.example.ads.ShadowHostBannerAdView
 import com.github.takahirom.roborazzi.RobolectricDeviceQualifiers
 import com.github.takahirom.roborazzi.captureRoboImage
+import com.example.ui.alphapics.waitForDiscoveryPreviews
 import org.junit.Rule
 import org.junit.Test
 import org.junit.Assert.assertEquals
@@ -69,6 +70,7 @@ class GreetingScreenshotTest {
     assertEquals(0, composeTestRule.onAllNodesWithText("Text-to-Video").fetchSemanticsNodes().size)
     assertEquals(0, composeTestRule.onAllNodesWithText("Create").fetchSemanticsNodes().size)
 
+    waitForDiscoveryPreviews(composeTestRule)
     composeTestRule.onRoot().captureRoboImage(filePath = "src/test/screenshots/greeting.png")
 
     scrollHomeTo("alphapics_feature_ai-enhance")
@@ -85,6 +87,7 @@ class GreetingScreenshotTest {
     scrollHomeTo("alphapics_tool_compression-history")
     composeTestRule.onNodeWithTag("alphapics_tool_compression-history").assertIsDisplayed()
     composeTestRule.onNodeWithText("Everyday essentials").assertIsDisplayed()
+    waitForDiscoveryPreviews(composeTestRule)
     composeTestRule.onRoot().captureRoboImage(filePath = "src/test/screenshots/home_tools.png")
 
     scrollHomeTo("home_settings")

@@ -381,11 +381,12 @@ fun AlphaPicsEditorScreen(
     initialEditorState: EditorState = EditorState(),
     visionProcessor: LocalVisionProcessor = MlKitLocalVisionProcessor,
     initialViewportState: EditorViewportState = EditorViewportState(),
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    initialDiscoveryPresetId: String? = null
 ) {
     val context = LocalContext.current
     val coroutineScope = rememberCoroutineScope()
-    val session = rememberEditorSession(initialEditorState)
+    val session = rememberEditorSession(initialEditorState, initialDiscoveryPresetId)
 
     var selectedTool by remember(initialToolId) {
         mutableStateOf(AlphaPicsEditorTool.fromId(initialToolId))

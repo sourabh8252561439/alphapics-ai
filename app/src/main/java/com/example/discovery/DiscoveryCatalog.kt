@@ -75,7 +75,7 @@ object DiscoveryCatalog {
         DiscoverySection(
             id = "seasonal",
             title = "Seasonal color",
-            description = "Fresh spring light through deep autumn warmth.",
+            description = "Fresh spring light and soft seasonal color.",
             cards = presetCards("seasonal", "spring", "Season")
         ),
         DiscoverySection(

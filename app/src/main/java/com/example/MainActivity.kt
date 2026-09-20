@@ -104,8 +104,6 @@ import com.example.compression.TargetSizeControl
 import com.example.compression.TargetSizeInputState
 import com.example.history.CompressionHistoryDatabase
 import com.example.history.CompressionHistoryEntity
-import com.example.editor.EditorState
-import com.example.editor.FilterAdjustment
 import androidx.compose.animation.Crossfade
 import com.example.ui.alphapics.home.AlphaPicsHomeScreen
 import com.example.ui.alphapics.home.AlphaPicsLaunchHost
@@ -662,10 +660,15 @@ fun ImageCompressorApp(
         return String.format(Locale.US, "%.1f MB", mb)
     }
 
+    val navState = rememberAlphaPicsNavState()
+    val discoveryScreenState = androidx.compose.runtime.saveable.rememberSaveableStateHolder()
+
     // Launch Image Picker
     val imagePickerLauncher = rememberLauncherForActivityResult(
         contract = ActivityResultContracts.GetContent()
     ) { uri: Uri? ->
+        val discoveryPreset = pendingDiscoveryPresetId
+        pendingDiscoveryPresetId = null
         if (uri != null) {
             selectedImageUri = uri
             imageName = null
@@ -708,6 +711,9 @@ fun ImageCompressorApp(
             } catch (_: Exception) {
                 originalSizeInBytes = null
             }
+            if (discoveryPreset != null) {
+                navState.navigateTo(AlphaPicsDestination.Editor("filters", discoveryPreset))
+            }
         }
     }
 
@@ -716,18 +722,6 @@ fun ImageCompressorApp(
     var isSupportDialogOpen by remember { mutableStateOf(false) }
     var selectedRating by remember { mutableStateOf(5) }
     var tempCameraUri by remember { mutableStateOf<Uri?>(null) }
-    val navState = rememberAlphaPicsNavState()
-
-    // A discovery look waits for the real photo picker result before entering the editor. A
-    // cancelled picker therefore leaves the discovery surface untouched and cannot mutate the
-    // active photo or history.
-    LaunchedEffect(selectedImageUri, pendingDiscoveryPresetId) {
-        val presetId = pendingDiscoveryPresetId
-        if (selectedImageUri != null && presetId != null) {
-            pendingDiscoveryPresetId = null
-            navState.navigateTo(AlphaPicsDestination.Editor(initialToolId = "filters", presetId = presetId))
-        }
-    }
 
     fun navigateToFeature(feature: AlphaPicsFeature) {
         navState.navigateTo(destinationForAlphaPicsFeature(feature))
@@ -1052,15 +1046,10 @@ fun ImageCompressorApp(
             }
 
             is AlphaPicsDestination.Editor -> {
-                val initialEditorState = remember(destination.presetId) {
-                    destination.presetId?.let { presetId ->
-                        EditorState(filter = FilterAdjustment(presetId = presetId, intensity = 100f))
-                    } ?: EditorState()
-                }
                 AlphaPicsEditorScreen(
                     imageModel = selectedImageUri,
                     initialToolId = destination.initialToolId,
-                    initialEditorState = initialEditorState,
+                    initialDiscoveryPresetId = destination.presetId,
                     onBack = { navState.pop() },
                     onChoosePhoto = { imagePickerLauncher.launch("image/*") },
                     onOpenCamera = { openCameraForWorkspace() },
@@ -1816,6 +1805,7 @@ fun ImageCompressorApp(
     }
 }
             AlphaPicsDestination.Home -> {
+                discoveryScreenState.SaveableStateProvider("home-discovery") {
                 AlphaPicsHomeScreen(
                     onChooseEditorPhoto = {
                         navState.navigateTo(AlphaPicsDestination.Editor())
@@ -1851,11 +1841,6 @@ fun ImageCompressorApp(
                     },
                     onTryTemplate = { card: DiscoveryCard ->
                         when {
-                            card.presetId != null && selectedImageUri != null -> {
-                                navState.navigateTo(
-                                    AlphaPicsDestination.Editor(initialToolId = "filters", presetId = card.presetId)
-                                )
-                            }
                             card.presetId != null -> {
                                 pendingDiscoveryPresetId = card.presetId
                                 imagePickerLauncher.launch("image/*")
@@ -1864,6 +1849,7 @@ fun ImageCompressorApp(
                         }
                     }
                 )
+                }
             }
         }
     }

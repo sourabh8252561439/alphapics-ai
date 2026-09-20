@@ -114,7 +114,9 @@ internal fun HomeStudioAction(feature: AlphaPicsFeature, onClick: () -> Unit, mo
         .testTag("alphapics_feature_${feature.id}").padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
         Text(feature.title, color = Color.White, style = MaterialTheme.typography.labelLarge)
         Text(when (feature.id) { "collage" -> "Combine your photos"; "resize" -> "Dimensions & scale";
-            "convert" -> "Formats & photo info"; else -> "Frame, brand & export" },
+            "convert" -> "Formats & photo info"; "filters" -> "Local looks & intensity";
+            "crop" -> "Crop, rotate & straighten"; "ai-retouch" -> "Face, skin & makeup";
+            else -> "Frame, brand & export" },
             color = Color(0xFF99A3B5), style = MaterialTheme.typography.bodySmall)
     }
 }

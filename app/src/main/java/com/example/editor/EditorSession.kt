@@ -307,7 +307,12 @@ class EditorSession(
 
 @Composable
 fun rememberEditorSession(
-    initialState: EditorState = EditorState()
+    initialState: EditorState = EditorState(),
+    discoveryPresetId: String? = null
 ): EditorSession {
-    return remember { EditorSession(initialState) }
+    return remember {
+        EditorSession(initialState).also { session ->
+            discoveryPresetId?.let(session::applyDiscoveryLook)
+        }
+    }
 }

@@ -7,8 +7,10 @@ import androidx.compose.animation.scaleIn
 import androidx.compose.animation.scaleOut
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
-import androidx.compose.foundation.horizontalScroll
+import androidx.compose.foundation.Image
+import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
@@ -17,11 +19,16 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.grid.GridCells
+import androidx.compose.foundation.lazy.grid.GridItemSpan
+import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
+import androidx.compose.foundation.lazy.grid.items
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
@@ -34,12 +41,13 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
+import androidx.compose.runtime.produceState
+import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.ColorFilter
-import androidx.compose.ui.graphics.ColorMatrix
+import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.Role
@@ -47,15 +55,18 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import coil.compose.AsyncImage
-import com.example.R
+import com.example.discovery.DiscoveryThumbnailStore
 import com.example.discovery.DiscoveryCard
 import com.example.discovery.DiscoverySection
-import com.example.editor.FilterPresetCatalog
+import kotlinx.coroutines.CancellationException
 import com.example.ui.alphapics.components.AlphaPicsGlyph
 import com.example.ui.alphapics.navigation.AlphaPicsFeature
 import com.example.ui.alphapics.navigation.AlphaPicsIcon
 import kotlinx.coroutines.delay
+
+internal val LocalDiscoveryThumbnails = staticCompositionLocalOf<DiscoveryThumbnailStore> {
+    error("Discovery thumbnails require a screen-scoped store")
+}
 
 @Immutable
 internal enum class HomeDiscoveryTab(val id: String, val label: String, val icon: AlphaPicsIcon) {
@@ -84,8 +95,8 @@ internal fun HomeDiscoveryNavigation(
             HomeDiscoveryTab.entries.forEach { tab ->
                 val active = tab == selected
                 Column(
-                    Modifier.width(76.dp).clip(RoundedCornerShape(14.dp))
-                        .clickable(role = Role.Tab, onClick = { onSelected(tab) })
+                    Modifier.weight(1f).heightIn(min = 48.dp).clip(RoundedCornerShape(14.dp))
+                        .selectable(selected = active, role = Role.Tab, onClick = { onSelected(tab) })
                         .testTag("discovery_nav_${tab.id}")
                         .padding(vertical = 5.dp),
                     horizontalAlignment = Alignment.CenterHorizontally,
@@ -143,7 +154,7 @@ internal fun DiscoverySectionRail(
 
 @Composable
 internal fun DiscoveryTemplateCard(card: DiscoveryCard, onClick: () -> Unit, modifier: Modifier = Modifier) {
-    Box(modifier.width(154.dp).testTag("discovery_preview_${card.id}")) {
+    Box(modifier.width(154.dp)) {
         Column(
             Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp))
                 .background(Color(0xFF10151F))
@@ -163,26 +174,26 @@ internal fun DiscoveryTemplateCard(card: DiscoveryCard, onClick: () -> Unit, mod
 
 @Composable
 private fun DiscoveryPreview(card: DiscoveryCard) {
-    val preset = card.presetId?.let(FilterPresetCatalog::find)
-    val colorFilter = preset?.let(::discoveryColorFilter)
+    val store = LocalDiscoveryThumbnails.current
+    val result by produceState<Result<android.graphics.Bitmap>?>(null, store, card.presetId) {
+        value = try { Result.success(store.thumbnail(card.presetId ?: "original")) }
+        catch (cancelled: CancellationException) { throw cancelled }
+        catch (error: Exception) { Result.failure(error) }
+    }
     Box(
-        Modifier.fillMaxWidth().height(104.dp).clip(RoundedCornerShape(12.dp))
-            .testTag("discovery_preview_${card.id}")
+        Modifier.fillMaxWidth().aspectRatio(1.5f).clip(RoundedCornerShape(12.dp))
+            .testTag(if (result?.isSuccess == true) "discovery_preview_${card.id}" else "discovery_loading_${card.id}")
     ) {
-        AsyncImage(
-            model = R.drawable.alphapics_studio_portrait,
+        result?.getOrNull()?.let { bitmap -> Image(
+            bitmap = bitmap.asImageBitmap(),
             contentDescription = "${card.title} local preview",
             contentScale = ContentScale.Crop,
-            colorFilter = colorFilter,
             modifier = Modifier.fillMaxSize()
+        ) } ?: Text(
+            if (result?.isFailure == true) "Preview unavailable" else "Loading preview",
+            color = Color(0xFFAEBBD0), style = MaterialTheme.typography.labelSmall,
+            modifier = Modifier.align(Alignment.Center)
         )
-        // A small recipe-derived wash keeps warmth/grade differences visible before the full
-        // editor opens, while the selected card still hands the canonical preset to the renderer.
-        val warmth = preset?.warmth ?: 0f
-        if (warmth != 0f) {
-            val wash = if (warmth > 0f) Color(0xFFFFB15C) else Color(0xFF67B8FF)
-            Box(Modifier.fillMaxSize().background(wash.copy(alpha = (kotlin.math.abs(warmth) / 220f).coerceIn(.04f, .16f))))
-        }
         Surface(
             Modifier.align(Alignment.BottomStart).padding(6.dp),
             color = Color.Black.copy(alpha = .66f),
@@ -192,22 +203,6 @@ private fun DiscoveryPreview(card: DiscoveryCard) {
                 modifier = Modifier.padding(horizontal = 6.dp, vertical = 3.dp))
         }
     }
-}
-
-private fun discoveryColorFilter(preset: com.example.editor.FilterPreset): ColorFilter {
-    val saturation = (1f + preset.saturation / 100f * .72f).coerceIn(0f, 2.4f)
-    val contrast = (1f + preset.contrast / 100f * .45f).coerceIn(.35f, 1.65f)
-    val translate = 128f * (1f - contrast) + preset.exposure * 1.15f
-    val red = .213f * (1f - saturation)
-    val green = .715f * (1f - saturation)
-    val blue = .072f * (1f - saturation)
-    val matrix = ColorMatrix(floatArrayOf(
-        (red + saturation) * contrast, green * contrast, blue * contrast, 0f, translate,
-        red * contrast, (green + saturation) * contrast, blue * contrast, 0f, translate,
-        red * contrast, green * contrast, (blue + saturation) * contrast, 0f, translate,
-        0f, 0f, 0f, 1f, 0f
-    ))
-    return ColorFilter.colorMatrix(matrix)
 }
 
 @Composable
@@ -228,14 +223,15 @@ internal fun DiscoveryCategoryGrid(
                 fontWeight = FontWeight.SemiBold, modifier = Modifier.padding(start = 8.dp))
         }
         Text(section.description, color = Color(0xFF8995AA), style = MaterialTheme.typography.bodySmall)
-        Column(Modifier.fillMaxWidth().testTag("discovery_category_${section.id}"), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-            section.cards.chunked(2).forEach { pair ->
-                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                    pair.forEach { card ->
-                        DiscoveryTemplateCard(card, onClick = { onTry(card) }, Modifier.weight(1f))
-                    }
-                    if (pair.size == 1) Spacer(Modifier.weight(1f))
-                }
+        LazyVerticalGrid(
+            columns = GridCells.Adaptive(150.dp),
+            modifier = Modifier.weight(1f).fillMaxWidth().testTag("discovery_category_${section.id}"),
+            contentPadding = PaddingValues(bottom = 12.dp),
+            horizontalArrangement = Arrangement.spacedBy(10.dp),
+            verticalArrangement = Arrangement.spacedBy(10.dp)
+        ) {
+            items(section.cards, key = DiscoveryCard::id) { card ->
+                DiscoveryTemplateCard(card, onClick = { onTry(card) }, Modifier.fillMaxWidth())
             }
         }
     }
@@ -243,9 +239,19 @@ internal fun DiscoveryCategoryGrid(
 
 @Composable
 internal fun DiscoveryToolLibrary(onOpenFeature: (AlphaPicsFeature) -> Unit) {
-    Column(Modifier.fillMaxSize().padding(horizontal = 16.dp, vertical = 12.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
-        Text("Tools", color = Color.White, style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.SemiBold)
-        Text("Local workflows for a more considered finish.", color = Color(0xFF8995AA), style = MaterialTheme.typography.bodyMedium)
+    LazyVerticalGrid(
+        columns = GridCells.Adaptive(150.dp),
+        modifier = Modifier.fillMaxSize().testTag("discovery_tools"),
+        contentPadding = PaddingValues(16.dp),
+        horizontalArrangement = Arrangement.spacedBy(10.dp),
+        verticalArrangement = Arrangement.spacedBy(14.dp)
+    ) {
+        item(span = { GridItemSpan(maxLineSpan) }) {
+            Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                Text("Tools", color = Color.White, style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.SemiBold)
+                Text("Local workflows for a more considered finish.", color = Color(0xFF8995AA), style = MaterialTheme.typography.bodyMedium)
+            }
+        }
         val features = listOf(
             com.example.ui.alphapics.navigation.AlphaPicsFeatureCatalog.Filters,
             com.example.ui.alphapics.navigation.AlphaPicsFeatureCatalog.Crop,
@@ -254,11 +260,8 @@ internal fun DiscoveryToolLibrary(onOpenFeature: (AlphaPicsFeature) -> Unit) {
             com.example.ui.alphapics.navigation.AlphaPicsFeatureCatalog.Convert,
             com.example.ui.alphapics.navigation.AlphaPicsFeatureCatalog.ProductStudio
         )
-        features.chunked(2).forEach { pair ->
-            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                pair.forEach { feature -> HomeStudioAction(feature, { onOpenFeature(feature) }, Modifier.weight(1f)) }
-                if (pair.size == 1) Spacer(Modifier.weight(1f))
-            }
+        items(features, key = { it.id }) { feature ->
+            HomeStudioAction(feature, { onOpenFeature(feature) }, Modifier.fillMaxWidth())
         }
     }
 }

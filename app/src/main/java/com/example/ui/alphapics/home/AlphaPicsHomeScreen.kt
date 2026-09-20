@@ -1,5 +1,12 @@
 package com.example.ui.alphapics.home
 
+import androidx.activity.compose.BackHandler
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveableStateHolder
+import androidx.compose.ui.platform.LocalContext
+import com.example.discovery.DiscoveryThumbnailStore
+
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.material3.*
@@ -38,20 +45,29 @@ fun AlphaPicsHomeScreen(
     bottomBar: @Composable () -> Unit = {},
     onTryTemplate: (DiscoveryCard) -> Unit = {}
 ) {
+    val context = LocalContext.current
+    val thumbnails = remember(context) { DiscoveryThumbnailStore(context) }
+    val tabStates = rememberSaveableStateHolder()
+    CompositionLocalProvider(LocalDiscoveryThumbnails provides thumbnails) {
     AlphaPicsTheme {
         var selectedTabId by rememberSaveable { mutableStateOf(HomeDiscoveryTab.HOME.id) }
         var selectedCategoryId by rememberSaveable { mutableStateOf<String?>(null) }
         val selectedTab = HomeDiscoveryTab.entries.firstOrNull { it.id == selectedTabId } ?: HomeDiscoveryTab.HOME
         val selectedCategory = selectedCategoryId?.let { id -> DiscoveryCatalog.sections.firstOrNull { it.id == id } }
+        BackHandler(enabled = selectedCategoryId != null || selectedTab != HomeDiscoveryTab.HOME) {
+            if (selectedCategoryId != null) selectedCategoryId = null
+            else selectedTabId = HomeDiscoveryTab.HOME.id
+        }
         Scaffold(modifier.fillMaxSize(), containerColor = Color.Black, bottomBar = {
-            Column {
+            Column(Modifier.navigationBarsPadding()) {
                 bottomBar()
                 HomeDiscoveryNavigation(selectedTab, { selectedTabId = it.id; selectedCategoryId = null })
             }
         },
             contentWindowInsets = WindowInsets(0, 0, 0, 0)) { padding ->
-            Box(Modifier.fillMaxSize().padding(padding).statusBarsPadding().navigationBarsPadding(),
+            Box(Modifier.fillMaxSize().padding(padding).statusBarsPadding(),
                 contentAlignment = Alignment.TopCenter) {
+                tabStates.SaveableStateProvider(selectedCategoryId ?: selectedTabId) {
                 when {
                     selectedCategory != null -> DiscoveryCategoryGrid(
                         section = selectedCategory,
@@ -176,7 +192,9 @@ fun AlphaPicsHomeScreen(
                         }
                     }
                 }
+                }
             }
         }
+    }
     }
 }
