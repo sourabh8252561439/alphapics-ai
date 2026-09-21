@@ -2030,7 +2030,7 @@ private fun SelectivePanel(
     if (!enabled) {
         AlphaPicsAvailabilityCard(
             title = "Selective",
-            description = "Choose a photo to build reusable local adjustment masks.",
+            description = "Choose a photo to build reusable adjustment masks.",
             badge = "Choose photo",
             accent = AlphaPicsColors.Cyan,
             modifier = modifier
@@ -2342,7 +2342,7 @@ private fun SelectiveMaskControls(
                         text = visionMessage ?: if (ready) {
                             "${(personCoverage * 100f).toInt()}% person coverage · people only"
                         } else {
-                            "Bundled local model · no upload"
+                            "On-device model · no upload"
                         },
                         color = AlphaPicsColors.TextTertiary,
                         style = MaterialTheme.typography.labelSmall
@@ -2991,7 +2991,7 @@ private fun DetailAdjustPanel(
     if (!enabled) {
         AlphaPicsAvailabilityCard(
             title = "Detail & Effects",
-            description = "Choose a photo to refine detail, reduce noise, add finish effects and apply local blur.",
+            description = "Choose a photo to refine detail, reduce noise, add finish effects and apply selective blur.",
             badge = "Choose photo",
             accent = AlphaPicsColors.Cyan,
             modifier = modifier
@@ -3435,7 +3435,7 @@ private fun TransformPanel(
                         onThirdChange = { onChange(transform.copy(perspectiveVertical = it)) }
                     )
                     Text(
-                        text = "Straighten auto-fills edges. Perspective corrections remain local and export at source resolution.",
+                        text = "Straighten auto-fills edges. Perspective corrections stay on-device and export at source resolution.",
                         color = AlphaPicsColors.TextTertiary,
                         style = MaterialTheme.typography.bodySmall
                     )
@@ -3513,7 +3513,7 @@ private fun PortraitPanel(
     if (!enabled) {
         AlphaPicsAvailabilityCard(
             title = "Portrait Studio",
-            description = "Choose a portrait to align a manual face guide and apply natural local finishing.",
+            description = "Choose a portrait to align a manual face guide and apply natural portrait finishing.",
             badge = "Choose photo",
             accent = AlphaPicsColors.Violet,
             modifier = modifier
@@ -3687,7 +3687,7 @@ private fun BackgroundPanel(
         ) {
             Column(modifier = Modifier.weight(1f)) {
                 Text(
-                    text = if (visionState == LocalVisionUiState.READY) "Background · local person mask" else "Person Cutout",
+                    text = if (visionState == LocalVisionUiState.READY) "Background · person mask" else "Person Cutout",
                     color = AlphaPicsColors.TextPrimary,
                     style = MaterialTheme.typography.titleSmall,
                     fontWeight = FontWeight.Bold,
@@ -3802,8 +3802,8 @@ private fun RetouchPanel(
 ) {
     if (!enabled) {
         AlphaPicsAvailabilityCard(
-            title = "Local Retouch",
-            description = "Choose a photo to paint real healing, repair and local adjustment strokes.",
+            title = "Retouch",
+            description = "Choose a photo to paint real healing, repair and selective adjustment strokes.",
             badge = "Choose photo",
             accent = AlphaPicsColors.Violet,
             modifier = modifier
@@ -3833,7 +3833,7 @@ private fun RetouchPanel(
         ) {
             Column {
                 Text(
-                    text = "Local Retouch",
+                    text = "Retouch",
                     color = AlphaPicsColors.TextPrimary,
                     style = MaterialTheme.typography.titleSmall,
                     fontWeight = FontWeight.Bold

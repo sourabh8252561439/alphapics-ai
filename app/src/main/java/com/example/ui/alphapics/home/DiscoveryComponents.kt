@@ -41,8 +41,15 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
-import androidx.compose.runtime.produceState
-import androidx.compose.runtime.staticCompositionLocalOf
+import androidx.compose.runtime.remember
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.ModalBottomSheet
+import androidx.compose.material3.rememberModalBottomSheetState
+import coil.compose.AsyncImage
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -55,7 +62,6 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.example.discovery.DiscoveryThumbnailStore
 import com.example.discovery.DiscoveryCard
 import com.example.discovery.DiscoverySection
 import kotlinx.coroutines.CancellationException
@@ -63,10 +69,6 @@ import com.example.ui.alphapics.components.AlphaPicsGlyph
 import com.example.ui.alphapics.navigation.AlphaPicsFeature
 import com.example.ui.alphapics.navigation.AlphaPicsIcon
 import kotlinx.coroutines.delay
-
-internal val LocalDiscoveryThumbnails = staticCompositionLocalOf<DiscoveryThumbnailStore> {
-    error("Discovery thumbnails require a screen-scoped store")
-}
 
 @Immutable
 internal enum class HomeDiscoveryTab(val id: String, val label: String, val icon: AlphaPicsIcon) {
@@ -84,9 +86,9 @@ internal fun HomeDiscoveryNavigation(
 ) {
     Surface(
         modifier = modifier.fillMaxWidth(),
-        color = Color(0xFF080A0F),
+        color = Color.Black,
         tonalElevation = 0.dp,
-        shadowElevation = 8.dp
+        shadowElevation = 0.dp
     ) {
         Row(
             Modifier.fillMaxWidth().padding(horizontal = 10.dp, vertical = 6.dp),
@@ -146,7 +148,7 @@ internal fun DiscoverySectionRail(
             modifier = Modifier.fillMaxWidth().testTag("discovery_rail_${section.id}")
         ) {
             items(section.cards.take(10), key = DiscoveryCard::id) { card ->
-                DiscoveryTemplateCard(card, onClick = { onTry(card) })
+                DiscoveryTemplateCard(card, onClick = { onTry(card) }, Modifier.width(154.dp))
             }
         }
     }
@@ -154,19 +156,18 @@ internal fun DiscoverySectionRail(
 
 @Composable
 internal fun DiscoveryTemplateCard(card: DiscoveryCard, onClick: () -> Unit, modifier: Modifier = Modifier) {
-    Box(modifier.width(154.dp)) {
+    Box(modifier) {
         Column(
-            Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp))
-                .background(Color(0xFF10151F))
+            Modifier.fillMaxWidth().clip(RoundedCornerShape(12.dp))
                 .clickable(role = Role.Button, onClick = onClick)
-                .testTag("template_${card.id}")
-                .padding(6.dp),
+                .testTag("template_${card.id}"),
             verticalArrangement = Arrangement.spacedBy(7.dp)
         ) {
             DiscoveryPreview(card)
             Text(card.title, color = Color.White, style = MaterialTheme.typography.labelLarge,
-                fontWeight = FontWeight.Medium, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                fontWeight = FontWeight.Medium, maxLines = 2, overflow = TextOverflow.Ellipsis)
             Text(card.subtitle, color = Color(0xFF8F9BAF), style = MaterialTheme.typography.labelSmall,
+                fontWeight = FontWeight.Normal, letterSpacing = 0.sp,
                 maxLines = 1, overflow = TextOverflow.Ellipsis)
         }
     }
@@ -174,33 +175,50 @@ internal fun DiscoveryTemplateCard(card: DiscoveryCard, onClick: () -> Unit, mod
 
 @Composable
 private fun DiscoveryPreview(card: DiscoveryCard) {
-    val store = LocalDiscoveryThumbnails.current
-    val result by produceState<Result<android.graphics.Bitmap>?>(null, store, card.presetId) {
-        value = try { Result.success(store.thumbnail(card.presetId ?: "original")) }
-        catch (cancelled: CancellationException) { throw cancelled }
-        catch (error: Exception) { Result.failure(error) }
-    }
+    var ready by remember(card.imageRes) { mutableStateOf(false) }
+    var failed by remember(card.imageRes) { mutableStateOf(false) }
     Box(
-        Modifier.fillMaxWidth().aspectRatio(1.5f).clip(RoundedCornerShape(12.dp))
-            .testTag(if (result?.isSuccess == true) "discovery_preview_${card.id}" else "discovery_loading_${card.id}")
+        Modifier.fillMaxWidth().aspectRatio(2f / 3f).clip(RoundedCornerShape(12.dp))
+            .background(Color(0xFF101010))
+            .testTag(if (ready) "discovery_preview_${card.id}" else "discovery_loading_${card.id}")
     ) {
-        result?.getOrNull()?.let { bitmap -> Image(
-            bitmap = bitmap.asImageBitmap(),
-            contentDescription = "${card.title} local preview",
+        AsyncImage(
+            model = card.imageRes,
+            contentDescription = card.imageDescription,
             contentScale = ContentScale.Crop,
-            modifier = Modifier.fillMaxSize()
-        ) } ?: Text(
-            if (result?.isFailure == true) "Preview unavailable" else "Loading preview",
+            modifier = Modifier.fillMaxSize(),
+            onSuccess = { ready = true }, onError = { failed = true }
+        )
+        if (failed) Text(
+            "Photo unavailable",
             color = Color(0xFFAEBBD0), style = MaterialTheme.typography.labelSmall,
             modifier = Modifier.align(Alignment.Center)
         )
-        Surface(
-            Modifier.align(Alignment.BottomStart).padding(6.dp),
-            color = Color.Black.copy(alpha = .66f),
-            shape = RoundedCornerShape(7.dp)
-        ) {
-            Text("LOCAL LOOK", color = Color(0xFFD4E3FF), fontSize = 8.sp, letterSpacing = .8.sp,
-                modifier = Modifier.padding(horizontal = 6.dp, vertical = 3.dp))
+    }
+}
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+internal fun DiscoveryInspirationSheet(card: DiscoveryCard, onDismiss: () -> Unit, onUseLook: () -> Unit) {
+    ModalBottomSheet(onDismissRequest = onDismiss, containerColor = Color.Black,
+        sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)) {
+        Column(Modifier.fillMaxWidth().verticalScroll(rememberScrollState())
+            .padding(horizontal = 24.dp).padding(bottom = 24.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp)) {
+            AsyncImage(card.imageRes, card.imageDescription, contentScale = ContentScale.Fit,
+                modifier = Modifier.fillMaxWidth().height(240.dp).clip(RoundedCornerShape(12.dp)))
+            Text(card.title, color = Color.White, style = MaterialTheme.typography.headlineSmall)
+            Text("Photo inspiration", color = Color(0xFFAD90F5), style = MaterialTheme.typography.labelLarge)
+            Text("Apply a color and tone look to your own photo. People, clothing, poses and backgrounds are not recreated.",
+                color = Color(0xFFB5B5BD), style = MaterialTheme.typography.bodyMedium,
+                modifier = Modifier.testTag("inspiration_disclosure"))
+            Button(onClick = onUseLook, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)
+                .testTag("apply_discovery_look"),
+                colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF3176FF))) {
+                Text("Use color look")
+            }
+            TextButton(onClick = onDismiss, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)
+                .testTag("dismiss_discovery_look")) { Text("Not now", color = Color(0xFFB5B5BD)) }
         }
     }
 }
@@ -249,7 +267,7 @@ internal fun DiscoveryToolLibrary(onOpenFeature: (AlphaPicsFeature) -> Unit) {
         item(span = { GridItemSpan(maxLineSpan) }) {
             Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 Text("Tools", color = Color.White, style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.SemiBold)
-                Text("Local workflows for a more considered finish.", color = Color(0xFF8995AA), style = MaterialTheme.typography.bodyMedium)
+                Text("Everything your photo needs.", color = Color(0xFFACACB5), style = MaterialTheme.typography.bodyMedium)
             }
         }
         val features = listOf(

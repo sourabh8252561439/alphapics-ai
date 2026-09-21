@@ -1,0 +1,553 @@
+[
+  {
+    "original_filename": "1000101981-clean.png",
+    "asset_name": "curated_founder_frame",
+    "category": "professional",
+    "card_title": "Founder",
+    "preset_id": "p-film-1",
+    "description": "Smiling man in a navy blazer in a bright office",
+    "original_sha256": "df26572f87c666b0b005712ad35ffa6bac43ca95c2f63259858d93db41a6e41f",
+    "original_size": [
+      848,
+      1264
+    ],
+    "output_size": [
+      480,
+      715
+    ],
+    "original_bytes": 1905546,
+    "output_bytes": 27162
+  },
+  {
+    "original_filename": "1000101982-clean.png",
+    "asset_name": "curated_executive_poise",
+    "category": "professional",
+    "card_title": "Poise",
+    "preset_id": "p-selfie-1",
+    "description": "Woman in a navy suit against a soft studio background",
+    "original_sha256": "6edb28d091c180ee43b6dbb7d21540a21310c2db1f9d8e9162f30b069083a13b",
+    "original_size": [
+      848,
+      1264
+    ],
+    "output_size": [
+      480,
+      715
+    ],
+    "original_bytes": 1867206,
+    "output_bytes": 20118
+  },
+  {
+    "original_filename": "1000101983-clean.png",
+    "asset_name": "curated_london_edit",
+    "category": "fashion",
+    "card_title": "London Edit",
+    "preset_id": "p-film-2",
+    "description": "Woman in a camel coat on a London street",
+    "original_sha256": "25409492e2b9bb607e9949ac9df519c2dfd44b72d598e63b178a50c6c5abb68d",
+    "original_size": [
+      848,
+      1264
+    ],
+    "output_size": [
+      480,
+      715
+    ],
+    "original_bytes": 2125086,
+    "output_bytes": 46214
+  },
+  {
+    "original_filename": "1000101986-clean.png",
+    "asset_name": "curated_city_arrival",
+    "category": "fashion",
+    "card_title": "Arrival",
+    "preset_id": "p-film-3",
+    "description": "Man in a blue blazer outside a grand hotel",
+    "original_sha256": "0c581d4fcf919f20bec0c4c0a5013c57c6f9b54d8d77dc6591d17ed8c80a603b",
+    "original_size": [
+      848,
+      1264
+    ],
+    "output_size": [
+      480,
+      715
+    ],
+    "original_bytes": 2129605,
+    "output_bytes": 46468
+  },
+  {
+    "original_filename": "1000101987-clean.png",
+    "asset_name": "curated_emerald_evening",
+    "category": "fashion",
+    "card_title": "Emerald",
+    "preset_id": "p-selfie-2",
+    "description": "Woman in an emerald evening dress in a bright lounge",
+    "original_sha256": "de5688f86658eb0c3ef1c12d7122fb59339d4f469f75e3b0c6ff26247c00de98",
+    "original_size": [
+      848,
+      1264
+    ],
+    "output_size": [
+      480,
+      715
+    ],
+    "original_bytes": 1822616,
+    "output_bytes": 25986
+  },
+  {
+    "original_filename": "1000101989-clean.png",
+    "asset_name": "curated_candlelight_celebration",
+    "category": "celebrations",
+    "card_title": "Make a Wish",
+    "preset_id": "p-film-4",
+    "description": "Man holding a candlelit birthday cake beneath balloons",
+    "original_sha256": "e7b99350e4f50f235f53c86b975e2eedcaa01ffa2b87e0582ac99d801d82a23d",
+    "original_size": [
+      848,
+      1264
+    ],
+    "output_size": [
+      480,
+      715
+    ],
+    "original_bytes": 1988985,
+    "output_bytes": 38830
+  },
+  {
+    "original_filename": "1000101994-clean.png",
+    "asset_name": "curated_golden_together",
+    "category": "couples",
+    "card_title": "Golden Together",
+    "preset_id": "p-spring-1",
+    "description": "Couple embracing outdoors in warm sunlight",
+    "original_sha256": "6a410853c383428062b8d463748fbb0f65d28f7d70e354426548c40edaacfbde",
+    "original_size": [
+      848,
+      1264
+    ],
+    "output_size": [
+      480,
+      715
+    ],
+    "original_bytes": 2205215,
+    "output_bytes": 54184
+  },
+  {
+    "original_filename": "1000101998-clean.png",
+    "asset_name": "curated_little_world",
+    "category": "creative",
+    "card_title": "Little World",
+    "preset_id": "p-artistic-1",
+    "description": "Woman in pink standing among miniature town buildings",
+    "original_sha256": "3eaade2615490f43b8f76fd51866197026fa621dab804e94158b1e34b3db0ef8",
+    "original_size": [
+      848,
+      1264
+    ],
+    "output_size": [
+      480,
+      715
+    ],
+    "original_bytes": 2549105,
+    "output_bytes": 85960
+  },
+  {
+    "original_filename": "1000102000-clean.png",
+    "asset_name": "curated_midnight_lounge",
+    "category": "fashion",
+    "card_title": "Midnight",
+    "preset_id": "p-film-5",
+    "description": "Woman in a navy embroidered dress in a warmly lit lounge",
+    "original_sha256": "6a674f8effe63632df42689e09662e201df6382344859f69dd50e2fa79f82f57",
+    "original_size": [
+      848,
+      1264
+    ],
+    "output_size": [
+      480,
+      715
+    ],
+    "original_bytes": 2137170,
+    "output_bytes": 41222
+  },
+  {
+    "original_filename": "1000102003-clean.png",
+    "asset_name": "curated_birthday_glow",
+    "category": "celebrations",
+    "card_title": "Birthday Glow",
+    "preset_id": "p-spring-2",
+    "description": "Woman holding a birthday cake with pink and gold balloons",
+    "original_sha256": "d3e251741a7d7ce3a176176c20e0a5bed44fcb310a17ae2aede534232eb4ba61",
+    "original_size": [
+      848,
+      1264
+    ],
+    "output_size": [
+      480,
+      715
+    ],
+    "original_bytes": 1968214,
+    "output_bytes": 36704
+  },
+  {
+    "original_filename": "1000102004-clean.png",
+    "asset_name": "curated_garden_romance",
+    "category": "couples",
+    "card_title": "Garden Romance",
+    "preset_id": "p-spring-3",
+    "description": "Couple embracing under garden lights at sunset",
+    "original_sha256": "65d6af0d31d5b881bb3ece8eaa1c6dc8b0aefd3deffac0d70ef712c3903e0286",
+    "original_size": [
+      848,
+      1264
+    ],
+    "output_size": [
+      480,
+      715
+    ],
+    "original_bytes": 2113691,
+    "output_bytes": 46526
+  },
+  {
+    "original_filename": "1000102045-clean.png",
+    "asset_name": "curated_fitness_focus",
+    "category": "fitness",
+    "card_title": "In Motion",
+    "preset_id": "p-film-6",
+    "description": "Woman in blue activewear beside gym equipment",
+    "original_sha256": "93eac8c52762d72b4bfc6f57743a04029cc95dd24e6868513c3a0094a66c7fb9",
+    "original_size": [
+      848,
+      1264
+    ],
+    "output_size": [
+      480,
+      715
+    ],
+    "original_bytes": 1963105,
+    "output_bytes": 32056
+  },
+  {
+    "original_filename": "1000102046-clean.png",
+    "asset_name": "curated_crimson_vows",
+    "category": "wedding",
+    "card_title": "Crimson Vows",
+    "preset_id": "p-selfie-3",
+    "description": "Bride in a red and gold outfit beneath wedding flowers",
+    "original_sha256": "85cab569bd3b5301fa2cc7d2c984d6d840d19ef20e80fcc6e5adfe0d4bdc092d",
+    "original_size": [
+      848,
+      1264
+    ],
+    "output_size": [
+      480,
+      715
+    ],
+    "original_bytes": 2550280,
+    "output_bytes": 86572
+  },
+  {
+    "original_filename": "1000102050-clean.png",
+    "asset_name": "curated_care_confidence",
+    "category": "professional",
+    "card_title": "Care & Confidence",
+    "preset_id": "p-selfie-4",
+    "description": "Doctor in a white coat with a stethoscope in a bright corridor",
+    "original_sha256": "d20bda801d85d2b294567f6bddad3d8167156c2fa0cfc3d6b4cdfa5fd25358a3",
+    "original_size": [
+      848,
+      1264
+    ],
+    "output_size": [
+      480,
+      715
+    ],
+    "original_bytes": 1756352,
+    "output_bytes": 21516
+  },
+  {
+    "original_filename": "1000102064-clean.png",
+    "asset_name": "curated_royal_promise",
+    "category": "wedding",
+    "card_title": "Royal Promise",
+    "preset_id": "p-film-7",
+    "description": "Groom in blue and gold ceremonial attire",
+    "original_sha256": "7fa15d41847c78cfa0077fc6aad31a849e4232ce3ef6afc8aebddccd47fbceb6",
+    "original_size": [
+      848,
+      1264
+    ],
+    "output_size": [
+      480,
+      715
+    ],
+    "original_bytes": 2495528,
+    "output_bytes": 76098
+  },
+  {
+    "original_filename": "1000102071-clean.png",
+    "asset_name": "curated_sea_breeze",
+    "category": "travel",
+    "card_title": "Sea Breeze",
+    "preset_id": "p-trip-1",
+    "description": "Woman in a white dress walking by a palm-lined beach",
+    "original_sha256": "327403dec99b627299027687dfb3f1c2f09bdc94dd9e5d7cce0317e058aa19f5",
+    "original_size": [
+      848,
+      1264
+    ],
+    "output_size": [
+      480,
+      715
+    ],
+    "original_bytes": 2046036,
+    "output_bytes": 38366
+  },
+  {
+    "original_filename": "1000102073-clean.png",
+    "asset_name": "curated_golden_paws",
+    "category": "pets",
+    "card_title": "Golden Paws",
+    "preset_id": "p-spring-4",
+    "description": "Golden puppy sitting on a soft blanket in a garden",
+    "original_sha256": "38bf1bc1b76fcbf0f86380eb224dedd5570e4908b7f2c4f2cbcccc1f2affc84f",
+    "original_size": [
+      848,
+      1264
+    ],
+    "output_size": [
+      480,
+      715
+    ],
+    "original_bytes": 2040099,
+    "output_bytes": 37826
+  },
+  {
+    "original_filename": "1000102076-clean.png",
+    "asset_name": "curated_next_chapter",
+    "category": "graduation",
+    "card_title": "Next Chapter",
+    "preset_id": "p-film-8",
+    "description": "Graduate holding a diploma outside a college building",
+    "original_sha256": "de1724145537e6e059698bcfa602549991e0bf1dd16f3f1818a1a21cf83309ec",
+    "original_size": [
+      848,
+      1264
+    ],
+    "output_size": [
+      480,
+      715
+    ],
+    "original_bytes": 2019212,
+    "output_bytes": 34300
+  },
+  {
+    "original_filename": "1000102077-clean.png",
+    "asset_name": "curated_festival_glow",
+    "category": "celebrations",
+    "card_title": "Festival Glow",
+    "preset_id": "p-spring-5",
+    "description": "Woman in blue and gold holding a lamp among festive flowers",
+    "original_sha256": "00944c89a9df2929bbd350fe07d2978a948c34b9f85dc0f7f2b94e7e89e64e2c",
+    "original_size": [
+      848,
+      1264
+    ],
+    "output_size": [
+      480,
+      715
+    ],
+    "original_bytes": 2564178,
+    "output_bytes": 85804
+  },
+  {
+    "original_filename": "1000102078-clean.png",
+    "asset_name": "curated_departures",
+    "category": "travel",
+    "card_title": "Departures",
+    "preset_id": "p-trip-2",
+    "description": "Woman with a suitcase in an airport terminal",
+    "original_sha256": "1f37ede75977d08817b745d3d3e740b87e35ed622b80f965eb033182b88980cb",
+    "original_size": [
+      848,
+      1264
+    ],
+    "output_size": [
+      480,
+      715
+    ],
+    "original_bytes": 1964112,
+    "output_bytes": 34570
+  },
+  {
+    "original_filename": "1000102081-clean.png",
+    "asset_name": "curated_little_joy",
+    "category": "lifestyle",
+    "card_title": "Little Joy",
+    "preset_id": "p-spring-6",
+    "description": "Smiling child in a cream cardigan seated at home",
+    "original_sha256": "5a6a84a7a8d62b6b08698e92905626bd611361275b33e31c92d4ff345c4035cd",
+    "original_size": [
+      848,
+      1264
+    ],
+    "output_size": [
+      480,
+      715
+    ],
+    "original_bytes": 2117120,
+    "output_bytes": 49392
+  },
+  {
+    "original_filename": "1000102084-clean.png",
+    "asset_name": "curated_quiet_authority",
+    "category": "professional",
+    "card_title": "Quiet Authority",
+    "preset_id": "p-film-9",
+    "description": "Woman holding a book and glasses in a library",
+    "original_sha256": "49fcc1d828d3f4512d3081f3a408b3aa7dada76893fdc60fdbc4a64faffa4212",
+    "original_size": [
+      848,
+      1264
+    ],
+    "output_size": [
+      480,
+      715
+    ],
+    "original_bytes": 1939639,
+    "output_bytes": 27950
+  },
+  {
+    "original_filename": "1000102085-clean.png",
+    "asset_name": "curated_studio_soul",
+    "category": "creative",
+    "card_title": "Studio Soul",
+    "preset_id": "p-artistic-2",
+    "description": "Recording artist beside a studio microphone",
+    "original_sha256": "ecc06b27ec72c081e74772f90118f53da04405a0a23a4ab24917089e5aea77c0",
+    "original_size": [
+      848,
+      1264
+    ],
+    "output_size": [
+      480,
+      715
+    ],
+    "original_bytes": 1942729,
+    "output_bytes": 28662
+  },
+  {
+    "original_filename": "1000102086-clean.png",
+    "asset_name": "curated_off_duty",
+    "category": "lifestyle",
+    "card_title": "Off Duty",
+    "preset_id": "p-film-10",
+    "description": "Young man in an olive overshirt at a cafe",
+    "original_sha256": "4fac56fdd3adddb35fea6f384e18d907f96e766ca7f8a7fef82a7d97b1afa7da",
+    "original_size": [
+      848,
+      1264
+    ],
+    "output_size": [
+      480,
+      715
+    ],
+    "original_bytes": 2111310,
+    "output_bytes": 40458
+  },
+  {
+    "original_filename": "1000102087-clean.png",
+    "asset_name": "curated_after_dark",
+    "category": "fashion",
+    "card_title": "After Dark",
+    "preset_id": "p-selfie-5",
+    "description": "Woman in a beaded emerald dress at an evening reception",
+    "original_sha256": "c60534ed192afb6855df9f3ee3ff93d4cb71c9893ad90ccfb8542919ef5b600a",
+    "original_size": [
+      848,
+      1264
+    ],
+    "output_size": [
+      480,
+      715
+    ],
+    "original_bytes": 2083835,
+    "output_bytes": 39154
+  },
+  {
+    "original_filename": "1000102088-clean.png",
+    "asset_name": "curated_slow_sunday",
+    "category": "lifestyle",
+    "card_title": "Slow Sunday",
+    "preset_id": "p-spring-7",
+    "description": "Person in a green sweater holding a warm drink at home",
+    "original_sha256": "f95277807244c04dc62bc578fa141913ff06fd5a06adb09651ab76ade293b98f",
+    "original_size": [
+      848,
+      1264
+    ],
+    "output_size": [
+      480,
+      715
+    ],
+    "original_bytes": 2031511,
+    "output_bytes": 40150
+  },
+  {
+    "original_filename": "1000102103-clean.png",
+    "asset_name": "curated_chefs_table",
+    "category": "professional",
+    "card_title": "Chef's Table",
+    "preset_id": "p-selfie-6",
+    "description": "Chef in a white jacket and navy apron in a kitchen",
+    "original_sha256": "7880e8de9c0f48e6fe86a03f2539bd1720f9acf092bc6d67ad17ceec79a6d63c",
+    "original_size": [
+      848,
+      1264
+    ],
+    "output_size": [
+      480,
+      715
+    ],
+    "original_bytes": 1918672,
+    "output_bytes": 28304
+  },
+  {
+    "original_filename": "1000102105-clean.png",
+    "asset_name": "curated_on_duty",
+    "category": "professional",
+    "card_title": "On Duty",
+    "preset_id": "p-selfie-7",
+    "description": "Uniformed man in a glass-fronted lobby",
+    "original_sha256": "b9eb02d5f140ed22d0b9d406c756e76bcbee28a077198e6d374781c7010487a3",
+    "original_size": [
+      848,
+      1264
+    ],
+    "output_size": [
+      480,
+      715
+    ],
+    "original_bytes": 1831082,
+    "output_bytes": 23778
+  },
+  {
+    "original_filename": "1789703038849.png",
+    "asset_name": "curated_the_executive",
+    "category": "professional",
+    "card_title": "The Executive",
+    "preset_id": "p-selfie-8",
+    "description": "Man in a navy suit holding a portfolio against a grey backdrop",
+    "original_sha256": "ce9268bd1436f9fbc97f403b43e7983a30996b8b642b9302491bb9fd3f27c44b",
+    "original_size": [
+      848,
+      1264
+    ],
+    "output_size": [
+      480,
+      715
+    ],
+    "original_bytes": 1217109,
+    "output_bytes": 13438
+  }
+]

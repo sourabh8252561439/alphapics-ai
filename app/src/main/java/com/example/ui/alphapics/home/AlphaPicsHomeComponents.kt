@@ -33,7 +33,7 @@ internal fun HomePhotoEntry(onChoosePhoto: () -> Unit, onCamera: () -> Unit) {
     BoxWithConstraints(Modifier.fillMaxWidth()) {
         if (maxWidth >= 600.dp) {
             Row(horizontalArrangement = Arrangement.spacedBy(20.dp), verticalAlignment = Alignment.CenterVertically) {
-                HomeSamplePhoto(Modifier.weight(1.7f).height(190.dp))
+                HomeSamplePhoto(Modifier.weight(1.7f).height(150.dp))
                 Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(12.dp)) {
                     HomeEditPhotoButton(onChoosePhoto, Modifier.fillMaxWidth())
                     HomeCameraButton(onCamera, Modifier.fillMaxWidth())
@@ -41,7 +41,7 @@ internal fun HomePhotoEntry(onChoosePhoto: () -> Unit, onCamera: () -> Unit) {
             }
         } else {
             Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                HomeSamplePhoto(Modifier.fillMaxWidth().aspectRatio(1.65f))
+                HomeSamplePhoto(Modifier.fillMaxWidth().height(144.dp))
                 if (LocalDensity.current.fontScale > 1.2f) {
                     HomeEditPhotoButton(onChoosePhoto, Modifier.fillMaxWidth())
                     HomeCameraButton(onCamera, Modifier.fillMaxWidth())
@@ -58,17 +58,17 @@ internal fun HomePhotoEntry(onChoosePhoto: () -> Unit, onCamera: () -> Unit) {
 
 @Composable
 private fun HomeSamplePhoto(modifier: Modifier) {
-    var ready by remember { mutableStateOf(false) }
-    Box(modifier.clip(RoundedCornerShape(20.dp))
-            .background(Color(0xFF0C1422)).testTag("alphapics_hero")) {
-            AsyncImage(R.drawable.alphapics_studio_portrait, "AlphaPics sample portrait", contentScale = ContentScale.Crop,
-                onSuccess = { ready = true }, modifier = Modifier.fillMaxSize().testTag(if (ready) "home_photo_ready" else "home_photo_loading"))
-            Box(Modifier.fillMaxSize().background(Brush.horizontalGradient(listOf(Color.Black.copy(alpha = .38f), Color.Transparent))))
-            Column(Modifier.align(Alignment.BottomStart).padding(18.dp).fillMaxWidth(.62f),
-                verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                Text("YOUR LOCAL PHOTO STUDIO", color = Color(0xFFCADBFF), fontSize = 10.sp, letterSpacing = 1.sp)
-                Text("Make it\nyours.", color = Color.White, fontSize = 30.sp, lineHeight = 32.sp, fontWeight = FontWeight.SemiBold)
-            }
+    val images = listOf(R.drawable.curated_golden_together, R.drawable.curated_london_edit, R.drawable.curated_golden_paws)
+    val descriptions = listOf("Couple in warm sunlight", "Camel coat street style", "Golden puppy")
+    val ready = remember { mutableStateListOf(false, false, false) }
+    Row(modifier.testTag("alphapics_hero"), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        images.forEachIndexed { index, resource ->
+            AsyncImage(resource, descriptions[index], contentScale = ContentScale.Crop,
+                alignment = Alignment.TopCenter, onSuccess = { ready[index] = true },
+                modifier = Modifier.weight(1f).fillMaxHeight().clip(RoundedCornerShape(12.dp)))
+        }
+        // A semantic readiness marker lets screenshots wait for all three actual photos.
+        Box(Modifier.size(0.dp).testTag(if (ready.all { it }) "home_photo_ready" else "home_photo_loading"))
     }
 }
 
@@ -99,7 +99,7 @@ internal fun HomeSectionTitle(title: String) {
 internal fun HomeToolAction(title: String, icon: AlphaPicsIcon, onClick: () -> Unit,
     modifier: Modifier, tag: String, contained: Boolean = false) {
     Column(modifier.clip(RoundedCornerShape(14.dp))
-        .background(if (contained) Color(0xFF10141D) else Color.Transparent)
+        .background(if (contained) Color(0xFF101010) else Color.Transparent)
         .clickable(role = Role.Button, onClick = onClick).testTag(tag).padding(vertical = 12.dp, horizontal = 2.dp),
         horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(8.dp)) {
         AlphaPicsGlyph(icon, Color(0xFF84AEFF), size = 36.dp)
@@ -109,12 +109,12 @@ internal fun HomeToolAction(title: String, icon: AlphaPicsIcon, onClick: () -> U
 
 @Composable
 internal fun HomeStudioAction(feature: AlphaPicsFeature, onClick: () -> Unit, modifier: Modifier) {
-    Column(modifier.clip(RoundedCornerShape(16.dp)).background(Color(0xFF0E1118))
-        .border(1.dp, Color(0xFF202631), RoundedCornerShape(16.dp)).clickable(role = Role.Button, onClick = onClick)
+    Column(modifier.clip(RoundedCornerShape(16.dp)).background(Color(0xFF101010))
+        .border(1.dp, Color(0xFF252525), RoundedCornerShape(16.dp)).clickable(role = Role.Button, onClick = onClick)
         .testTag("alphapics_feature_${feature.id}").padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
         Text(feature.title, color = Color.White, style = MaterialTheme.typography.labelLarge)
         Text(when (feature.id) { "collage" -> "Combine your photos"; "resize" -> "Dimensions & scale";
-            "convert" -> "Formats & photo info"; "filters" -> "Local looks & intensity";
+            "convert" -> "Formats & photo info"; "filters" -> "Color looks & intensity";
             "crop" -> "Crop, rotate & straighten"; "ai-retouch" -> "Face, skin & makeup";
             else -> "Frame, brand & export" },
             color = Color(0xFF99A3B5), style = MaterialTheme.typography.bodySmall)

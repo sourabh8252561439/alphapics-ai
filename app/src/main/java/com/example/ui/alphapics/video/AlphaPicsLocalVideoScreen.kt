@@ -503,7 +503,7 @@ private fun VideoTopBar(
             Icon(Icons.AutoMirrored.Filled.ArrowBack, "Back", tint = AlphaPicsColors.TextPrimary)
         }
         Column(Modifier.weight(1f)) {
-            Text("Local Video", color = AlphaPicsColors.TextPrimary, fontWeight = FontWeight.ExtraBold)
+            Text("Video Editor", color = AlphaPicsColors.TextPrimary, fontWeight = FontWeight.ExtraBold)
             Text("Offline editor", color = AlphaPicsColors.Cyan, style = MaterialTheme.typography.labelSmall)
         }
         IconButton(onClick = onUndo, enabled = canUndo, modifier = Modifier.testTag("video_undo")) {
@@ -737,7 +737,7 @@ private fun VideoInspector(
             )
             LocalVideoTool.MUSIC -> {
                 Text(
-                    if (settings.musicUri == null) "Add a local audio file. It loops to the video duration."
+                    if (settings.musicUri == null) "Add an audio file. It loops to the video duration."
                     else "Press Play to hear the mix. Volume updates as you drag.",
                     color = AlphaPicsColors.TextSecondary,
                     style = MaterialTheme.typography.bodySmall
@@ -786,7 +786,7 @@ private fun VideoInspector(
                 }
             }
             LocalVideoTool.TRANSITIONS -> HonestUnavailable(
-                "Hard cut is used for Split. Crossfade is not supported by the current local Media3 composition engine."
+                "Hard cut is used for Split. Crossfade is not supported by the current Media3 composition engine."
             )
             LocalVideoTool.FILTERS -> ChoiceRow(
                 values = VideoFilter.entries,

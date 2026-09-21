@@ -25,3 +25,6 @@ keystore.properties
 secrets.properties
 .mimosa/
 .freebuff/
+
+# User-supplied full-resolution masters stay on this workstation; app WebP copies are tracked.
+/design-assets/curated/

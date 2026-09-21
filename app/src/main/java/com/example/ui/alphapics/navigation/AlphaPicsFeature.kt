@@ -68,7 +68,7 @@ object AlphaPicsFeatureCatalog {
         description = "Refine portraits while keeping a natural look.",
         icon = AlphaPicsIcon.RETOUCH,
         accent = AlphaPicsAccent.PURPLE,
-        badge = "LOCAL"
+        badge = "OFFLINE"
     )
     val Unblur = AlphaPicsFeature(
         id = "unblur",
@@ -132,7 +132,7 @@ object AlphaPicsFeatureCatalog {
         description = "Polish color, tone and portrait detail.",
         icon = AlphaPicsIcon.RETOUCH,
         accent = AlphaPicsAccent.PURPLE,
-        badge = "LOCAL"
+        badge = "OFFLINE"
     )
     val EditPhoto = AlphaPicsFeature(
         id = "edit-photo",
@@ -148,7 +148,7 @@ object AlphaPicsFeatureCatalog {
         description = "Set dimensions or scale while keeping your photo proportions.",
         icon = AlphaPicsIcon.RESIZE,
         accent = AlphaPicsAccent.CYAN,
-        badge = "LOCAL"
+        badge = "OFFLINE"
     )
     val Convert = AlphaPicsFeature(
         id = "convert",
@@ -156,17 +156,17 @@ object AlphaPicsFeatureCatalog {
         description = "Convert JPEG, PNG or WebP and inspect photo information.",
         icon = AlphaPicsIcon.CONVERT,
         accent = AlphaPicsAccent.VIOLET,
-        badge = "LOCAL"
+        badge = "OFFLINE"
     )
 
-    val Filters = AlphaPicsFeature("filters", "Filters", "Original adjustable local looks.",
-        AlphaPicsIcon.ENHANCE, AlphaPicsAccent.BLUE, "LOCAL")
+    val Filters = AlphaPicsFeature("filters", "Filters", "Original adjustable color looks.",
+        AlphaPicsIcon.ENHANCE, AlphaPicsAccent.BLUE, "OFFLINE")
     val Crop = AlphaPicsFeature("crop", "Crop", "Frame, straighten and transform your photo.",
-        AlphaPicsIcon.RESIZE, AlphaPicsAccent.CYAN, "LOCAL")
+        AlphaPicsIcon.RESIZE, AlphaPicsAccent.CYAN, "OFFLINE")
     val Collage = AlphaPicsFeature("collage", "Collage", "Arrange 2–6 photos into one composition.",
-        AlphaPicsIcon.BATCH, AlphaPicsAccent.VIOLET, "LOCAL")
+        AlphaPicsIcon.BATCH, AlphaPicsAccent.VIOLET, "OFFLINE")
     val ProductStudio = AlphaPicsFeature("product-studio", "Product Studio", "Frame, brand and batch-format your photos.",
-        AlphaPicsIcon.EDIT, AlphaPicsAccent.BLUE, "LOCAL")
+        AlphaPicsIcon.EDIT, AlphaPicsAccent.BLUE, "OFFLINE")
 
     val HomeFeatures = listOf(
         AiEnhance,

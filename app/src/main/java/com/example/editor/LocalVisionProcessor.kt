@@ -95,7 +95,7 @@ class PersonSegmentationMask(
 
     init {
         require(width in 1..MAX_MASK_EDGE && height in 1..MAX_MASK_EDGE) {
-            "Person mask dimensions are outside the safe local limit"
+            "Person mask dimensions are outside the safe processing limit"
         }
         require(confidences.size == width * height) { "Person mask storage does not match dimensions" }
         require(confidences.all(Float::isFinite)) { "Person mask contains a non-finite confidence" }

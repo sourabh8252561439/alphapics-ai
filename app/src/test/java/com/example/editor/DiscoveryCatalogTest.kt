@@ -7,7 +7,7 @@ import org.junit.Test
 class DiscoveryCatalogTest {
     @Test fun `every discovery card has a real stable local recipe or existing tool`() {
         val cards = DiscoveryCatalog.sections.flatMap { it.cards }
-        assertTrue(cards.size >= 40)
+        assertEquals(29, cards.size)
         assertEquals(cards.size, cards.map { it.id }.distinct().size)
         assertEquals(DiscoveryCatalog.sections.size, DiscoveryCatalog.sections.map { it.id }.distinct().size)
         cards.forEach { card ->

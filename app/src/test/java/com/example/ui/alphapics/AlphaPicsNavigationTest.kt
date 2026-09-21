@@ -21,8 +21,8 @@ class AlphaPicsNavigationTest {
             AlphaPicsDestination.Editor("retouch"),
             destinationForAlphaPicsFeature(AlphaPicsFeatureCatalog.Retouch)
         )
-        assertEquals("LOCAL", AlphaPicsFeatureCatalog.AiRetouch.badge)
-        assertEquals("LOCAL", AlphaPicsFeatureCatalog.Retouch.badge)
+        assertEquals("OFFLINE", AlphaPicsFeatureCatalog.AiRetouch.badge)
+        assertEquals("OFFLINE", AlphaPicsFeatureCatalog.Retouch.badge)
     }
 
     @Test

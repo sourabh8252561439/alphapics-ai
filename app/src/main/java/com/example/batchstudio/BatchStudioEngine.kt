@@ -324,7 +324,7 @@ object BatchStudioEngine {
             }
             if (mode == ProductBackgroundMode.IMAGE) {
                 val uri = requireNotNull(settings.productBackgroundUri) {
-                    "Choose a local background photo"
+                    "Choose a background photo"
                 }
                 replacement = cache?.image(uri) { decodeLogo(context, uri, PREVIEW_LONG_EDGE) }
                     ?: decodeLogo(context, uri, max(bitmap.width, bitmap.height))

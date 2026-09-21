@@ -30,7 +30,7 @@ class PremiumPhaseDHomeTest {
         assertEquals(AlphaPicsDestination.Collage, destinationForAlphaPicsFeature(AlphaPicsFeatureCatalog.Collage))
         assertEquals(AlphaPicsDestination.ProductStudio, destinationForAlphaPicsFeature(AlphaPicsFeatureCatalog.ProductStudio))
         listOf(AlphaPicsFeatureCatalog.Resize, AlphaPicsFeatureCatalog.Convert).forEach {
-            assertEquals("LOCAL", it.badge)
+            assertEquals("OFFLINE", it.badge)
             assertFalse(it.description.contains("coming", true))
         }
     }

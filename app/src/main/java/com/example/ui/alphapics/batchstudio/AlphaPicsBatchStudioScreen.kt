@@ -275,9 +275,9 @@ fun AlphaPicsBatchStudioScreen(
                     AlphaPicsWorkspaceTopBar(
                         title = if (mode == BatchStudioMode.PRODUCT) "Product Studio" else "Batch Studio",
                         subtitle = if (mode == BatchStudioMode.PRODUCT) {
-                            "${items.size} of $MAX_BATCH_ITEMS · people-aware · local"
+                            "${items.size} of $MAX_BATCH_ITEMS · people-aware · on-device"
                         } else {
-                            "${items.size} of $MAX_BATCH_ITEMS · local device"
+                            "${items.size} of $MAX_BATCH_ITEMS · on-device"
                         },
                         onBack = onBack,
                         trailing = {
@@ -441,7 +441,7 @@ private fun BatchStudioEmptyState(
             if (mode == BatchStudioMode.PRODUCT) {
                 "Crop, resize, frame, brand, and batch-format up to 20 photos. People-only background removal stays on device."
             } else {
-                "Resize, convert, watermark, pad, align, or apply a safe local preset to up to 20 photos."
+                "Resize, convert, watermark, pad, align, or apply a color preset to up to 20 photos."
             },
             color = AlphaPicsColors.TextSecondary,
             style = MaterialTheme.typography.bodyMedium,
@@ -758,8 +758,8 @@ private fun LogoControls(
             }
         }
         Text(
-            if (settings.logoUri == null) "Choose a local transparent PNG or photo. Nothing is uploaded."
-            else "Logo selected · local device layer",
+            if (settings.logoUri == null) "Choose a transparent PNG or photo. Nothing is uploaded."
+            else "Logo selected · on-device layer",
             color = AlphaPicsColors.TextSecondary,
             style = MaterialTheme.typography.bodySmall
         )
@@ -1056,7 +1056,7 @@ private fun PresetControls(settings: BatchStudioSettings, onChange: (BatchStudio
             valueRange = 0f..100f,
             valueFormatter = { "${it.roundToInt()}%" }
         )
-        Text("Only deterministic local AlphaPics looks are available in Batch Studio.", color = AlphaPicsColors.TextSecondary, style = MaterialTheme.typography.bodySmall)
+        Text("AlphaPics color looks are available in Batch Studio.", color = AlphaPicsColors.TextSecondary, style = MaterialTheme.typography.bodySmall)
     }
 }
 

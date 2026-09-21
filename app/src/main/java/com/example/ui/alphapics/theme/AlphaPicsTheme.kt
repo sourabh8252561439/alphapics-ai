@@ -17,14 +17,14 @@ import com.example.ui.alphapics.motion.LocalAlphaPicsReducedMotion
 import com.example.ui.alphapics.motion.rememberAlphaPicsReducedMotion
 
 object AlphaPicsColors {
-    val Void = Color(0xFF04050A)
-    val DeepNavy = Color(0xFF070B16)
-    val Navy = Color(0xFF0A1020)
-    val Surface = Color(0xFF0D1425)
-    val SurfaceRaised = Color(0xFF121B31)
-    val SurfaceSoft = Color(0xFF171F35)
-    val Border = Color(0xFF263453)
-    val BorderSoft = Color(0xFF1A2742)
+    val Void = Color.Black
+    val DeepNavy = Color.Black
+    val Navy = Color.Black
+    val Surface = Color(0xFF101010)
+    val SurfaceRaised = Color(0xFF161616)
+    val SurfaceSoft = Color(0xFF202020)
+    val Border = Color(0xFF323232)
+    val BorderSoft = Color(0xFF242424)
     val BorderFocus = Color(0xFF365A99)
     val ElectricBlue = Color(0xFF3478FF)
     val BrightBlue = Color(0xFF56A0FF)
@@ -60,7 +60,7 @@ object AlphaPicsGradients {
         colors = listOf(
             AlphaPicsColors.Void,
             AlphaPicsColors.DeepNavy,
-            Color(0xFF080713),
+            Color.Black,
             AlphaPicsColors.Void
         )
     )

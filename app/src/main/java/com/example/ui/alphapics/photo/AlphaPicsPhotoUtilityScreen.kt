@@ -343,7 +343,7 @@ private fun PhotoUtilityTopBar(
             Column {
                 Text("Photo Utilities", color = AlphaPicsColors.TextPrimary, style = MaterialTheme.typography.titleMedium)
                 Text(
-                    "${selectedTab.label} · Local device processing",
+                    "${selectedTab.label} · On-device processing",
                     color = AlphaPicsColors.TextTertiary,
                     style = MaterialTheme.typography.bodySmall
                 )

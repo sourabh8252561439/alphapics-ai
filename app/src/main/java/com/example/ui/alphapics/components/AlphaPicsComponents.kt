@@ -63,39 +63,7 @@ fun AlphaPicsBackdrop(
     modifier: Modifier = Modifier,
     content: @Composable BoxScope.() -> Unit
 ) {
-    Box(
-        modifier = modifier
-            .fillMaxSize()
-            .background(AlphaPicsGradients.Background)
-    ) {
-        Canvas(Modifier.fillMaxSize()) {
-            drawCircle(
-                brush = Brush.radialGradient(
-                    colors = listOf(
-                        AlphaPicsColors.ElectricBlue.copy(alpha = 0.13f),
-                        Color.Transparent
-                    ),
-                    center = Offset(size.width * 0.12f, size.height * 0.08f),
-                    radius = size.width * 0.7f
-                ),
-                radius = size.width * 0.7f,
-                center = Offset(size.width * 0.12f, size.height * 0.08f)
-            )
-            drawCircle(
-                brush = Brush.radialGradient(
-                    colors = listOf(
-                        AlphaPicsColors.Violet.copy(alpha = 0.09f),
-                        Color.Transparent
-                    ),
-                    center = Offset(size.width * 0.94f, size.height * 0.46f),
-                    radius = size.width * 0.62f
-                ),
-                radius = size.width * 0.62f,
-                center = Offset(size.width * 0.94f, size.height * 0.46f)
-            )
-        }
-        content()
-    }
+    Box(modifier.fillMaxSize().background(Color.Black), content = content)
 }
 
 @Composable

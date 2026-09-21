@@ -1,11 +1,7 @@
 package com.example.ui.alphapics.home
 
 import androidx.activity.compose.BackHandler
-import androidx.compose.runtime.CompositionLocalProvider
-import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveableStateHolder
-import androidx.compose.ui.platform.LocalContext
-import com.example.discovery.DiscoveryThumbnailStore
 
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
@@ -45,15 +41,14 @@ fun AlphaPicsHomeScreen(
     bottomBar: @Composable () -> Unit = {},
     onTryTemplate: (DiscoveryCard) -> Unit = {}
 ) {
-    val context = LocalContext.current
-    val thumbnails = remember(context) { DiscoveryThumbnailStore(context) }
     val tabStates = rememberSaveableStateHolder()
-    CompositionLocalProvider(LocalDiscoveryThumbnails provides thumbnails) {
     AlphaPicsTheme {
         var selectedTabId by rememberSaveable { mutableStateOf(HomeDiscoveryTab.HOME.id) }
         var selectedCategoryId by rememberSaveable { mutableStateOf<String?>(null) }
+        var selectedCardId by rememberSaveable { mutableStateOf<String?>(null) }
+        val openInspiration: (DiscoveryCard) -> Unit = { selectedCardId = it.id }
         val selectedTab = HomeDiscoveryTab.entries.firstOrNull { it.id == selectedTabId } ?: HomeDiscoveryTab.HOME
-        val selectedCategory = selectedCategoryId?.let { id -> DiscoveryCatalog.sections.firstOrNull { it.id == id } }
+        val selectedCategory = selectedCategoryId?.let(DiscoveryCatalog::findSection)
         BackHandler(enabled = selectedCategoryId != null || selectedTab != HomeDiscoveryTab.HOME) {
             if (selectedCategoryId != null) selectedCategoryId = null
             else selectedTabId = HomeDiscoveryTab.HOME.id
@@ -71,7 +66,7 @@ fun AlphaPicsHomeScreen(
                 when {
                     selectedCategory != null -> DiscoveryCategoryGrid(
                         section = selectedCategory,
-                        onTry = onTryTemplate,
+                        onTry = openInspiration,
                         onBack = { selectedCategoryId = null }
                     )
                     selectedTab == HomeDiscoveryTab.LOOKS -> LazyColumn(
@@ -83,13 +78,13 @@ fun AlphaPicsHomeScreen(
                             Column(verticalArrangement = Arrangement.spacedBy(5.dp)) {
                                 Text("Looks", color = Color.White, style = MaterialTheme.typography.headlineSmall,
                                     fontWeight = androidx.compose.ui.text.font.FontWeight.SemiBold)
-                                Text("Local recipes, ready to make your frame feel intentional.",
+                                Text("Find your next look. Photos for inspiration, color looks for your own.",
                                     color = Color(0xFF8995AA), style = MaterialTheme.typography.bodyMedium)
                             }
                         }
-                        DiscoveryCatalog.sections.forEach { section ->
+                        (listOf(DiscoveryCatalog.trending) + DiscoveryCatalog.sections).forEach { section ->
                             item("section-${section.id}") {
-                                DiscoverySectionRail(section, onTryTemplate, { selectedCategoryId = it })
+                                DiscoverySectionRail(section, openInspiration, { selectedCategoryId = it })
                             }
                         }
                     }
@@ -102,27 +97,25 @@ fun AlphaPicsHomeScreen(
                             Column(verticalArrangement = Arrangement.spacedBy(5.dp)) {
                                 Text("Portrait", color = Color.White, style = MaterialTheme.typography.headlineSmall,
                                     fontWeight = androidx.compose.ui.text.font.FontWeight.SemiBold)
-                                Text("Natural local looks, then fine-tune Face, Skin and Makeup in the editor.",
+                                Text("Your best light. Explore inspiration, then refine your own photo.",
                                     color = Color(0xFF8995AA), style = MaterialTheme.typography.bodyMedium)
                             }
-                        }
-                        item("portrait-section") {
-                            DiscoverySectionRail(
-                                DiscoveryCatalog.sections.first { it.id == "portrait" },
-                                onTryTemplate,
-                                { selectedCategoryId = it }
-                            )
                         }
                         item("portrait-tool") {
                             HomeStudioAction(AlphaPicsFeatureCatalog.AiRetouch,
                                 { onOpenFeature(AlphaPicsFeatureCatalog.AiRetouch) }, Modifier.fillMaxWidth())
+                        }
+                        DiscoveryCatalog.portraitSections.forEach { section ->
+                            item("portrait-${section.id}") {
+                                DiscoverySectionRail(section, openInspiration, { selectedCategoryId = it })
+                            }
                         }
                     }
                     selectedTab == HomeDiscoveryTab.TOOLS -> DiscoveryToolLibrary(onOpenFeature)
                     else -> LazyColumn(
                         Modifier.widthIn(max = 760.dp).fillMaxSize().testTag("alphapics_home"),
                         contentPadding = PaddingValues(16.dp, 12.dp, 16.dp, 34.dp),
-                        verticalArrangement = Arrangement.spacedBy(20.dp)
+                        verticalArrangement = Arrangement.spacedBy(16.dp)
                     ) {
                         item("brand") { AlphaPicsBrandHeader(onOpenSettings = onOpenSettings) }
                         item("photo-entry") { HomePhotoEntry(onChooseEditorPhoto, onOpenEditorCamera) }
@@ -140,6 +133,9 @@ fun AlphaPicsHomeScreen(
                                 }
                             }
                         }
+                        item("trending") {
+                            DiscoverySectionRail(DiscoveryCatalog.trending, openInspiration, { selectedCategoryId = it })
+                        }
                         item("essentials") {
                             Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                                 HomeSectionTitle("Everyday essentials")
@@ -153,15 +149,18 @@ fun AlphaPicsHomeScreen(
                         item("discover") {
                             Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
                                 Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-                                    HomeSectionTitle("Explore local looks")
+                                    HomeSectionTitle("Find your next look")
                                     Spacer(Modifier.weight(1f))
                                     TextButton(onClick = { selectedTabId = HomeDiscoveryTab.LOOKS.id },
                                         modifier = Modifier.testTag("home_see_all_looks"), contentPadding = PaddingValues(horizontal = 4.dp)) {
                                         Text("See all", color = Color(0xFF78A8FF), style = MaterialTheme.typography.labelMedium)
                                     }
                                 }
-                                DiscoverySectionRail(DiscoveryCatalog.sections.first(), onTryTemplate,
-                                    { selectedCategoryId = it })
+                            }
+                        }
+                        DiscoveryCatalog.sections.forEach { section ->
+                            item("home-${section.id}") {
+                                DiscoverySectionRail(section, openInspiration, { selectedCategoryId = it })
                             }
                         }
                         item("studio") {
@@ -178,7 +177,7 @@ fun AlphaPicsHomeScreen(
                         item("enhancement") {
                             Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                                 HomeSectionTitle("AI enhancement · coming soon")
-                                Text("Cloud Enhance, Restore and Upscale are not connected yet. Your local editor works offline.",
+                                Text("Cloud Enhance, Restore and Upscale are not connected yet. Your photo editor works offline.",
                                     color = Color(0xFF9BA4B6), style = MaterialTheme.typography.bodySmall)
                                 Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                                     listOf(AlphaPicsFeatureCatalog.AiEnhance, AlphaPicsFeatureCatalog.RestorePhoto, AlphaPicsFeatureCatalog.Upscale).forEach { feature ->
@@ -195,6 +194,11 @@ fun AlphaPicsHomeScreen(
                 }
             }
         }
-    }
+        selectedCardId?.let(DiscoveryCatalog::findCard)?.let { card ->
+            DiscoveryInspirationSheet(card, onDismiss = { selectedCardId = null }, onUseLook = {
+                selectedCardId = null
+                onTryTemplate(card)
+            })
+        }
     }
 }

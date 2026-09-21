@@ -48,8 +48,10 @@ class DiscoveryPickerFlowTest {
         }
         fun chooseLook() {
             compose.onNodeWithTag("discovery_nav_looks").performClick()
-            compose.onNodeWithTag("see_more_editorial").performClick()
-            compose.onNodeWithTag("template_editorial_1").performClick()
+            compose.onNodeWithTag("see_more_trending").performClick()
+            compose.onNodeWithTag("template_emerald_evening").performClick()
+            compose.onNodeWithTag("inspiration_disclosure").assertIsDisplayed()
+            compose.onNodeWithTag("apply_discovery_look").performClick()
         }
         fun deliverPhoto() = compose.runOnIdle {
             registry.dispatchResult(lastRequest, Activity.RESULT_OK,
@@ -57,9 +59,9 @@ class DiscoveryPickerFlowTest {
         }
         chooseLook()
         assertEquals(1, launches)
-        compose.onNodeWithTag("discovery_category_editorial").assertIsDisplayed()
+        compose.onNodeWithTag("discovery_category_trending").assertIsDisplayed()
         compose.runOnIdle { registry.dispatchResult(lastRequest, Activity.RESULT_CANCELED, null) }
-        compose.onNodeWithTag("discovery_category_editorial").assertIsDisplayed()
+        compose.onNodeWithTag("discovery_category_trending").assertIsDisplayed()
         compose.onNodeWithTag("discovery_nav_home").performClick()
         compose.onNodeWithTag("edit_photo_entry").performClick()
         deliverPhoto()
@@ -67,11 +69,11 @@ class DiscoveryPickerFlowTest {
         compose.onNodeWithContentDescription("Back").performClick()
         chooseLook()
         assertEquals(3, launches) // A selected photo must not bypass a new Try picker.
-        compose.onNodeWithTag("discovery_category_editorial").assertIsDisplayed()
+        compose.onNodeWithTag("discovery_category_trending").assertIsDisplayed()
         deliverPhoto()
         compose.onNodeWithContentDescription("Undo").assertIsEnabled()
         compose.onNodeWithContentDescription("Back").performClick()
-        compose.onNodeWithTag("discovery_category_editorial").assertIsDisplayed()
+        compose.onNodeWithTag("discovery_category_trending").assertIsDisplayed()
         compose.onNodeWithTag("discovery_nav_looks").assertIsSelected()
     }
 }
