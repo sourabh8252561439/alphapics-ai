@@ -6,11 +6,11 @@
 > model can continue without chat history.
 
 Last updated: 2026-09-21
-Last updated by: Codex — premium-black verification continuation
+Last updated by: Codex — premium-black verified APK handoff
 
-## CURRENT — premium-black final verification in progress (2026-09-21)
+## CURRENT VERIFIED — premium-black automated gate GREEN (2026-09-21)
 
-Branch `design/premium-black-ui`, continuing saved WIP `ba3c657`; verified main `e976c01`
+Branch `design/premium-black-ui`, continuing saved WIP `556317c`; verified main `e976c01`
 is unchanged. Do not repeat the 29-image review/mapping/optimization or prior phases.
 The curated assets and mapping are preserved exactly. All requested consumer Local wording
 is rewritten without renaming stable internal identifiers. Symbol-only vector launcher,
@@ -19,15 +19,32 @@ diffs are consumer-message changes only, not behavior changes.
 
 Focused redesign/navigation/resource verification: **38/38 passed**, nine classes,
 zero failures/errors/skips (`docs/testing/premium-black-focused-3.log`, 4m25s).
-Individual visual review then removed whole-card clipping from photo captions and aligned
-launch branding. The full repository comparison run is now verifying that final source:
-`docs/testing/premium-black-full-compare.log`. FIRST unfinished: finish this run, individually
-review its changed/new screenshots, accept only documented intentional references, then run
-the full compile/unit/Roborazzi/lint/assembly/Android-test gate. Build a fresh APK, verify
-25.0 (25), package and signature, update docs, commit/push the green branch. Do not use the
-older APK below as this task's deliverable. No cloud/billing/backend/new audit work.
+The prior caption-clipping/branding fix was preserved. The full comparison completed:
+433/433 tests, 97 classes, zero failures/errors/skips, 13m26s. All 76 changed and five new
+captures were individually reviewed and accepted with exact reasons in
+`docs/testing/premium-black-visual-acceptance.md`; 21 unchanged references were untouched.
 
-Evidence/design: `docs/testing/premium-black-verification.md`, `docs/design/premium-black-ui.md`.
+FINAL strict gate: **433/433 tests**, **102/102 screenshots**, **0 failures/errors/skips**.
+App compilation, Android-test compilation, lint and assembly all passed. Lint: **0 errors,
+96 warnings**. `premium-black-final-gate.log`: BUILD SUCCESSFUL in **13m51s**.
+Forced fresh `assembleDebug --rerun-tasks`: **39/39 tasks executed**, **1m52s**,
+`premium-black-fresh-apk.log`. No further production/test-code changes were necessary.
+
+FINAL NEW APK: `F:\ALPHAPICS AI PROJECT\app\build\outputs\apk\debug\app-debug.apk`
+- Built **2026-09-21 20:27:59 +05:30**; **114724402 bytes**; **debug**.
+- SHA-256: `82094F4D122275C126BA772C47C816983C1E2488972ECED890DF63E7FBFD5E47`.
+- Packaged ID **com.aistudio.imagecompressor.qvzkw**, version **25.0 (25)** unchanged.
+- APK v2 signature verified; same Android Debug certificate as verified main.
+- Launcher **AlphaPics**, in-app **AlphaPics AI**; compiled adaptive/legacy resources valid.
+- All 29 assets and mapping unchanged; packaged WebP payloads hash-identical. Protected
+  engine behavior unchanged. Originals remain preserved and excluded from Git.
+
+No unfinished automated verification remains. Commit/push the verified result on
+`design/premium-black-ui`; **DO NOT MERGE MAIN**. Stop after handing off this fresh APK.
+Do not use the historical APK below. No cloud/billing/backend/new audit work was started.
+
+Evidence/design: `docs/testing/premium-black-verification.md`,
+`docs/testing/premium-black-visual-acceptance.md`, `docs/design/premium-black-ui.md`.
 ADB has no connected device: **PHYSICAL DEVICE VERIFICATION REQUIRED** before release readiness.
 
 ## Previous verified main checkpoint (historical; premium-black work supersedes its handoff)
