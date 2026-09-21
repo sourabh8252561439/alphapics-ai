@@ -46,6 +46,21 @@ still selected, awaits real thumbnails, then captures the idle restored screen. 
 Portrait reference is re-reviewed/replaced. Production ripple feedback, original assertions and
 screenshot thresholds remain intact; no animation is disabled.
 
+2026-09-21 final reference review: the restored-state run passed 7/7 discovery tests,
+lint, assembly and Android-test compilation. Its Portrait actual and comparison were
+inspected individually: the 0.0032621403 changed-pixel fraction is confined to the old
+Looks-tab ripple; photos, content and layout match. Accept only this settled
+`discovery_portrait.png`. The other four focused captures already match their references.
+Full verification follows this specific reference correction; comparison-mode success
+alone is not treated as screenshot-verification success.
+
+Final acceptance GREEN 2026-09-21: `final-discovery-full-gate-2.log` passed all 426 tests
+and verified all 97 screenshots, including the corrected Portrait reference, with no
+changed/added comparison results. Lint has 0 errors / 100 warnings; app and Android-test
+compilation passed. Fresh forced APK assembly and signature/manifest checks also passed.
+No production source changes or additional baseline changes were necessary during this
+final continuation. See `final-discovery-verification.md` for artifact and gate details.
+
 ## Regression boundary and limitations
 
 Discovery uses the existing filter processor on a bounded 240px source, off the main thread,

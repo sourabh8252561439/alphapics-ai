@@ -11,7 +11,10 @@
 Phase D follow-up GREEN 2026-09-15: real Filters/Crop/Collage/Product and existing
 Resize/Convert/Info routes now directly discoverable from Home. No processor status changed.
 413/413 tests, 92/92 screenshots, lint 0 errors, both compilations and assembly passed.
-Final discovery/launch stage remains pending. No Home marketing/ad or Video entry.
+Final discovery/launch stage GREEN 2026-09-21: 426/426 tests, 97/97 screenshots,
+lint 0 errors / 100 warnings, both compilations and fresh APK assembly passed.
+Real local look selection, thumbnails, picker/cancellation and editor Undo are verified.
+No processor status changed. No Home marketing/ad or Video entry. Phone verification required.
 
 Background Format / Color / Photo: WORKING — ten non-cropping expanded formats, 50 named colors,
 filtered imported-photo fill and bounded real background-only blur, shared preview/original-size

@@ -52,4 +52,6 @@ catalog ID/action integrity; real thumbnail pixels and bounded cache/cancellatio
 Undo/Redo and export parity; category/tab/back and callback dispatch; launch completion/no replay;
 small/landscape/large-type screenshots; full unchanged editor/protected regression gate. Inspect
 each changed/new image individually before exact baseline acceptance. Phone validation remains
-separate from host results. Status: design reviewed; implementation and verification pending.
+separate from host results. Status: implementation and host verification GREEN 2026-09-21;
+426/426 tests, 97/97 screenshots, lint 0 errors and fresh signed debug APK. Evidence:
+`../testing/final-discovery-verification.md`. Physical-device verification remains required.

@@ -5,23 +5,36 @@
 > Update after every major successful implementation checkpoint so another AI coding
 > model can continue without chat history.
 
-Last updated: 2026-09-20
-Last updated by: Codex — final Discovery/Home verification recovery
+Last updated: 2026-09-21
+Last updated by: Codex — final Discovery/Home verified handoff
 
-## CURRENT — final Discovery/Home verification (2026-09-20)
+## CURRENT VERIFIED — final Discovery/Home GREEN (2026-09-21)
 
-Continue on `wip/final-discovery-recovery`, implementation checkpoint `4252af3`.
-Do not redo A–D or start the audit PDF's new P0/P1/P2 work. Production implementation is preserved.
-Focused discovery/Home checks passed 20/20 (`final-discovery-visual-review-3.log`).
-The first full gate ran all 426 tests: 425 passed, one Portrait screenshot captured a transient
-native tab ripple. All original touch assertions remain; its capture now follows saved-state
-restoration, with additional selected-tab assertions. A test-only lint Activity cast was replaced
-with the back-dispatcher owner; no lint suppression or threshold changes.
-Current verification: `docs/testing/final-discovery-restored-portrait.log` (focused discovery,
-lint, APK assembly, Android-test compile). After it passes, accept ONLY the settled Portrait
-reference, rerun the full six-task gate, verify fresh APK manifest/signature/hash, document results,
-commit/push and merge to main ONLY if green. Then STOP. Physical-device testing remains required.
-Visual acceptance details: `docs/testing/final-discovery-visual-acceptance.md`.
+Completed the remaining verification from `wip/final-discovery-recovery` checkpoint `382f51f`.
+No production source changes were needed in this final continuation. A–D remain complete;
+the separate audit PDF's new P0/P1/P2 work was NOT started and is NOT authorized by this handoff.
+
+- Focused discovery/Home: 20/20 passed; final restored-state discovery rerun: 7/7 passed.
+- Full gate: **426/426 tests**, 95 classes, **0 failures/errors/skips**, **97/97 screenshots**.
+- `compileDebugKotlin`, `verifyRoborazziDebug`, `lintDebug`, `assembleDebug` and
+  `compileDebugAndroidTestKotlin` passed. Lint: **0 errors, 100 warnings**.
+- `docs/testing/final-discovery-full-gate-2.log`: BUILD SUCCESSFUL, 11m48s.
+- Forced fresh `assembleDebug --rerun-tasks`: BUILD SUCCESSFUL, 1m51s, all 39 tasks executed.
+- Only the already-diagnosed Portrait reference was corrected after individual visual review:
+  its old native tab ripple is absent in the restored idle capture. Assertions/thresholds and
+  production animations were not weakened; no other baseline changed in this continuation.
+
+Final APK: `F:\ALPHAPICS AI PROJECT\app\build\outputs\apk\debug\app-debug.apk`
+Size: **113919064 bytes**. Version **25.0 (25)**, **debug**.
+SHA-256: `00E435488D194ED10FFFC8C0BE1A69938EA7A976A5B0E17CD6D5F0CF97135998`.
+Packaged ID: `com.aistudio.imagecompressor.qvzkw`; APK v2 debug signature verified.
+Detailed evidence/limitations: `docs/testing/final-discovery-verification.md` and
+`docs/testing/final-discovery-visual-acceptance.md`.
+
+No unfinished automated verification remains for this task. This is the final verified
+handoff checkpoint; STOP here. Do not start audits or repeat the completed implementation.
+**PHYSICAL DEVICE VERIFICATION REQUIRED**: ADB lists no device. Phone interaction, picker,
+back/navigation, export/share and release-service behavior are not certified by host tests.
 
 ## Historical completed checkpoints (do not repeat implementation)
 
