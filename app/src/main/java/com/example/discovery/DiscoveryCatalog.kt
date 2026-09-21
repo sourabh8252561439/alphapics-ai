@@ -73,8 +73,8 @@ object DiscoveryCatalog {
     private val cardsById = cards.associateBy(DiscoveryCard::id)
 
     val sections: List<DiscoverySection> = listOf(
-        Triple("fashion", "Fashion Elite", "Statement style. Considered color."),
         Triple("professional", "Professional", "Make your first impression count."),
+        Triple("fashion", "Fashion Elite", "Statement style. Considered color."),
         Triple("wedding", "Wedding", "Every detail, every promise."),
         Triple("celebrations", "Celebrations", "Keep the feeling of the moment."),
         Triple("couples", "Couples", "Better together."),

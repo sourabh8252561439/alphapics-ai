@@ -501,7 +501,7 @@ private fun EnhancementCanvas(
         modifier = modifier
             .clip(AlphaPicsShapes.Hero)
             .clipToBounds()
-            .background(Color(0xFF02040A))
+            .background(Color.Black)
             .border(1.dp, AlphaPicsColors.BorderFocus.copy(alpha = 0.72f), AlphaPicsShapes.Hero)
             .onSizeChanged { canvasWidthPx = it.width.toFloat().coerceAtLeast(1f) }
             .testTag("enhancement_canvas"),

@@ -81,9 +81,9 @@ fun AlphaPicsBrandMark(
         contentAlignment = Alignment.Center
     ) {
         AsyncImage(
-            model = R.drawable.alphapics_brand_logo,
+            model = R.drawable.ic_launcher_foreground,
             contentDescription = "AlphaPics AI logo",
-            contentScale = ContentScale.Crop,
+            contentScale = ContentScale.Fit,
             modifier = Modifier.fillMaxSize()
         )
     }

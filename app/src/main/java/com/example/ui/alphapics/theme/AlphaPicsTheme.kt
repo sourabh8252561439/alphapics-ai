@@ -50,9 +50,9 @@ object AlphaPicsGradients {
 
     val Hero = Brush.linearGradient(
         colors = listOf(
-            Color(0xFF10264B),
-            Color(0xFF151A39),
-            Color(0xFF261440)
+            Color.Black,
+            Color.Black,
+            Color.Black
         )
     )
 

@@ -1180,7 +1180,7 @@ fun ImageCompressorApp(
                 Box(
                     modifier = Modifier
                         .fillMaxWidth()
-                        .background(Color(0xFF070A12))
+                        .background(Color.Black)
                         .statusBarsPadding()
                         .height(72.dp)
                         .padding(horizontal = 16.dp),

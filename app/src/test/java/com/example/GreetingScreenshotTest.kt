@@ -61,7 +61,9 @@ class GreetingScreenshotTest {
 
     composeTestRule.onNodeWithTag("alphapics_home").assertIsDisplayed()
     composeTestRule.onNodeWithTag("alphapics_hero").assertIsDisplayed()
-    composeTestRule.onNodeWithText("Make it\nyours.").assertIsDisplayed()
+    composeTestRule.onNodeWithContentDescription("Couple in warm sunlight").assertIsDisplayed()
+    composeTestRule.onNodeWithContentDescription("Camel coat street style").assertIsDisplayed()
+    composeTestRule.onNodeWithContentDescription("Golden puppy").assertIsDisplayed()
     composeTestRule.waitUntil(10_000) {
       composeTestRule.onAllNodesWithTag("home_photo_ready").fetchSemanticsNodes().isNotEmpty()
     }

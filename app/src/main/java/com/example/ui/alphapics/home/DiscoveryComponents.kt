@@ -158,7 +158,7 @@ internal fun DiscoverySectionRail(
 internal fun DiscoveryTemplateCard(card: DiscoveryCard, onClick: () -> Unit, modifier: Modifier = Modifier) {
     Box(modifier) {
         Column(
-            Modifier.fillMaxWidth().clip(RoundedCornerShape(12.dp))
+            Modifier.fillMaxWidth()
                 .clickable(role = Role.Button, onClick = onClick)
                 .testTag("template_${card.id}"),
             verticalArrangement = Arrangement.spacedBy(7.dp)
@@ -304,7 +304,7 @@ fun AlphaPicsLaunchHost(content: @Composable () -> Unit) {
                     verticalArrangement = Arrangement.Center) {
                     AlphaPicsGlyph(icon = AlphaPicsIcon.ENHANCE, accent = Color(0xFF7DB2FF), size = 60.dp)
                     Spacer(Modifier.height(18.dp))
-                    Text("ALPHAPICS", color = Color.White, style = MaterialTheme.typography.headlineMedium,
+                    Text("AlphaPics AI", color = Color.White, style = MaterialTheme.typography.headlineMedium,
                         fontWeight = FontWeight.Bold, letterSpacing = 3.sp)
                     Text("Your photos, refined.", color = Color(0xFFAEBBD0), style = MaterialTheme.typography.bodyMedium,
                         modifier = Modifier.padding(top = 6.dp))

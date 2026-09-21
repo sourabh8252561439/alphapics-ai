@@ -6,7 +6,31 @@
 > model can continue without chat history.
 
 Last updated: 2026-09-21
-Last updated by: Codex — final Discovery/Home verified handoff
+Last updated by: Codex — premium-black verification continuation
+
+## CURRENT — premium-black final verification in progress (2026-09-21)
+
+Branch `design/premium-black-ui`, continuing saved WIP `ba3c657`; verified main `e976c01`
+is unchanged. Do not repeat the 29-image review/mapping/optimization or prior phases.
+The curated assets and mapping are preserved exactly. All requested consumer Local wording
+is rewritten without renaming stable internal identifiers. Symbol-only vector launcher,
+AlphaPics launcher label and AlphaPics AI in-app branding are in place. Protected engine
+diffs are consumer-message changes only, not behavior changes.
+
+Focused redesign/navigation/resource verification: **38/38 passed**, nine classes,
+zero failures/errors/skips (`docs/testing/premium-black-focused-3.log`, 4m25s).
+Individual visual review then removed whole-card clipping from photo captions and aligned
+launch branding. The full repository comparison run is now verifying that final source:
+`docs/testing/premium-black-full-compare.log`. FIRST unfinished: finish this run, individually
+review its changed/new screenshots, accept only documented intentional references, then run
+the full compile/unit/Roborazzi/lint/assembly/Android-test gate. Build a fresh APK, verify
+25.0 (25), package and signature, update docs, commit/push the green branch. Do not use the
+older APK below as this task's deliverable. No cloud/billing/backend/new audit work.
+
+Evidence/design: `docs/testing/premium-black-verification.md`, `docs/design/premium-black-ui.md`.
+ADB has no connected device: **PHYSICAL DEVICE VERIFICATION REQUIRED** before release readiness.
+
+## Previous verified main checkpoint (historical; premium-black work supersedes its handoff)
 
 ## CURRENT VERIFIED — final Discovery/Home GREEN (2026-09-21)
 

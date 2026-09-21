@@ -65,6 +65,19 @@ class CuratedAssetResourcesTest {
     @Test @Config(sdk = [25]) fun `legacy launcher resolves without the old text bitmap`() {
         val icon = requireNotNull(context.getDrawable(R.mipmap.ic_launcher))
         assertTrue(icon is android.graphics.drawable.LayerDrawable)
+        val layers = icon as android.graphics.drawable.LayerDrawable
+        assertEquals(2, layers.numberOfLayers)
+        assertTrue(layers.getDrawable(1) is VectorDrawable)
+        // Robolectric API 25 does not rasterize this native Canvas. Assert its actual resource
+        // contract here; the identical legacy layers are pixel-checked on the native API 36 host.
+        val background = layers.getDrawable(0) as android.graphics.drawable.GradientDrawable
+        assertEquals(android.graphics.Color.BLACK, requireNotNull(background.color).defaultColor)
+    }
+
+    @Test fun `legacy layer pixels have a black background and a symbol only foreground`() {
+        val icon = android.graphics.drawable.LayerDrawable(arrayOf(
+            requireNotNull(context.getDrawable(R.drawable.ic_launcher_background)),
+            requireNotNull(context.getDrawable(R.drawable.ic_launcher_foreground))))
         val frame = Bitmap.createBitmap(108, 108, Bitmap.Config.ARGB_8888)
         try {
             icon.setBounds(0, 0, 108, 108)
