@@ -35,17 +35,26 @@ class PremiumPhaseDHomeTest {
         }
     }
 
-    @Test fun `home photo camera tools and protected essentials dispatch exact callbacks`() {
+    @Test fun `Home quick actions and canonical utilities dispatch without duplicate inventories`() {
         val events = mutableListOf<String>()
         content(events)
         compose.onNodeWithTag("edit_photo_entry").performClick()
         compose.onNodeWithTag("home_editor_camera").performClick()
-        compose.onNodeWithTag("alphapics_feature_filters").performClick()
-        homeNode("alphapics_tool_compress-image").performClick()
-        compose.onNodeWithTag("alphapics_tool_batch-compress").performClick()
-        compose.onNodeWithTag("alphapics_tool_compression-history").performClick()
-        homeNode("alphapics_feature_collage").performClick()
-        assertEquals(listOf("photo", "camera", "filters", "compress", "batch", "history", "collage"), events)
+        compose.onNodeWithTag("alphapics_feature_portrait").performClick()
+        compose.onNodeWithTag("alphapics_feature_background").performClick()
+        compose.onNodeWithTag("alphapics_feature_collage").performClick()
+        homeNode("home_browse_tools").performClick()
+        assertEquals(listOf("photo", "camera", "portrait", "background", "collage", "browse-tools"), events)
+        listOf("compress-image", "batch-compress", "photo-utilities", "compression-history", "product-studio", "batch-studio").forEach {
+            compose.onNodeWithTag("alphapics_feature_$it").assertDoesNotExist()
+        }
+        compose.onNodeWithTag("discovery_nav_tools").performClick()
+        AlphaPicsCapabilities.capabilitiesFor(AlphaPicsSurface.LOCAL_UTILITIES).forEach {
+            compose.onNodeWithTag("discovery_tools").performScrollToNode(hasTestTag("alphapics_feature_${it.id.value}"))
+            compose.onAllNodesWithTag("alphapics_feature_${it.id.value}").assertCountEquals(1)
+            compose.onNodeWithTag("alphapics_feature_${it.id.value}").assertIsDisplayed().performClick()
+        }
+        assertEquals(AlphaPicsCapabilities.capabilitiesFor(AlphaPicsSurface.LOCAL_UTILITIES).map { it.id.value }, events.takeLast(7))
         compose.onNodeWithTag("edit_video_entry").assertDoesNotExist()
         compose.onNodeWithTag("home_marketing_banner").assertDoesNotExist()
     }
@@ -57,9 +66,10 @@ class PremiumPhaseDHomeTest {
         compose.onNodeWithTag("edit_photo_entry").assertIsDisplayed()
         compose.onNodeWithTag("home_editor_camera").assertIsDisplayed()
         compose.onRoot().captureRoboImage("src/test/screenshots/phase_d_home_narrow.png")
-        homeNode("alphapics_feature_product-studio").assertIsDisplayed()
-        compose.onNodeWithTag("alphapics_home").performScrollToNode(hasText("AI enhancement · coming soon"))
-        compose.onNodeWithText("AI enhancement · coming soon").assertIsDisplayed()
+        homeNode("home_browse_tools").assertIsDisplayed()
+        compose.onNodeWithTag("discovery_nav_tools").performClick()
+        compose.onNodeWithTag("discovery_tools").performScrollToNode(hasTestTag("alphapics_feature_product-studio"))
+        compose.onNodeWithTag("alphapics_feature_product-studio").assertIsDisplayed()
     }
 
     @Test @Config(qualifiers = "w851dp-h393dp-mdpi")
@@ -68,7 +78,7 @@ class PremiumPhaseDHomeTest {
         awaitPhoto()
         homeNode("edit_photo_entry").assertIsDisplayed()
         compose.onRoot().captureRoboImage("src/test/screenshots/phase_d_home_landscape.png")
-        homeNode("alphapics_feature_product-studio").assertIsDisplayed()
+        homeNode("home_browse_tools").assertIsDisplayed()
     }
 
     private fun homeNode(tag: String): SemanticsNodeInteraction {

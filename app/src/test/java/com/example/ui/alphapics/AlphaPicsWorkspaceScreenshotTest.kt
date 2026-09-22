@@ -162,7 +162,8 @@ class AlphaPicsWorkspaceScreenshotTest {
             .performScrollToNode(hasTestTag("editor_preset_warm"))
         composeTestRule.onNodeWithTag("editor_preset_warm").performClick()
         awaitEditorBitmapPreview(processed = true)
-        composeTestRule.onNodeWithTag("editor_tool_history").performScrollTo().performClick()
+        composeTestRule.onNodeWithTag("editor_more_actions").performClick()
+        composeTestRule.onNodeWithTag("editor_secondary_history").performClick()
         composeTestRule.onNodeWithTag("editor_history_entry_1").performScrollTo()
         composeTestRule.waitForIdle()
         composeTestRule.onNodeWithTag("alphapics_editor_workspace").captureRoboImage(
@@ -416,7 +417,11 @@ class AlphaPicsWorkspaceScreenshotTest {
         awaitEditorBitmapPreview(processed = false)
         composeTestRule.onNodeWithTag("editor_context_$toolId").assertIsDisplayed()
         if (toolId == "filters") awaitFilterThumbnails()
-        composeTestRule.onNodeWithTag("editor_tool_$toolId").assertIsDisplayed()
+        if (toolId == "remove") {
+            composeTestRule.onNodeWithTag("editor_tool_$toolId").assertDoesNotExist()
+        } else {
+            composeTestRule.onNodeWithTag("editor_tool_$toolId").assertIsDisplayed()
+        }
         composeTestRule.onNodeWithTag("alphapics_editor_workspace").captureRoboImage(
             filePath = "src/test/screenshots/$fileName"
         )

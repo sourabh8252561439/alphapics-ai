@@ -90,7 +90,7 @@ object AlphaPicsCapabilities {
             AlphaPicsIcon.RESIZE, AlphaPicsDestination.PhotoUtilities(), legacy = setOf("resize", "convert")),
         utility("collage", "Collage", "Arrange 2–6 photos into one composition.", AlphaPicsIcon.BATCH,
             AlphaPicsDestination.Collage, secondary = setOf(AlphaPicsSurface.HOME_QUICK_ACTION)),
-        utility("product-studio", "Product Studio", "Frame, brand and format product photos.", AlphaPicsIcon.EDIT,
+        utility("product-studio", "Product Studio", "Frame, brand and batch-format your photos.", AlphaPicsIcon.EDIT,
             AlphaPicsDestination.ProductStudio),
         utility("compression-history", "Compression History", "Review saved compression outputs.", AlphaPicsIcon.HISTORY,
             AlphaPicsDestination.History),

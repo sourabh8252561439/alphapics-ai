@@ -60,11 +60,13 @@ object AlphaPicsFeatureCatalog {
     val Collage = feature("collage")
     val ProductStudio = feature("product-studio")
 
-    val HomeFeatures = AlphaPicsCapabilities.capabilitiesFor(AlphaPicsSurface.HOME_QUICK_ACTION).map { it.asFeature() }
     /** Compatibility lookup, not a consumer surface-placement list. */
     val PhotoEnhancement = listOf(AiEnhance, FaceEnhance, RestorePhoto, AiRetouch, Unblur,
         Upscale, RemoveBackground, MagicEraser, LowLightFix, Colorize, Relight, BackgroundReplace,
         Retouch, EditPhoto, Resize, Convert, Filters, Crop, Collage, ProductStudio)
+    val HomeFeatures = AlphaPicsCapabilities.capabilitiesFor(AlphaPicsSurface.HOME_QUICK_ACTION).map { capability ->
+        PhotoEnhancement.first { AlphaPicsCapabilities.forLegacyId(it.id) === capability }
+    }
     fun find(id: String?): AlphaPicsFeature? = PhotoEnhancement.firstOrNull { it.id == id }
         ?: id?.let { AlphaPicsCapabilities.forLegacyId(it)?.asFeature(it) }
 }

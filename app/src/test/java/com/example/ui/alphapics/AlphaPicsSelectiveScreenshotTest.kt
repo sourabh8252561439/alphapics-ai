@@ -83,7 +83,8 @@ class AlphaPicsSelectiveScreenshotTest {
             swipe(center.copy(x = center.x - 48f), center.copy(x = center.x + 48f), 280L)
         }
 
-        composeTestRule.onNodeWithTag("editor_tool_history").performScrollTo().performClick()
+        composeTestRule.onNodeWithTag("editor_more_actions").performClick()
+        composeTestRule.onNodeWithTag("editor_secondary_history").performClick()
         assertEquals(
             1,
             composeTestRule.onAllNodesWithText("Selective brush", substring = true)

@@ -20,6 +20,8 @@ import androidx.compose.foundation.gestures.detectDragGestures
 import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.gestures.detectTransformGestures
 import androidx.compose.foundation.horizontalScroll
+import androidx.compose.foundation.relocation.BringIntoViewRequester
+import androidx.compose.foundation.relocation.bringIntoViewRequester
 import androidx.compose.foundation.text.BasicTextField
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.interaction.collectIsPressedAsState
@@ -39,6 +41,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -48,12 +51,15 @@ import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Share
+import androidx.compose.material.icons.filled.MoreVert
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.DropdownMenu
+import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
@@ -310,25 +316,27 @@ private val SaveDownloadIcon: ImageVector
         }
     }.build()
 
-enum class AlphaPicsEditorTool(
-    val id: String,
-    val label: String,
-    val icon: AlphaPicsIcon
-) {
-    ADJUST("adjust", "Adjust", AlphaPicsIcon.EDIT),
-    FILTERS("filters", "Filters", AlphaPicsIcon.CONVERT),
-    CROP("crop", "Crop", AlphaPicsIcon.RESIZE),
-    RETOUCH("retouch", "Retouch", AlphaPicsIcon.RETOUCH),
-    PORTRAIT("portrait", "Portrait", AlphaPicsIcon.FACE),
-    REMOVE("remove", "Remove", AlphaPicsIcon.ERASER),
-    BACKGROUND("background", "Background", AlphaPicsIcon.BACKGROUND),
-    DETAIL("detail", "Detail", AlphaPicsIcon.ENHANCE),
-    TEXT("text", "Text", AlphaPicsIcon.EDIT),
-    HISTORY("history", "History", AlphaPicsIcon.HISTORY),
-    SELECTIVE("selective", "Selective", AlphaPicsIcon.EDIT);
+enum class AlphaPicsEditorTool(val id: String) {
+    ADJUST("adjust"), FILTERS("filters"), CROP("crop"), RETOUCH("retouch"),
+    PORTRAIT("portrait"), REMOVE("remove"), BACKGROUND("background"), DETAIL("detail"),
+    TEXT("text"), HISTORY("history"), SELECTIVE("selective");
+
+    val capability get() = com.example.ui.alphapics.navigation.AlphaPicsCapabilities.forEditorTool(id)
+    val label: String get() = capability.title
+    val icon: AlphaPicsIcon get() = capability.icon
 
     companion object {
         fun fromId(id: String): AlphaPicsEditorTool = entries.firstOrNull { it.id == id } ?: ADJUST
+
+        // Static ownership, independent of enum order and retained legacy-only entries.
+        val primaryTools: List<AlphaPicsEditorTool> =
+            com.example.ui.alphapics.navigation.AlphaPicsCapabilities.capabilitiesFor(
+                com.example.ui.alphapics.navigation.AlphaPicsSurface.EDITOR_TOOL_RAIL)
+                .filter { it.availability == com.example.ui.alphapics.navigation.CapabilityAvailability.AVAILABLE }
+                .map { capability ->
+                    val route = capability.route as com.example.ui.alphapics.navigation.CapabilityRoute.Navigate
+                    fromId((route.destination as com.example.ui.alphapics.navigation.AlphaPicsDestination.Editor).initialToolId)
+                }
     }
 }
 
@@ -1005,11 +1013,10 @@ fun AlphaPicsEditorScreen(
 
 
                     // Bottom Tool Rail
-                    EditorToolRail(
-                        selectedTool = selectedTool,
-                        onToolSelected = ::selectTool,
-                        modifier = Modifier.fillMaxWidth()
-                    )
+                    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                        EditorToolRail(selectedTool, ::selectTool, Modifier.weight(1f))
+                        EditorSecondaryActions(::selectTool)
+                    }
 
                 }
             }
@@ -1294,45 +1301,6 @@ private fun EditorCanvas(
                         onOpenCamera = onOpenCamera,
                         compact = true
                     )
-                    Button(
-                        onClick = onOpenCollage,
-                        modifier = Modifier
-                            .heightIn(min = 44.dp)
-                            .testTag("editor_open_collage"),
-                        shape = AlphaPicsShapes.Medium,
-                        colors = ButtonDefaults.buttonColors(
-                            containerColor = AlphaPicsColors.SurfaceRaised,
-                            contentColor = AlphaPicsColors.Cyan
-                        )
-                    ) {
-                        Text("Create collage")
-                    }
-                    Button(
-                        onClick = onOpenPhotoUtilities,
-                        modifier = Modifier
-                            .heightIn(min = 44.dp)
-                            .testTag("editor_open_photo_utilities"),
-                        shape = AlphaPicsShapes.Medium,
-                        colors = ButtonDefaults.buttonColors(
-                            containerColor = AlphaPicsColors.SurfaceRaised,
-                            contentColor = AlphaPicsColors.Cyan
-                        )
-                    ) {
-                        Text("Resize, convert & info")
-                    }
-                    Button(
-                        onClick = onOpenProductStudio,
-                        modifier = Modifier
-                            .heightIn(min = 44.dp)
-                            .testTag("editor_open_product_studio"),
-                        shape = AlphaPicsShapes.Medium,
-                        colors = ButtonDefaults.buttonColors(
-                            containerColor = AlphaPicsColors.SurfaceRaised,
-                            contentColor = AlphaPicsColors.Cyan
-                        )
-                    ) {
-                        Text("Open Product Studio")
-                    }
                 }
             }
         } else {
@@ -3160,7 +3128,7 @@ private fun OperationHistoryPanel(
             verticalAlignment = Alignment.CenterVertically
         ) {
             Text(
-                text = "Edit history",
+                text = AlphaPicsEditorTool.HISTORY.label,
                 color = AlphaPicsColors.TextPrimary,
                 style = MaterialTheme.typography.titleSmall,
                 fontWeight = FontWeight.Bold
@@ -3512,7 +3480,7 @@ private fun PortraitPanel(
 ) {
     if (!enabled) {
         AlphaPicsAvailabilityCard(
-            title = "Portrait Studio",
+            title = AlphaPicsEditorTool.PORTRAIT.label,
             description = "Choose a portrait to align a manual face guide and apply natural portrait finishing.",
             badge = "Choose photo",
             accent = AlphaPicsColors.Violet,
@@ -3802,7 +3770,7 @@ private fun RetouchPanel(
 ) {
     if (!enabled) {
         AlphaPicsAvailabilityCard(
-            title = "Retouch",
+            title = AlphaPicsEditorTool.RETOUCH.label,
             description = "Choose a photo to paint real healing, repair and selective adjustment strokes.",
             badge = "Choose photo",
             accent = AlphaPicsColors.Violet,
@@ -3833,7 +3801,7 @@ private fun RetouchPanel(
         ) {
             Column {
                 Text(
-                    text = "Retouch",
+                    text = AlphaPicsEditorTool.RETOUCH.label,
                     color = AlphaPicsColors.TextPrimary,
                     style = MaterialTheme.typography.titleSmall,
                     fontWeight = FontWeight.Bold
@@ -4755,6 +4723,7 @@ private fun EditorChoiceChip(
     }
 }
 
+@OptIn(androidx.compose.foundation.ExperimentalFoundationApi::class)
 @Composable
 private fun EditorToolRail(
     selectedTool: AlphaPicsEditorTool,
@@ -4762,16 +4731,6 @@ private fun EditorToolRail(
     modifier: Modifier = Modifier
 ) {
     val scrollState = rememberScrollState()
-    val itemStridePx = with(LocalDensity.current) { 76.dp.roundToPx() }
-    LaunchedEffect(selectedTool, scrollState.maxValue, itemStridePx) {
-        val legacyMax = (scrollState.maxValue - itemStridePx).coerceAtLeast(0)
-        val target = if (selectedTool == AlphaPicsEditorTool.SELECTIVE) {
-            scrollState.maxValue
-        } else {
-            (selectedTool.ordinal * itemStridePx).coerceAtMost(legacyMax)
-        }
-        scrollState.scrollTo(target)
-    }
 
     Row(
         modifier = modifier
@@ -4779,18 +4738,21 @@ private fun EditorToolRail(
             .testTag("editor_tool_rail"),
         horizontalArrangement = Arrangement.spacedBy(AlphaPicsSpacing.Sm)
     ) {
-        AlphaPicsEditorTool.entries.forEach { tool ->
+        AlphaPicsEditorTool.primaryTools.forEach { tool ->
             val selected = tool == selectedTool
+            val bringIntoView = remember { BringIntoViewRequester() }
+            LaunchedEffect(selected) { if (selected) bringIntoView.bringIntoView() }
             Column(
                 modifier = Modifier
-                    .size(width = 68.dp, height = 56.dp)
+                    .widthIn(min = 68.dp).heightIn(min = 56.dp)
+                    .bringIntoViewRequester(bringIntoView)
                     .background(
                         if (selected) Color(0xFF121924) else Color.Black,
                         RoundedCornerShape(8.dp)
                     )
                     .clickable(role = Role.Tab) { onToolSelected(tool) }
                     .semantics { this.selected = selected }
-                    .padding(horizontal = 3.dp, vertical = 6.dp)
+                    .padding(horizontal = 8.dp, vertical = 6.dp)
                     .testTag("editor_tool_${tool.id}"),
                 horizontalAlignment = Alignment.CenterHorizontally,
                 verticalArrangement = Arrangement.Center
@@ -4811,6 +4773,30 @@ private fun EditorToolRail(
                     fontSize = 11.sp
                 )
             }
+        }
+    }
+}
+
+/** A secondary menu is separate from the image-operation rail; unavailable tools are not promoted. */
+@Composable
+private fun EditorSecondaryActions(onToolSelected: (AlphaPicsEditorTool) -> Unit) {
+    var expanded by remember { mutableStateOf(false) }
+    Box {
+        IconButton(onClick = { expanded = true }, modifier = Modifier.size(48.dp).testTag("editor_more_actions")) {
+            Icon(Icons.Default.MoreVert, "More editor actions", tint = Color.White)
+        }
+        DropdownMenu(expanded = expanded, onDismissRequest = { expanded = false }, containerColor = Color.Black) {
+            com.example.ui.alphapics.navigation.AlphaPicsCapabilities.capabilitiesFor(
+                com.example.ui.alphapics.navigation.AlphaPicsSurface.EDITOR_SECONDARY_ACTION)
+                .filter { it.availability == com.example.ui.alphapics.navigation.CapabilityAvailability.AVAILABLE }
+                .forEach { capability ->
+                    DropdownMenuItem(text = { Text(capability.title) }, onClick = {
+                        expanded = false
+                        val route = capability.route as com.example.ui.alphapics.navigation.CapabilityRoute.Navigate
+                        onToolSelected(AlphaPicsEditorTool.fromId(
+                            (route.destination as com.example.ui.alphapics.navigation.AlphaPicsDestination.Editor).initialToolId))
+                    }, modifier = Modifier.testTag("editor_secondary_${capability.id.value}"))
+                }
         }
     }
 }

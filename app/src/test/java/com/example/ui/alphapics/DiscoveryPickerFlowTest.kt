@@ -28,54 +28,37 @@ import org.robolectric.annotation.GraphicsMode
 class DiscoveryPickerFlowTest {
     @get:Rule val compose = createComposeRule()
 
-    @Test fun `picker cancellation consumes pending look and successful entry preserves discovery navigation`() {
+    @Test fun `editor picker cancellation and real local Looks retain their existing behavior`() {
         var launches = 0
         var lastRequest = 0
         val registry = object : ActivityResultRegistry() {
             override fun <I, O> onLaunch(requestCode: Int, contract: ActivityResultContract<I, O>,
-                input: I, options: ActivityOptionsCompat?) {
-                launches++
-                lastRequest = requestCode
-            }
+                input: I, options: ActivityOptionsCompat?) { launches++; lastRequest = requestCode }
         }
-        val owner = object : ActivityResultRegistryOwner {
-            override val activityResultRegistry = registry
-        }
+        val owner = object : ActivityResultRegistryOwner { override val activityResultRegistry = registry }
         compose.setContent {
-            CompositionLocalProvider(LocalActivityResultRegistryOwner provides owner) {
-                ImageCompressorApp(true, {})
-            }
+            CompositionLocalProvider(LocalActivityResultRegistryOwner provides owner) { ImageCompressorApp(true, {}) }
         }
-        fun chooseLook() {
-            compose.onNodeWithTag("discovery_nav_tools").performClick()
-            compose.onNodeWithTag("discovery_tools").performScrollToNode(hasTestTag("template_natural_color"))
-            compose.onNodeWithTag("template_natural_color").performClick()
-            compose.onNodeWithTag("inspiration_disclosure").assertIsDisplayed()
-            compose.onNodeWithTag("apply_discovery_look").performClick()
-        }
-        fun deliverPhoto() = compose.runOnIdle {
+        compose.onNodeWithTag("edit_photo_entry").performClick()
+        compose.runOnIdle { registry.dispatchResult(lastRequest, Activity.RESULT_CANCELED, null) }
+        compose.onNodeWithTag("workspace_choose_photo").assertIsDisplayed().performClick()
+        compose.runOnIdle {
             registry.dispatchResult(lastRequest, Activity.RESULT_OK,
                 Intent().setData(Uri.parse("android.resource://com.aistudio.imagecompressor.qvzkw/${R.drawable.alphapics_studio_portrait}")))
         }
-        chooseLook()
-        assertEquals(1, launches)
-        compose.onNodeWithTag("discovery_tools").assertIsDisplayed()
-        compose.runOnIdle { registry.dispatchResult(lastRequest, Activity.RESULT_CANCELED, null) }
-        compose.onNodeWithTag("discovery_tools").assertIsDisplayed()
-        compose.onNodeWithTag("discovery_nav_home").performClick()
-        compose.onNodeWithTag("edit_photo_entry").performClick()
-        deliverPhoto()
+        compose.waitUntil(15_000) { compose.onAllNodesWithTag("editor_bitmap_preview").fetchSemanticsNodes().isNotEmpty() }
         compose.onNodeWithContentDescription("Undo").assertIsNotEnabled()
-        compose.onNodeWithContentDescription("Back").performClick()
-        chooseLook()
-        assertEquals(3, launches) // A selected photo must not bypass a new Try picker.
-        compose.onNodeWithTag("discovery_tools").assertIsDisplayed()
-        deliverPhoto()
-        compose.onNodeWithContentDescription("Undo").assertIsEnabled()
+        compose.onNodeWithTag("editor_tool_filters").performScrollTo().performClick()
+        compose.onNodeWithTag("editor_context_filters").assertIsDisplayed()
+        compose.onNodeWithTag("editor_preset_library").performScrollToNode(hasTestTag("editor_preset_natural"))
+        compose.onNodeWithTag("editor_preset_natural").performClick()
+        compose.onNodeWithContentDescription("Undo").assertIsEnabled().performClick().assertIsNotEnabled()
+        compose.onNodeWithContentDescription("Redo").assertIsEnabled().performClick()
         compose.onNodeWithText("Intensity").assertIsDisplayed()
         compose.onNodeWithContentDescription("Back").performClick()
-        compose.onNodeWithTag("discovery_tools").assertIsDisplayed()
-        compose.onNodeWithTag("discovery_nav_tools").assertIsSelected()
+        compose.onNodeWithTag("edit_photo_entry").performClick()
+        assertEquals(3, launches)
+        compose.onNodeWithContentDescription("Undo").assertIsNotEnabled()
     }
 
     @Test fun `AI card opens detail before picker and selection never reaches local editor or spends tokens`() {

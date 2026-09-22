@@ -91,7 +91,7 @@ class DiscoveryExperienceTest {
 
     private fun awaitVisiblePreviews() = waitForDiscoveryPreviews(compose)
 
-    @Test fun `AI cards dispatch directly and genuine color look retains explicit confirmation`() {
+    @Test fun `AI cards dispatch directly and utility discovery never masquerades as filters`() {
         val selected = mutableListOf<String>()
         home(selected)
         compose.onNodeWithTag("discovery_nav_looks").performClick()
@@ -102,14 +102,11 @@ class DiscoveryExperienceTest {
         assertEquals(listOf("emerald_evening"), selected)
         compose.onNodeWithTag("inspiration_disclosure").assertDoesNotExist()
         compose.onNodeWithTag("discovery_nav_tools").performClick()
-        compose.onNodeWithTag("alphapics_feature_filters").assertIsDisplayed()
+        compose.onNodeWithTag("alphapics_feature_compress-image").assertIsDisplayed()
         awaitVisiblePreviews()
         compose.onRoot().captureRoboImage("src/test/screenshots/premium_black_tools.png")
-        compose.onNodeWithTag("discovery_tools").performScrollToNode(hasTestTag("template_natural_color"))
-        compose.onNodeWithTag("template_natural_color").performClick()
-        compose.onNodeWithTag("inspiration_disclosure").assertIsDisplayed()
-        compose.onRoot().captureRoboImage("src/test/screenshots/premium_black_inspiration.png")
-        compose.onNodeWithTag("dismiss_discovery_look").performClick()
+        compose.onNodeWithTag("template_natural_color").assertDoesNotExist()
+        compose.onNodeWithTag("apply_discovery_look").assertDoesNotExist()
         assertEquals(listOf("emerald_evening"), selected)
         compose.onNodeWithTag("discovery_nav_tools").assertIsSelected()
     }

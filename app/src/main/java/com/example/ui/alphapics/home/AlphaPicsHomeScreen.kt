@@ -137,7 +137,7 @@ fun AlphaPicsHomeScreen(
                         }
                         item("utilities-gateway") {
                             val gateway = AlphaPicsCapabilities.capabilitiesFor(AlphaPicsSurface.HOME_TOOLS_GATEWAY).single()
-                            TextButton(onClick = { selectedTabId = HomeDiscoveryTab.TOOLS.id },
+                            TextButton(onClick = { onOpenFeature(gateway.asFeature()) },
                                 modifier = Modifier.testTag("home_browse_tools")) { Text(gateway.title) }
                         }
                         item("discover") {
