@@ -42,13 +42,11 @@ class DiscoveryExperienceTest {
         awaitVisiblePreviews()
         compose.onRoot().captureRoboImage("src/test/screenshots/discovery_category.png")
         compose.onNodeWithTag("template_${card.id}").performClick()
-        compose.onNodeWithTag("inspiration_disclosure").assertIsDisplayed()
-        assertTrue(selected.isEmpty())
-        compose.onNodeWithTag("apply_discovery_look").performClick()
+        compose.onNodeWithTag("inspiration_disclosure").assertDoesNotExist()
+        compose.onNodeWithTag("apply_discovery_look").assertDoesNotExist()
         assertEquals(listOf(card.id), selected)
         compose.onNodeWithTag("discovery_category_trending").performScrollToNode(hasTestTag("template_next_chapter"))
         compose.onNodeWithTag("template_next_chapter").assertIsDisplayed().performClick()
-        compose.onNodeWithTag("apply_discovery_look").performClick()
         assertEquals(listOf(card.id, "next_chapter"), selected)
         compose.onNodeWithTag("discovery_nav_tools").assertIsDisplayed().performClick()
         compose.onNodeWithTag("alphapics_feature_collage").assertIsDisplayed()
@@ -93,7 +91,7 @@ class DiscoveryExperienceTest {
 
     private fun awaitVisiblePreviews() = waitForDiscoveryPreviews(compose)
 
-    @Test fun `looks tools and honest inspiration keep their real navigation and cancel behavior`() {
+    @Test fun `AI cards dispatch directly and genuine color look retains explicit confirmation`() {
         val selected = mutableListOf<String>()
         home(selected)
         compose.onNodeWithTag("discovery_nav_looks").performClick()
@@ -101,14 +99,19 @@ class DiscoveryExperienceTest {
         compose.onRoot().captureRoboImage("src/test/screenshots/premium_black_looks.png")
         compose.onNode(hasTestTag("template_emerald_evening") and
             hasAnyAncestor(hasTestTag("discovery_rail_trending"))).performClick()
+        assertEquals(listOf("emerald_evening"), selected)
+        compose.onNodeWithTag("inspiration_disclosure").assertDoesNotExist()
+        compose.onNodeWithTag("discovery_nav_tools").performClick()
+        compose.onNodeWithTag("alphapics_feature_filters").assertIsDisplayed()
+        awaitVisiblePreviews()
+        compose.onRoot().captureRoboImage("src/test/screenshots/premium_black_tools.png")
+        compose.onNodeWithTag("discovery_tools").performScrollToNode(hasTestTag("template_natural_color"))
+        compose.onNodeWithTag("template_natural_color").performClick()
         compose.onNodeWithTag("inspiration_disclosure").assertIsDisplayed()
         compose.onRoot().captureRoboImage("src/test/screenshots/premium_black_inspiration.png")
         compose.onNodeWithTag("dismiss_discovery_look").performClick()
-        assertTrue(selected.isEmpty())
-        compose.onNodeWithTag("discovery_nav_looks").assertIsSelected()
-        compose.onNodeWithTag("discovery_nav_tools").performClick()
-        compose.onNodeWithTag("alphapics_feature_filters").assertIsDisplayed()
-        compose.onRoot().captureRoboImage("src/test/screenshots/premium_black_tools.png")
+        assertEquals(listOf("emerald_evening"), selected)
+        compose.onNodeWithTag("discovery_nav_tools").assertIsSelected()
     }
 
     @Test fun `all curated categories and portrait collections remain reachable`() {

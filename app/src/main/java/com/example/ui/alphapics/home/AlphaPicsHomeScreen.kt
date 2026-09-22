@@ -24,6 +24,7 @@ import com.example.ui.alphapics.navigation.AlphaPicsIcon
 import com.example.ui.alphapics.theme.AlphaPicsTheme
 import com.example.discovery.DiscoveryCard
 import com.example.discovery.DiscoveryCatalog
+import com.example.discovery.TemplateExecutionMode
 
 @Composable
 fun AlphaPicsHomeScreen(
@@ -46,7 +47,10 @@ fun AlphaPicsHomeScreen(
         var selectedTabId by rememberSaveable { mutableStateOf(HomeDiscoveryTab.HOME.id) }
         var selectedCategoryId by rememberSaveable { mutableStateOf<String?>(null) }
         var selectedCardId by rememberSaveable { mutableStateOf<String?>(null) }
-        val openInspiration: (DiscoveryCard) -> Unit = { selectedCardId = it.id }
+        val openInspiration: (DiscoveryCard) -> Unit = { card ->
+            if (card.executionMode == TemplateExecutionMode.LOCAL_COLOR_LOOK) selectedCardId = card.id
+            else onTryTemplate(card)
+        }
         val selectedTab = HomeDiscoveryTab.entries.firstOrNull { it.id == selectedTabId } ?: HomeDiscoveryTab.HOME
         val selectedCategory = selectedCategoryId?.let(DiscoveryCatalog::findSection)
         BackHandler(enabled = selectedCategoryId != null || selectedTab != HomeDiscoveryTab.HOME) {
@@ -78,7 +82,7 @@ fun AlphaPicsHomeScreen(
                             Column(verticalArrangement = Arrangement.spacedBy(5.dp)) {
                                 Text("Looks", color = Color.White, style = MaterialTheme.typography.headlineSmall,
                                     fontWeight = androidx.compose.ui.text.font.FontWeight.SemiBold)
-                                Text("Find your next look. Photos for inspiration, color looks for your own.",
+                                Text("Explore AI styles. Generation is coming soon.",
                                     color = Color(0xFF8995AA), style = MaterialTheme.typography.bodyMedium)
                             }
                         }
@@ -97,7 +101,7 @@ fun AlphaPicsHomeScreen(
                             Column(verticalArrangement = Arrangement.spacedBy(5.dp)) {
                                 Text("Portrait", color = Color.White, style = MaterialTheme.typography.headlineSmall,
                                     fontWeight = androidx.compose.ui.text.font.FontWeight.SemiBold)
-                                Text("Your best light. Explore inspiration, then refine your own photo.",
+                                Text("Explore AI portraits, coming soon. Portrait Retouch works now.",
                                     color = Color(0xFF8995AA), style = MaterialTheme.typography.bodyMedium)
                             }
                         }
@@ -111,7 +115,7 @@ fun AlphaPicsHomeScreen(
                             }
                         }
                     }
-                    selectedTab == HomeDiscoveryTab.TOOLS -> DiscoveryToolLibrary(onOpenFeature)
+                    selectedTab == HomeDiscoveryTab.TOOLS -> DiscoveryToolLibrary(onOpenFeature, openInspiration)
                     else -> LazyColumn(
                         Modifier.widthIn(max = 760.dp).fillMaxSize().testTag("alphapics_home"),
                         contentPadding = PaddingValues(16.dp, 12.dp, 16.dp, 34.dp),
@@ -194,7 +198,8 @@ fun AlphaPicsHomeScreen(
                 }
             }
         }
-        selectedCardId?.let(DiscoveryCatalog::findCard)?.let { card ->
+        selectedCardId?.let(DiscoveryCatalog::findCard)
+            ?.takeIf { it.executionMode == TemplateExecutionMode.LOCAL_COLOR_LOOK }?.let { card ->
             DiscoveryInspirationSheet(card, onDismiss = { selectedCardId = null }, onUseLook = {
                 selectedCardId = null
                 onTryTemplate(card)

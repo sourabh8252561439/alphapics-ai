@@ -5,14 +5,14 @@ import org.junit.Assert.*
 import org.junit.Test
 
 class DiscoveryCatalogTest {
-    @Test fun `every discovery card has a real stable local recipe or existing tool`() {
+    @Test fun `every curated discovery card has a distinct AI execution contract`() {
         val cards = DiscoveryCatalog.sections.flatMap { it.cards }
         assertEquals(29, cards.size)
         assertEquals(cards.size, cards.map { it.id }.distinct().size)
         assertEquals(DiscoveryCatalog.sections.size, DiscoveryCatalog.sections.map { it.id }.distinct().size)
         cards.forEach { card ->
-            assertTrue((card.presetId != null) xor (card.feature != null))
-            card.presetId?.let { assertEquals(it, FilterPresetCatalog.find(it).id) }
+            assertEquals(com.example.discovery.TemplateExecutionMode.CLOUD_AI_IMAGE, card.executionMode)
+            assertNull(card.presetId)
             assertFalse(card.title.contains("AI", true))
         }
     }

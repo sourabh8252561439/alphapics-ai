@@ -13,8 +13,9 @@ class PremiumBlackCatalogTest {
         cards.forEach {
             assertFalse(it.title.matches(Regex(".*\\d{2}$")))
             assertFalse((it.title + it.subtitle).contains(Regex("\\blocal\\b", RegexOption.IGNORE_CASE)))
-            assertEquals(it.presetId, FilterPresetCatalog.find(requireNotNull(it.presetId)).id)
-            assertNull(it.feature)
+            assertEquals(com.example.discovery.TemplateExecutionMode.CLOUD_AI_IMAGE, it.executionMode)
+            assertNull(it.presetId)
+            assertTrue(it.outcome.isNotBlank())
         }
     }
 }

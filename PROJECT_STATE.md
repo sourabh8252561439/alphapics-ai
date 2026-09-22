@@ -5,10 +5,39 @@
 > Update after every major successful implementation checkpoint so another AI coding
 > model can continue without chat history.
 
-Last updated: 2026-09-21
-Last updated by: Codex — premium-black verified APK handoff
+Last updated: 2026-09-22
+Last updated by: Codex — focused AI-template routing/detail checkpoint
 
-## CURRENT VERIFIED — premium-black automated gate GREEN (2026-09-21)
+## CURRENT VERIFIED — AI-template routing/detail focused gate GREEN (2026-09-22)
+
+Continued `design/premium-black-ui` from saved WIP `6bef2b8`. The latest implementation
+ticket limits this run to the AI/local execution boundary and dedicated template detail.
+AI cards now open `AiTemplateDetail(templateId)` before photo selection; they cannot enter
+the Filters route. Only the genuine Natural color card uses the existing picker/Filters
+flow. Home/Looks/Portrait/Tools names and layouts remain; no Home redesign was performed.
+
+Detail includes a fitted sample, outcome/guidance, one/two photo slots, selected-photo
+preview, Back and unavailable/loading/error states. Generate and Pro Generate are disabled
+with honest coming-soon copy. Availability is rechecked before gateway invocation; no ad,
+token, purchase, upload, local fallback or fabricated generation is performed. Production
+gateway remains unavailable. Protected engines, app identity/version, launcher, 29 curated
+assets and mapping are unchanged by this continuation.
+
+`docs/testing/ai-template-focused-final.log`: **41/41 focused tests**, seven classes,
+**0 failures/errors/skips**, **12/12 strict screenshot checks**, `compileDebugKotlin` passed.
+BUILD SUCCESSFUL in **1m32s**. Eleven changed/new captures were reviewed individually;
+the unchanged launch reference was not replaced. See `docs/testing/ai-template-focused-verification.md`
+and `docs/design/ai-template-execution.md`. Native host decode-interruption output is
+preserved in logs; these tests do not certify physical-device behavior.
+
+This ticket ends with one focused commit/push to `design/premium-black-ui`; **DO NOT MERGE
+MAIN**. No full suite, lint, Android-test compile or APK build was run, as explicitly
+instructed. The APK below is historical and DOES NOT contain this routing fix. Next separate
+task: full regression/screenshot gate (review any remaining Home caption references rather
+than recording blindly), fresh APK and physical-device picker/navigation retest. Do not
+start backend, billing, credits, performance work or another design phase automatically.
+
+## Historical verified — premium-black automated gate GREEN (2026-09-21)
 
 Branch `design/premium-black-ui`, continuing saved WIP `556317c`; verified main `e976c01`
 is unchanged. Do not repeat the 29-image review/mapping/optimization or prior phases.

@@ -108,6 +108,9 @@ import androidx.compose.animation.Crossfade
 import com.example.ui.alphapics.home.AlphaPicsHomeScreen
 import com.example.ui.alphapics.home.AlphaPicsLaunchHost
 import com.example.discovery.DiscoveryCard
+import com.example.discovery.DiscoveryAction
+import com.example.discovery.actionForDiscoveryCard
+import com.example.ui.alphapics.discovery.AlphaPicsAiTemplateDetailScreen
 import com.example.ui.alphapics.editor.AlphaPicsEditorScreen
 import com.example.ui.alphapics.collage.AlphaPicsCollageScreen
 import com.example.ui.alphapics.photo.AlphaPicsPhotoUtilityScreen
@@ -1035,6 +1038,9 @@ fun ImageCompressorApp(
         label = "AlphaPicsNavigationCrossfade"
     ) { destination ->
         when (destination) {
+            is AlphaPicsDestination.AiTemplateDetail -> {
+                AlphaPicsAiTemplateDetailScreen(destination.templateId, onBack = { navState.pop() })
+            }
             is AlphaPicsDestination.Enhance -> {
                 AlphaPicsEnhancementWorkspace(
                     imageModel = selectedImageUri,
@@ -1840,12 +1846,15 @@ fun ImageCompressorApp(
                         navState.navigateTo(AlphaPicsDestination.Settings)
                     },
                     onTryTemplate = { card: DiscoveryCard ->
-                        when {
-                            card.presetId != null -> {
-                                pendingDiscoveryPresetId = card.presetId
+                        when (val action = actionForDiscoveryCard(card)) {
+                            is DiscoveryAction.ChooseLocalPhoto -> {
+                                pendingDiscoveryPresetId = action.presetId
                                 imagePickerLauncher.launch("image/*")
                             }
-                            card.feature != null -> navigateToFeature(card.feature)
+                            is DiscoveryAction.OpenAiTemplate -> {
+                                pendingDiscoveryPresetId = null
+                                navState.navigateTo(AlphaPicsDestination.AiTemplateDetail(action.templateId))
+                            }
                         }
                     }
                 )

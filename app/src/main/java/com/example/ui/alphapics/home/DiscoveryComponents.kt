@@ -200,6 +200,7 @@ private fun DiscoveryPreview(card: DiscoveryCard) {
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 internal fun DiscoveryInspirationSheet(card: DiscoveryCard, onDismiss: () -> Unit, onUseLook: () -> Unit) {
+    require(card.executionMode == com.example.discovery.TemplateExecutionMode.LOCAL_COLOR_LOOK)
     ModalBottomSheet(onDismissRequest = onDismiss, containerColor = Color.Black,
         sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)) {
         Column(Modifier.fillMaxWidth().verticalScroll(rememberScrollState())
@@ -256,7 +257,7 @@ internal fun DiscoveryCategoryGrid(
 }
 
 @Composable
-internal fun DiscoveryToolLibrary(onOpenFeature: (AlphaPicsFeature) -> Unit) {
+internal fun DiscoveryToolLibrary(onOpenFeature: (AlphaPicsFeature) -> Unit, onOpenLook: (DiscoveryCard) -> Unit) {
     LazyVerticalGrid(
         columns = GridCells.Adaptive(150.dp),
         modifier = Modifier.fillMaxSize().testTag("discovery_tools"),
@@ -280,6 +281,13 @@ internal fun DiscoveryToolLibrary(onOpenFeature: (AlphaPicsFeature) -> Unit) {
         )
         items(features, key = { it.id }) { feature ->
             HomeStudioAction(feature, { onOpenFeature(feature) }, Modifier.fillMaxWidth())
+        }
+        item(span = { GridItemSpan(maxLineSpan) }) {
+            Text("Color looks · On-device", color = Color.White, style = MaterialTheme.typography.titleMedium)
+        }
+        item {
+            val card = com.example.discovery.DiscoveryCatalog.localColorLook
+            DiscoveryTemplateCard(card, { onOpenLook(card) }, Modifier.fillMaxWidth())
         }
     }
 }

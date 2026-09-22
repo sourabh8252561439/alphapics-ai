@@ -39,7 +39,7 @@ interface AiTemplateGateway {
     suspend fun generate(request: TemplateGenerationRequest): TemplateGenerationResult
 }
 
-object UnavailableAiTemplateGateway : AiTemplateGateway {
+class UnavailableAiTemplateGateway : AiTemplateGateway {
     override fun isAvailable(templateId: String, option: GenerationOption) = false
     override suspend fun generate(request: TemplateGenerationRequest) =
         TemplateGenerationResult.Unavailable("AI generation is coming soon. No ad will be shown and no photo uploaded.")

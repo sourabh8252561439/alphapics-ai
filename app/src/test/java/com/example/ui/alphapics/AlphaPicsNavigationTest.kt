@@ -10,6 +10,14 @@ import org.junit.Assert.assertTrue
 import org.junit.Test
 
 class AlphaPicsNavigationTest {
+    @Test fun `AI detail is a dedicated destination and Back restores previous destination`() {
+        val navState = AlphaPicsNavState(AlphaPicsDestination.Home)
+        navState.navigateTo(AlphaPicsDestination.AiTemplateDetail("founder_frame"))
+        assertEquals(AlphaPicsDestination.AiTemplateDetail("founder_frame"), navState.currentDestination)
+        org.junit.Assert.assertFalse(navState.currentDestination is AlphaPicsDestination.Editor)
+        org.junit.Assert.assertTrue(navState.pop())
+        assertEquals(AlphaPicsDestination.Home, navState.currentDestination)
+    }
 
     @Test
     fun `portrait and manual retouch catalog routes open real editor tools`() {

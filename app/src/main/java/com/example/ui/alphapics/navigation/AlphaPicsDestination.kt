@@ -13,6 +13,9 @@ sealed interface AlphaPicsDestination {
     /** Main AlphaPics AI discovery hub */
     data object Home : AlphaPicsDestination
 
+    /** AI sample, photo selection and honest generation availability; never a filter route. */
+    data class AiTemplateDetail(val templateId: String) : AlphaPicsDestination
+
     /** Enhancement workspace for AI Enhance, Restore, Upscale, Unblur, etc. */
     data class Enhance(
         val featureId: String,
