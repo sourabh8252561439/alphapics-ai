@@ -36,169 +36,35 @@ data class AlphaPicsFeature(
     val badge: String = "AI"
 )
 
-/**
- * Consumer-facing photo feature catalog. Generation and video concepts are intentionally absent
- * from routable product destinations.
- */
+/** Stable compatibility facade; consumer semantics live only in AlphaPicsCapabilities. */
 object AlphaPicsFeatureCatalog {
-    val AiEnhance = AlphaPicsFeature(
-        id = "ai-enhance",
-        title = "Enhance",
-        description = "Improve clarity, detail and natural color.",
-        icon = AlphaPicsIcon.ENHANCE,
-        accent = AlphaPicsAccent.BLUE
-    )
-    val FaceEnhance = AlphaPicsFeature(
-        id = "face-enhance",
-        title = "Face Enhance",
-        description = "Recover cleaner portrait and facial detail.",
-        icon = AlphaPicsIcon.FACE,
-        accent = AlphaPicsAccent.VIOLET
-    )
-    val RestorePhoto = AlphaPicsFeature(
-        id = "restore-photo",
-        title = "Restore",
-        description = "Revive aged, faded and damaged photos.",
-        icon = AlphaPicsIcon.RESTORE,
-        accent = AlphaPicsAccent.CYAN
-    )
-    val AiRetouch = AlphaPicsFeature(
-        id = "ai-retouch",
-        title = "Portrait Retouch",
-        description = "Refine portraits while keeping a natural look.",
-        icon = AlphaPicsIcon.RETOUCH,
-        accent = AlphaPicsAccent.PURPLE,
-        badge = "OFFLINE"
-    )
-    val Unblur = AlphaPicsFeature(
-        id = "unblur",
-        title = "Unblur",
-        description = "Recover cleaner edges and sharper focus.",
-        icon = AlphaPicsIcon.ENHANCE,
-        accent = AlphaPicsAccent.BLUE
-    )
-    val Upscale = AlphaPicsFeature(
-        id = "upscale",
-        title = "Upscale",
-        description = "Prepare photos for higher-resolution output.",
-        icon = AlphaPicsIcon.UPSCALE,
-        accent = AlphaPicsAccent.VIOLET
-    )
-    val RemoveBackground = AlphaPicsFeature(
-        id = "remove-background",
-        title = "Remove Background",
-        description = "Isolate the subject with a clean cutout.",
-        icon = AlphaPicsIcon.BACKGROUND,
-        accent = AlphaPicsAccent.CYAN
-    )
-    val MagicEraser = AlphaPicsFeature(
-        id = "magic-eraser",
-        title = "Magic Eraser",
-        description = "Remove unwanted distractions from a photo.",
-        icon = AlphaPicsIcon.ERASER,
-        accent = AlphaPicsAccent.PURPLE
-    )
-    val LowLightFix = AlphaPicsFeature(
-        id = "low-light-fix",
-        title = "Low-Light Fix",
-        description = "Recover detail and balance in dark scenes.",
-        icon = AlphaPicsIcon.RELIGHT,
-        accent = AlphaPicsAccent.BLUE
-    )
-    val Colorize = AlphaPicsFeature(
-        id = "colorize",
-        title = "Colorize",
-        description = "Bring natural color to black-and-white photos.",
-        icon = AlphaPicsIcon.RESTORE,
-        accent = AlphaPicsAccent.VIOLET
-    )
-    val Relight = AlphaPicsFeature(
-        id = "relight",
-        title = "Relight",
-        description = "Refine light, exposure and mood.",
-        icon = AlphaPicsIcon.RELIGHT,
-        accent = AlphaPicsAccent.CYAN
-    )
-    val BackgroundReplace = AlphaPicsFeature(
-        id = "background-replace",
-        title = "Replace Background",
-        description = "Use your own photo as a replacement background.",
-        icon = AlphaPicsIcon.BACKGROUND,
-        accent = AlphaPicsAccent.BLUE
-    )
-    val Retouch = AlphaPicsFeature(
-        id = "retouch",
-        title = "Retouch",
-        description = "Polish color, tone and portrait detail.",
-        icon = AlphaPicsIcon.RETOUCH,
-        accent = AlphaPicsAccent.PURPLE,
-        badge = "OFFLINE"
-    )
-    val EditPhoto = AlphaPicsFeature(
-        id = "edit-photo",
-        title = "Edit Photo",
-        description = "A focused workspace for adjustments, retouching and transforms.",
-        icon = AlphaPicsIcon.EDIT,
-        accent = AlphaPicsAccent.VIOLET,
-        badge = "EDITOR"
-    )
-    val Resize = AlphaPicsFeature(
-        id = "resize",
-        title = "Resize",
-        description = "Set dimensions or scale while keeping your photo proportions.",
-        icon = AlphaPicsIcon.RESIZE,
-        accent = AlphaPicsAccent.CYAN,
-        badge = "OFFLINE"
-    )
-    val Convert = AlphaPicsFeature(
-        id = "convert",
-        title = "Format Convert",
-        description = "Convert JPEG, PNG or WebP and inspect photo information.",
-        icon = AlphaPicsIcon.CONVERT,
-        accent = AlphaPicsAccent.VIOLET,
-        badge = "OFFLINE"
-    )
+    private fun feature(id: String) = requireNotNull(AlphaPicsCapabilities.forLegacyId(id)).asFeature(id)
+    val AiEnhance = feature("ai-enhance")
+    val FaceEnhance = feature("face-enhance")
+    val RestorePhoto = feature("restore-photo")
+    val AiRetouch = feature("ai-retouch")
+    val Unblur = feature("unblur")
+    val Upscale = feature("upscale")
+    val RemoveBackground = feature("remove-background")
+    val MagicEraser = feature("magic-eraser")
+    val LowLightFix = feature("low-light-fix")
+    val Colorize = feature("colorize")
+    val Relight = feature("relight")
+    val BackgroundReplace = feature("background-replace")
+    val Retouch = feature("retouch")
+    val EditPhoto = feature("edit-photo")
+    val Resize = feature("resize")
+    val Convert = feature("convert")
+    val Filters = feature("filters")
+    val Crop = feature("crop")
+    val Collage = feature("collage")
+    val ProductStudio = feature("product-studio")
 
-    val Filters = AlphaPicsFeature("filters", "Filters", "Original adjustable color looks.",
-        AlphaPicsIcon.ENHANCE, AlphaPicsAccent.BLUE, "OFFLINE")
-    val Crop = AlphaPicsFeature("crop", "Crop", "Frame, straighten and transform your photo.",
-        AlphaPicsIcon.RESIZE, AlphaPicsAccent.CYAN, "OFFLINE")
-    val Collage = AlphaPicsFeature("collage", "Collage", "Arrange 2–6 photos into one composition.",
-        AlphaPicsIcon.BATCH, AlphaPicsAccent.VIOLET, "OFFLINE")
-    val ProductStudio = AlphaPicsFeature("product-studio", "Product Studio", "Frame, brand and batch-format your photos.",
-        AlphaPicsIcon.EDIT, AlphaPicsAccent.BLUE, "OFFLINE")
-
-    val HomeFeatures = listOf(
-        AiEnhance,
-        RestorePhoto,
-        Upscale,
-        RemoveBackground
-    )
-
-    val PhotoEnhancement = listOf(
-        AiEnhance,
-        FaceEnhance,
-        RestorePhoto,
-        AiRetouch,
-        Unblur,
-        Upscale,
-        RemoveBackground,
-        MagicEraser,
-        LowLightFix,
-        Colorize,
-        Relight,
-        BackgroundReplace,
-        Retouch,
-        EditPhoto,
-        Resize,
-        Convert,
-        Filters,
-        Crop,
-        Collage,
-        ProductStudio
-    )
-
-    private val all = PhotoEnhancement.distinctBy { it.id }
-
-    fun find(id: String?): AlphaPicsFeature? = all.firstOrNull { it.id == id }
+    val HomeFeatures = AlphaPicsCapabilities.capabilitiesFor(AlphaPicsSurface.HOME_QUICK_ACTION).map { it.asFeature() }
+    /** Compatibility lookup, not a consumer surface-placement list. */
+    val PhotoEnhancement = listOf(AiEnhance, FaceEnhance, RestorePhoto, AiRetouch, Unblur,
+        Upscale, RemoveBackground, MagicEraser, LowLightFix, Colorize, Relight, BackgroundReplace,
+        Retouch, EditPhoto, Resize, Convert, Filters, Crop, Collage, ProductStudio)
+    fun find(id: String?): AlphaPicsFeature? = PhotoEnhancement.firstOrNull { it.id == id }
+        ?: id?.let { AlphaPicsCapabilities.forLegacyId(it)?.asFeature(it) }
 }

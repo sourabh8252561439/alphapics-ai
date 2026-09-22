@@ -25,7 +25,8 @@ import androidx.compose.ui.unit.sp
 import coil.compose.AsyncImage
 import com.example.R
 import com.example.ui.alphapics.components.AlphaPicsGlyph
-import com.example.ui.alphapics.navigation.AlphaPicsFeature
+import com.example.ui.alphapics.navigation.AlphaPicsCapability
+import com.example.ui.alphapics.navigation.AlphaPicsCapabilities
 import com.example.ui.alphapics.navigation.AlphaPicsIcon
 
 @Composable
@@ -76,7 +77,7 @@ private fun HomeSamplePhoto(modifier: Modifier) {
 private fun HomeEditPhotoButton(onChoosePhoto: () -> Unit, modifier: Modifier) {
     Button(onChoosePhoto, modifier.heightIn(min = 50.dp).testTag("edit_photo_entry"),
         shape = RoundedCornerShape(14.dp), colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF3176FF))) {
-        Text("Edit Photo", fontWeight = FontWeight.SemiBold)
+        Text(requireNotNull(AlphaPicsCapabilities.forLegacyId("edit-photo")).title, fontWeight = FontWeight.SemiBold)
     }
 }
 
@@ -96,27 +97,24 @@ internal fun HomeSectionTitle(title: String) {
 }
 
 @Composable
-internal fun HomeToolAction(title: String, icon: AlphaPicsIcon, onClick: () -> Unit,
-    modifier: Modifier, tag: String, contained: Boolean = false) {
+internal fun HomeToolAction(capability: AlphaPicsCapability, onClick: () -> Unit,
+    modifier: Modifier) {
     Column(modifier.clip(RoundedCornerShape(14.dp))
-        .background(if (contained) Color(0xFF101010) else Color.Transparent)
-        .clickable(role = Role.Button, onClick = onClick).testTag(tag).padding(vertical = 12.dp, horizontal = 2.dp),
+        .background(Color.Transparent)
+        .clickable(role = Role.Button, onClick = onClick).testTag("alphapics_feature_${capability.id.value}").padding(vertical = 12.dp, horizontal = 2.dp),
         horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(8.dp)) {
-        AlphaPicsGlyph(icon, Color(0xFF84AEFF), size = 36.dp)
-        Text(title, color = Color.White, style = MaterialTheme.typography.labelMedium, textAlign = TextAlign.Center)
+        AlphaPicsGlyph(capability.icon, Color(0xFF84AEFF), size = 36.dp)
+        Text(capability.title, color = Color.White, style = MaterialTheme.typography.labelMedium, textAlign = TextAlign.Center)
     }
 }
 
 @Composable
-internal fun HomeStudioAction(feature: AlphaPicsFeature, onClick: () -> Unit, modifier: Modifier) {
+internal fun HomeStudioAction(capability: AlphaPicsCapability, onClick: () -> Unit, modifier: Modifier) {
     Column(modifier.clip(RoundedCornerShape(16.dp)).background(Color(0xFF101010))
         .border(1.dp, Color(0xFF252525), RoundedCornerShape(16.dp)).clickable(role = Role.Button, onClick = onClick)
-        .testTag("alphapics_feature_${feature.id}").padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-        Text(feature.title, color = Color.White, style = MaterialTheme.typography.labelLarge)
-        Text(when (feature.id) { "collage" -> "Combine your photos"; "resize" -> "Dimensions & scale";
-            "convert" -> "Formats & photo info"; "filters" -> "Color looks & intensity";
-            "crop" -> "Crop, rotate & straighten"; "ai-retouch" -> "Face, skin & makeup";
-            else -> "Frame, brand & export" },
+        .testTag("alphapics_feature_${capability.id.value}").padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+        Text(capability.title, color = Color.White, style = MaterialTheme.typography.labelLarge)
+        Text(capability.shortDescription,
             color = Color(0xFF99A3B5), style = MaterialTheme.typography.bodySmall)
     }
 }

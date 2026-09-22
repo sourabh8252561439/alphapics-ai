@@ -66,16 +66,19 @@ import com.example.discovery.DiscoveryCard
 import com.example.discovery.DiscoverySection
 import kotlinx.coroutines.CancellationException
 import com.example.ui.alphapics.components.AlphaPicsGlyph
+import com.example.ui.alphapics.navigation.AlphaPicsCapabilities
+import com.example.ui.alphapics.navigation.AlphaPicsSurface
 import com.example.ui.alphapics.navigation.AlphaPicsFeature
 import com.example.ui.alphapics.navigation.AlphaPicsIcon
 import kotlinx.coroutines.delay
 
 @Immutable
-internal enum class HomeDiscoveryTab(val id: String, val label: String, val icon: AlphaPicsIcon) {
-    HOME("home", "Home", AlphaPicsIcon.EDIT),
-    LOOKS("looks", "Looks", AlphaPicsIcon.ENHANCE),
-    PORTRAIT("portrait", "Portrait", AlphaPicsIcon.FACE),
-    TOOLS("tools", "Tools", AlphaPicsIcon.RESIZE)
+internal enum class HomeDiscoveryTab(val id: String, val surface: AlphaPicsSurface, val icon: AlphaPicsIcon) {
+    HOME("home", AlphaPicsSurface.HOME_DISCOVERY, AlphaPicsIcon.EDIT),
+    LOOKS("looks", AlphaPicsSurface.AI_FILTERS, AlphaPicsIcon.ENHANCE),
+    PORTRAIT("portrait", AlphaPicsSurface.AI_PORTRAITS, AlphaPicsIcon.FACE),
+    TOOLS("tools", AlphaPicsSurface.LOCAL_UTILITIES, AlphaPicsIcon.RESIZE);
+    val label: String get() = if (this == HOME) "Home" else surface.title
 }
 
 @Composable
@@ -257,7 +260,7 @@ internal fun DiscoveryCategoryGrid(
 }
 
 @Composable
-internal fun DiscoveryToolLibrary(onOpenFeature: (AlphaPicsFeature) -> Unit, onOpenLook: (DiscoveryCard) -> Unit) {
+internal fun DiscoveryToolLibrary(onOpenFeature: (AlphaPicsFeature) -> Unit) {
     LazyVerticalGrid(
         columns = GridCells.Adaptive(150.dp),
         modifier = Modifier.fillMaxSize().testTag("discovery_tools"),
@@ -267,27 +270,12 @@ internal fun DiscoveryToolLibrary(onOpenFeature: (AlphaPicsFeature) -> Unit, onO
     ) {
         item(span = { GridItemSpan(maxLineSpan) }) {
             Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                Text("Tools", color = Color.White, style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.SemiBold)
-                Text("Everything your photo needs.", color = Color(0xFFACACB5), style = MaterialTheme.typography.bodyMedium)
+                Text(AlphaPicsSurface.LOCAL_UTILITIES.title, color = Color.White, style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.SemiBold)
+                Text("Photo utilities. Each workflow in one place.", color = Color(0xFFACACB5), style = MaterialTheme.typography.bodyMedium)
             }
         }
-        val features = listOf(
-            com.example.ui.alphapics.navigation.AlphaPicsFeatureCatalog.Filters,
-            com.example.ui.alphapics.navigation.AlphaPicsFeatureCatalog.Crop,
-            com.example.ui.alphapics.navigation.AlphaPicsFeatureCatalog.Collage,
-            com.example.ui.alphapics.navigation.AlphaPicsFeatureCatalog.Resize,
-            com.example.ui.alphapics.navigation.AlphaPicsFeatureCatalog.Convert,
-            com.example.ui.alphapics.navigation.AlphaPicsFeatureCatalog.ProductStudio
-        )
-        items(features, key = { it.id }) { feature ->
-            HomeStudioAction(feature, { onOpenFeature(feature) }, Modifier.fillMaxWidth())
-        }
-        item(span = { GridItemSpan(maxLineSpan) }) {
-            Text("Color looks · On-device", color = Color.White, style = MaterialTheme.typography.titleMedium)
-        }
-        item {
-            val card = com.example.discovery.DiscoveryCatalog.localColorLook
-            DiscoveryTemplateCard(card, { onOpenLook(card) }, Modifier.fillMaxWidth())
+        items(AlphaPicsCapabilities.capabilitiesFor(AlphaPicsSurface.LOCAL_UTILITIES), key = { it.id.value }) { capability ->
+            HomeStudioAction(capability, { onOpenFeature(capability.asFeature()) }, Modifier.fillMaxWidth())
         }
     }
 }

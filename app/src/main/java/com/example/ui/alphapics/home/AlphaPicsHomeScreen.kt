@@ -19,7 +19,8 @@ import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.unit.dp
 import com.example.ui.alphapics.components.AlphaPicsBrandHeader
 import com.example.ui.alphapics.navigation.AlphaPicsFeature
-import com.example.ui.alphapics.navigation.AlphaPicsFeatureCatalog
+import com.example.ui.alphapics.navigation.AlphaPicsCapabilities
+import com.example.ui.alphapics.navigation.AlphaPicsSurface
 import com.example.ui.alphapics.navigation.AlphaPicsIcon
 import com.example.ui.alphapics.theme.AlphaPicsTheme
 import com.example.discovery.DiscoveryCard
@@ -80,13 +81,13 @@ fun AlphaPicsHomeScreen(
                     ) {
                         item("looks-header") {
                             Column(verticalArrangement = Arrangement.spacedBy(5.dp)) {
-                                Text("Looks", color = Color.White, style = MaterialTheme.typography.headlineSmall,
+                                Text(AlphaPicsSurface.AI_FILTERS.title, color = Color.White, style = MaterialTheme.typography.headlineSmall,
                                     fontWeight = androidx.compose.ui.text.font.FontWeight.SemiBold)
                                 Text("Explore AI styles. Generation is coming soon.",
                                     color = Color(0xFF8995AA), style = MaterialTheme.typography.bodyMedium)
                             }
                         }
-                        (listOf(DiscoveryCatalog.trending) + DiscoveryCatalog.sections).forEach { section ->
+                        AlphaPicsCapabilities.sectionsFor(AlphaPicsSurface.AI_FILTERS).forEach { section ->
                             item("section-${section.id}") {
                                 DiscoverySectionRail(section, openInspiration, { selectedCategoryId = it })
                             }
@@ -99,23 +100,19 @@ fun AlphaPicsHomeScreen(
                     ) {
                         item("portrait-header") {
                             Column(verticalArrangement = Arrangement.spacedBy(5.dp)) {
-                                Text("Portrait", color = Color.White, style = MaterialTheme.typography.headlineSmall,
+                                Text(AlphaPicsSurface.AI_PORTRAITS.title, color = Color.White, style = MaterialTheme.typography.headlineSmall,
                                     fontWeight = androidx.compose.ui.text.font.FontWeight.SemiBold)
-                                Text("Explore AI portraits, coming soon. Portrait Retouch works now.",
+                                Text("Explore AI portraits. Generation is coming soon.",
                                     color = Color(0xFF8995AA), style = MaterialTheme.typography.bodyMedium)
                             }
                         }
-                        item("portrait-tool") {
-                            HomeStudioAction(AlphaPicsFeatureCatalog.AiRetouch,
-                                { onOpenFeature(AlphaPicsFeatureCatalog.AiRetouch) }, Modifier.fillMaxWidth())
-                        }
-                        DiscoveryCatalog.portraitSections.forEach { section ->
+                        AlphaPicsCapabilities.sectionsFor(AlphaPicsSurface.AI_PORTRAITS).forEach { section ->
                             item("portrait-${section.id}") {
                                 DiscoverySectionRail(section, openInspiration, { selectedCategoryId = it })
                             }
                         }
                     }
-                    selectedTab == HomeDiscoveryTab.TOOLS -> DiscoveryToolLibrary(onOpenFeature, openInspiration)
+                    selectedTab == HomeDiscoveryTab.TOOLS -> DiscoveryToolLibrary(onOpenFeature)
                     else -> LazyColumn(
                         Modifier.widthIn(max = 760.dp).fillMaxSize().testTag("alphapics_home"),
                         contentPadding = PaddingValues(16.dp, 12.dp, 16.dp, 34.dp),
@@ -126,12 +123,10 @@ fun AlphaPicsHomeScreen(
                         item("editor-tools") {
                             val columns = if (LocalDensity.current.fontScale > 1.2f) 2 else 4
                             Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                                listOf(AlphaPicsFeatureCatalog.Filters, AlphaPicsFeatureCatalog.AiRetouch,
-                                    AlphaPicsFeatureCatalog.RemoveBackground, AlphaPicsFeatureCatalog.Crop).chunked(columns).forEach { row ->
+                                AlphaPicsCapabilities.capabilitiesFor(AlphaPicsSurface.HOME_QUICK_ACTION).chunked(columns).forEach { row ->
                                     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                                         row.forEach { feature ->
-                                            HomeToolAction(when (feature.id) { "ai-retouch" -> "Portrait"; "remove-background" -> "Background"; else -> feature.title },
-                                                feature.icon, { onOpenFeature(feature) }, Modifier.weight(1f), "alphapics_feature_${feature.id}")
+                                            HomeToolAction(feature, { onOpenFeature(feature.asFeature()) }, Modifier.weight(1f))
                                         }
                                     }
                                 }
@@ -140,15 +135,10 @@ fun AlphaPicsHomeScreen(
                         item("trending") {
                             DiscoverySectionRail(DiscoveryCatalog.trending, openInspiration, { selectedCategoryId = it })
                         }
-                        item("essentials") {
-                            Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                                HomeSectionTitle("Everyday essentials")
-                                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                                    HomeToolAction("Compress", AlphaPicsIcon.COMPRESS, onOpenCompressor, Modifier.weight(1f), "alphapics_tool_compress-image", true)
-                                    HomeToolAction("Batch", AlphaPicsIcon.BATCH, onOpenBatch, Modifier.weight(1f), "alphapics_tool_batch-compress", true)
-                                    HomeToolAction("History", AlphaPicsIcon.HISTORY, onOpenHistory, Modifier.weight(1f), "alphapics_tool_compression-history", true)
-                                }
-                            }
+                        item("utilities-gateway") {
+                            val gateway = AlphaPicsCapabilities.capabilitiesFor(AlphaPicsSurface.HOME_TOOLS_GATEWAY).single()
+                            TextButton(onClick = { selectedTabId = HomeDiscoveryTab.TOOLS.id },
+                                modifier = Modifier.testTag("home_browse_tools")) { Text(gateway.title) }
                         }
                         item("discover") {
                             Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
@@ -162,35 +152,9 @@ fun AlphaPicsHomeScreen(
                                 }
                             }
                         }
-                        DiscoveryCatalog.sections.forEach { section ->
+                        AlphaPicsCapabilities.sectionsFor(AlphaPicsSurface.HOME_DISCOVERY).filterNot { it.id == "trending" }.forEach { section ->
                             item("home-${section.id}") {
                                 DiscoverySectionRail(section, openInspiration, { selectedCategoryId = it })
-                            }
-                        }
-                        item("studio") {
-                            Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                                HomeSectionTitle("More ways to edit")
-                                listOf(AlphaPicsFeatureCatalog.Collage, AlphaPicsFeatureCatalog.Resize,
-                                    AlphaPicsFeatureCatalog.Convert, AlphaPicsFeatureCatalog.ProductStudio).chunked(2).forEach { pair ->
-                                    Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                                        pair.forEach { feature -> HomeStudioAction(feature, { onOpenFeature(feature) }, Modifier.weight(1f)) }
-                                    }
-                                }
-                            }
-                        }
-                        item("enhancement") {
-                            Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                                HomeSectionTitle("AI enhancement · coming soon")
-                                Text("Cloud Enhance, Restore and Upscale are not connected yet. Your photo editor works offline.",
-                                    color = Color(0xFF9BA4B6), style = MaterialTheme.typography.bodySmall)
-                                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                                    listOf(AlphaPicsFeatureCatalog.AiEnhance, AlphaPicsFeatureCatalog.RestorePhoto, AlphaPicsFeatureCatalog.Upscale).forEach { feature ->
-                                        OutlinedButton({ onOpenFeature(feature) }, Modifier.weight(1f).heightIn(min = 48.dp)
-                                            .testTag("alphapics_feature_${feature.id}"), contentPadding = PaddingValues(horizontal = 8.dp)) {
-                                            Text(feature.title, color = Color(0xFFADB6C7))
-                                        }
-                                    }
-                                }
                             }
                         }
                     }

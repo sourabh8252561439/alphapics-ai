@@ -13,6 +13,9 @@ sealed interface AlphaPicsDestination {
     /** Main AlphaPics AI discovery hub */
     data object Home : AlphaPicsDestination
 
+    /** Same canonical utilities catalog used by the Tools tab. */
+    data object LocalUtilities : AlphaPicsDestination
+
     /** AI sample, photo selection and honest generation availability; never a filter route. */
     data class AiTemplateDetail(val templateId: String) : AlphaPicsDestination
 

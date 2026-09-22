@@ -581,36 +581,8 @@ class MainActivity : ComponentActivity() {
 }
 
 internal fun destinationForAlphaPicsFeature(feature: AlphaPicsFeature): AlphaPicsDestination =
-    when (feature.id) {
-        AlphaPicsFeatureCatalog.AiEnhance.id,
-        AlphaPicsFeatureCatalog.RestorePhoto.id,
-        AlphaPicsFeatureCatalog.Upscale.id -> {
-            val initialModeId = when (feature.id) {
-                AlphaPicsFeatureCatalog.RestorePhoto.id -> "restore"
-                AlphaPicsFeatureCatalog.Upscale.id -> "upscale"
-                else -> "auto"
-            }
-            AlphaPicsDestination.Enhance(feature.id, initialModeId)
-        }
-        AlphaPicsFeatureCatalog.EditPhoto.id,
-        AlphaPicsFeatureCatalog.RemoveBackground.id -> {
-            val initialToolId = if (feature.id == AlphaPicsFeatureCatalog.RemoveBackground.id) {
-                "background"
-            } else {
-                "adjust"
-            }
-            AlphaPicsDestination.Editor(initialToolId)
-        }
-        AlphaPicsFeatureCatalog.AiRetouch.id -> AlphaPicsDestination.Editor("portrait")
-        AlphaPicsFeatureCatalog.Retouch.id -> AlphaPicsDestination.Editor("retouch")
-        AlphaPicsFeatureCatalog.Resize.id -> AlphaPicsDestination.PhotoUtilities("resize")
-        AlphaPicsFeatureCatalog.Convert.id -> AlphaPicsDestination.PhotoUtilities("convert")
-        AlphaPicsFeatureCatalog.Filters.id -> AlphaPicsDestination.Editor("filters")
-        AlphaPicsFeatureCatalog.Crop.id -> AlphaPicsDestination.Editor("crop")
-        AlphaPicsFeatureCatalog.Collage.id -> AlphaPicsDestination.Collage
-        AlphaPicsFeatureCatalog.ProductStudio.id -> AlphaPicsDestination.ProductStudio
-        else -> AlphaPicsDestination.Placeholder(feature)
-    }
+    com.example.ui.alphapics.navigation.AlphaPicsCapabilities.forLegacyId(feature.id)?.destination()
+        ?: AlphaPicsDestination.Placeholder(feature)
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -1038,6 +1010,10 @@ fun ImageCompressorApp(
         label = "AlphaPicsNavigationCrossfade"
     ) { destination ->
         when (destination) {
+            AlphaPicsDestination.LocalUtilities -> {
+                com.example.ui.alphapics.home.AlphaPicsUtilitiesScreen(
+                    onOpenFeature = ::navigateToFeature, onBack = { navState.pop() })
+            }
             is AlphaPicsDestination.AiTemplateDetail -> {
                 AlphaPicsAiTemplateDetailScreen(destination.templateId, onBack = { navState.pop() })
             }
