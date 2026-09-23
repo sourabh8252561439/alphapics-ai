@@ -102,6 +102,7 @@ import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.graphics.vector.path
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.layout.onGloballyPositioned
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalDensity
@@ -4741,11 +4742,14 @@ private fun EditorToolRail(
         AlphaPicsEditorTool.primaryTools.forEach { tool ->
             val selected = tool == selectedTool
             val bringIntoView = remember { BringIntoViewRequester() }
-            LaunchedEffect(selected) { if (selected) bringIntoView.bringIntoView() }
+            var placed by remember { mutableStateOf(false) }
+            // Initial deep links can select an off-screen item before the rail is laid out.
+            LaunchedEffect(selected, placed) { if (selected && placed) bringIntoView.bringIntoView() }
             Column(
                 modifier = Modifier
                     .widthIn(min = 68.dp).heightIn(min = 56.dp)
                     .bringIntoViewRequester(bringIntoView)
+                    .onGloballyPositioned { placed = true }
                     .background(
                         if (selected) Color(0xFF121924) else Color.Black,
                         RoundedCornerShape(8.dp)

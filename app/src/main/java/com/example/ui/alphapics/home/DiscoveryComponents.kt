@@ -60,6 +60,7 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.discovery.DiscoveryCard
@@ -114,8 +115,12 @@ internal fun HomeDiscoveryNavigation(
                     )
                     Text(
                         tab.label,
+                        modifier = Modifier.fillMaxWidth().padding(horizontal = 2.dp)
+                            .testTag("discovery_nav_label_${tab.id}"),
                         color = if (active) Color.White else Color(0xFF8792A7),
                         style = MaterialTheme.typography.labelSmall,
+                        textAlign = TextAlign.Center,
+                        letterSpacing = 0.sp,
                         fontWeight = if (active) FontWeight.SemiBold else FontWeight.Normal
                     )
                 }

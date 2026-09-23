@@ -68,6 +68,20 @@ class EditorSurfaceOwnershipTest {
         assertNoPrimaryNavigation()
     }
 
+    @Test fun `initial Create selection reveals its rail item without a manual scroll`() {
+        setEditor(toolId = "text")
+        compose.onNodeWithTag("editor_context_text").assertIsDisplayed()
+        compose.onNodeWithTag("editor_tool_text").assertIsSelected()
+        assertControlBounds("editor_tool_text")
+    }
+
+    @Test fun `initial Selective selection reveals the final rail item without a manual scroll`() {
+        setEditor(toolId = "selective")
+        compose.onNodeWithTag("editor_context_selective").assertIsDisplayed()
+        compose.onNodeWithTag("editor_tool_selective").assertIsSelected()
+        assertControlBounds("editor_tool_selective")
+    }
+
     @Test @Config(qualifiers = "w320dp-h640dp-mdpi")
     fun `narrow editor secondary action and full canonical tool label stay in bounds`() {
         setEditor()
@@ -110,10 +124,10 @@ class EditorSurfaceOwnershipTest {
         assertTrue("$tag has undersized target", control.height >= 48f && control.width >= 48f)
     }
 
-    private fun setEditor(fontScale: Float = 1f, preset: String? = null) {
+    private fun setEditor(fontScale: Float = 1f, preset: String? = null, toolId: String = "adjust") {
         compose.setContent {
             CompositionLocalProvider(LocalDensity provides Density(1f, fontScale)) {
-                AlphaPicsEditorScreen(R.drawable.alphapics_brand_logo, "adjust", {}, {}, {},
+                AlphaPicsEditorScreen(R.drawable.alphapics_brand_logo, toolId, {}, {}, {},
                     initialDiscoveryPresetId = preset)
             }
         }

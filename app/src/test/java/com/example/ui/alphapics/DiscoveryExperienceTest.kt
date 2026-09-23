@@ -93,8 +93,14 @@ class DiscoveryExperienceTest {
 
     @Test fun `AI cards dispatch directly and utility discovery never masquerades as filters`() {
         val selected = mutableListOf<String>()
-        home(selected)
+        val restoration = StateRestorationTester(compose)
+        home(selected, restoration)
         compose.onNodeWithTag("discovery_nav_looks").performClick()
+        compose.onNodeWithTag("discovery_nav_looks").assertIsSelected()
+        // Preserve the touch/navigation assertion, then capture an idle restored screen:
+        // native RenderThread ripple state can transiently erase glyphs in host captures.
+        restoration.emulateSavedInstanceStateRestore()
+        compose.onNodeWithTag("discovery_nav_looks").assertIsSelected()
         awaitVisiblePreviews()
         compose.onRoot().captureRoboImage("src/test/screenshots/premium_black_looks.png")
         compose.onNode(hasTestTag("template_emerald_evening") and
@@ -152,6 +158,17 @@ class DiscoveryExperienceTest {
         compose.onNodeWithTag("see_more_trending").performClick()
         awaitVisiblePreviews()
         compose.onRoot().captureRoboImage("src/test/screenshots/discovery_large_type.png")
+        listOf("home", "looks", "portrait", "tools").forEach { id ->
+            val tab = compose.onNodeWithTag("discovery_nav_$id").assertIsDisplayed().fetchSemanticsNode().boundsInRoot
+            val label = compose.onNodeWithTag("discovery_nav_label_$id", useUnmergedTree = true)
+            val bounds = label.assertIsDisplayed().fetchSemanticsNode().boundsInRoot
+            assertTrue("$id label must stay inside its tab", bounds.left >= tab.left && bounds.right <= tab.right)
+            val layouts = mutableListOf<androidx.compose.ui.text.TextLayoutResult>()
+            label.performSemanticsAction(androidx.compose.ui.semantics.SemanticsActions.GetTextLayoutResult) { it(layouts) }
+            assertEquals(1, layouts.size)
+            assertFalse("$id label must not clip at large font size", layouts.single().hasVisualOverflow)
+            assertTrue("$id label must fit within two lines", layouts.single().lineCount <= 2)
+        }
         compose.onNodeWithTag("discovery_category_trending").performScrollToNode(hasTestTag("template_next_chapter"))
         compose.onNodeWithTag("template_next_chapter").assertIsDisplayed()
         compose.onNodeWithTag("discovery_nav_tools").assertIsDisplayed().performClick()
