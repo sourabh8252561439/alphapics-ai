@@ -1,6 +1,6 @@
 # ADR: Canonical product capabilities and surface ownership
 
-Status: accepted for implementation. Date: 2026-09-22. Starting point: `7b5c997`.
+Status: implemented; focused verification GREEN on 2026-09-23. Starting point: `7b5c997`.
 
 ## Decision and constraints
 
@@ -47,10 +47,13 @@ Convert aliases share the combined utilities entry (tabs still support explicit 
 Engine tool IDs remain unchanged. Empty editor retains photo/camera only; Edit History moves
 off the primary rail into a secondary menu. Planned AI Studio concepts remain metadata only.
 
-## Focused validation plan
+## Final focused verification — GREEN (2026-09-23)
 
-Unit invariants: unique IDs/aliases, canonical routes/copy, allowed placement, AI/local
-separation, utility completeness and editor-only rail. Integration: Home/utilities callbacks,
-Back, local look application, AI detail route, PRODUCT mode, empty editor and secondary history.
-Review changed captures individually at normal/narrow/large font; compileDebugKotlin.
-No full repository gate, lint, APK or main merge in this run. Commit/push then stop.
+**90/90 focused tests**, zero failures/errors/skips; **44/44 strict captures unchanged**,
+including all **42 accepted Product IA references**; `:app:compileDebugKotlin` PASS.
+The final host-capture fix only isolates Coil's cross-test thumbnail cache; product behavior,
+routing assertions, accepted references and comparison tolerances remain unchanged.
+Evidence: `docs/testing/product-ia-focused-verified.log`, `product-ia-compile-final.log`
+and `docs/testing/product-ia-visual-acceptance.md`.
+Product IA task COMPLETE. No full repository gate, lint, APK or main merge in this run.
+Commit/push to `design/premium-black-ui`, then stop; physical-device validation is separate.

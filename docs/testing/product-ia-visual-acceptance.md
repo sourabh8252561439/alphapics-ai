@@ -76,5 +76,21 @@ No record-all command or relaxed assertions/thresholds are used.
 
 ## Final verification
 
-Pending the final filtered strict screenshot run and compile. No full repository suite,
-lint, APK, physical-device verification or main merge is part of this continuation.
+GREEN on 2026-09-23, continued from `de0be365b3cbdf096939ebc2cf4d7b38c7fea2b8`.
+The isolated test passed, but the 90-test run reproduced a thumbnail-only mismatch:
+earlier category-grid tests left larger, differently sampled images in Coil's memory cache.
+Clearing that cache before this one test restores the isolated real-decoding path. The
+actual tab tap, selection/restoration, Emerald Evening dispatch and utility assertions
+are unchanged. No production code, references, tolerances or assertions were changed.
+
+- Isolated strict regression: 1/1 passed; both captures unchanged (`product-ia-capture-isolated.log`).
+- Final filtered gate: **90/90 passed**, 10 classes, zero failures/errors/skips;
+  BUILD SUCCESSFUL in 1m58s (`product-ia-focused-verified.log`).
+- Strict Roborazzi: **44/44 unchanged**, including **42/42 accepted Product IA references**
+  and the two existing unchanged references. No goldens were recorded.
+- `:app:compileDebugKotlin`: PASS, including the separate final compile
+  (`product-ia-compile-final.log`). The pre-fix 89/90 result remains in
+  `product-ia-focused-completion.log`.
+
+Product IA task COMPLETE. No full repository suite, lint, APK, physical-device verification
+or main merge was run; this ticket ends with commit/push to `design/premium-black-ui` only.

@@ -1,5 +1,6 @@
 package com.example.ui.alphapics
 
+import android.content.Context
 import androidx.compose.ui.Modifier
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
@@ -12,6 +13,8 @@ import com.example.ui.alphapics.editor.AlphaPicsEditorScreen
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.test.*
 import androidx.compose.ui.test.junit4.createComposeRule
+import androidx.test.core.app.ApplicationProvider
+import coil.imageLoader
 import com.example.discovery.DiscoveryCatalog
 import com.example.ui.alphapics.home.AlphaPicsHomeScreen
 import com.example.ui.alphapics.home.AlphaPicsLaunchHost
@@ -92,6 +95,9 @@ class DiscoveryExperienceTest {
     private fun awaitVisiblePreviews() = waitForDiscoveryPreviews(compose)
 
     @Test fun `AI cards dispatch directly and utility discovery never masquerades as filters`() {
+        // Earlier category-grid tests can cache larger, differently sampled thumbnails.
+        // Start this strict rail capture with the same real decoding path as an isolated run.
+        ApplicationProvider.getApplicationContext<Context>().imageLoader.memoryCache?.clear()
         val selected = mutableListOf<String>()
         val restoration = StateRestorationTester(compose)
         home(selected, restoration)

@@ -5,10 +5,27 @@
 > Update after every major successful implementation checkpoint so another AI coding
 > model can continue without chat history.
 
-Last updated: 2026-09-22
-Last updated by: Codex — focused AI-template routing/detail checkpoint
+Last updated: 2026-09-23
+Last updated by: Codex — Product IA final focused verification GREEN
 
-## CURRENT VERIFIED — AI-template routing/detail focused gate GREEN (2026-09-22)
+## CURRENT VERIFIED — Product IA COMPLETE (2026-09-23)
+
+Resumed `design/premium-black-ui` at clean `de0be365b3cbdf096939ebc2cf4d7b38c7fea2b8`.
+The remaining strict AI Filters capture differed only in cached thumbnail sampling after
+earlier grid tests. A test-only Coil memory-cache reset fixes that cross-test dependency;
+all actual navigation, selection/restoration, card dispatch and utility assertions remain.
+No production code, screenshot references or comparison tolerances changed in this closure.
+
+Final filtered gate: **90/90 tests**, 10 classes, zero failures/errors/skips;
+**44/44 strict Roborazzi captures unchanged**, including all 42 accepted Product IA references;
+`:app:compileDebugKotlin` PASS. Evidence: `docs/testing/product-ia-focused-verified.log`
+(1m58s), `docs/testing/product-ia-compile-final.log` and the Product IA acceptance document.
+
+Task COMPLETE; commit/push only to `design/premium-black-ui`, then STOP. **DO NOT MERGE MAIN**.
+No full repository suite, lint, APK or physical-device verification was run for this ticket.
+Existing APK details below are historical and do not represent this Product IA checkpoint.
+
+## Historical verified — AI-template routing/detail focused gate GREEN (2026-09-22)
 
 Continued `design/premium-black-ui` from saved WIP `6bef2b8`. The latest implementation
 ticket limits this run to the AI/local execution boundary and dedicated template detail.
