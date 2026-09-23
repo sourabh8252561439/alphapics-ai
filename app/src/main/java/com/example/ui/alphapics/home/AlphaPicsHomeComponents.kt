@@ -18,6 +18,7 @@ import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
@@ -59,19 +60,25 @@ internal fun HomePhotoEntry(onChoosePhoto: () -> Unit, onCamera: () -> Unit) {
 
 @Composable
 private fun HomeSamplePhoto(modifier: Modifier) {
-    val images = listOf(R.drawable.curated_golden_together, R.drawable.curated_london_edit, R.drawable.curated_golden_paws)
-    val descriptions = listOf("Couple in warm sunlight", "Camel coat street style", "Golden puppy")
-    val ready = remember { mutableStateListOf(false, false, false) }
+    val ready = remember { List(HomeSampleImages.size) { DiscoveryImageReadiness() } }
     Row(modifier.testTag("alphapics_hero"), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-        images.forEachIndexed { index, resource ->
-            AsyncImage(resource, descriptions[index], contentScale = ContentScale.Crop,
-                alignment = Alignment.TopCenter, onSuccess = { ready[index] = true },
+        HomeSampleImages.forEachIndexed { index, (resource, description) ->
+            AsyncImage(resource, description, contentScale = ContentScale.Crop,
+                alignment = Alignment.TopCenter, onLoading = { ready[index].ready = false },
+                onSuccess = { ready[index].ready = true },
                 modifier = Modifier.weight(1f).fillMaxHeight().clip(RoundedCornerShape(12.dp)))
         }
-        // A semantic readiness marker lets screenshots wait for all three actual photos.
-        Box(Modifier.size(0.dp).testTag(if (ready.all { it }) "home_photo_ready" else "home_photo_loading"))
+        // Readiness remains observable without snapshot writes/recomposition on success.
+        Box(Modifier.size(0.dp).testTag("home_photo_status")
+            .semantics { this[DiscoveryImagesReady] = { ready.all { it.ready } } })
     }
 }
+
+private val HomeSampleImages = listOf(
+    R.drawable.curated_golden_together to "Couple in warm sunlight",
+    R.drawable.curated_london_edit to "Camel coat street style",
+    R.drawable.curated_golden_paws to "Golden puppy"
+)
 
 @Composable
 private fun HomeEditPhotoButton(onChoosePhoto: () -> Unit, modifier: Modifier) {

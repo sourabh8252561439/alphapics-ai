@@ -1,10 +1,5 @@
 package com.example.ui.alphapics.home
 
-import androidx.compose.animation.AnimatedVisibility
-import androidx.compose.animation.fadeIn
-import androidx.compose.animation.fadeOut
-import androidx.compose.animation.scaleIn
-import androidx.compose.animation.scaleOut
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.Image
@@ -42,6 +37,8 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberUpdatedState
+import androidx.compose.runtime.withFrameNanos
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Button
@@ -58,6 +55,8 @@ import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.SemanticsPropertyKey
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.text.style.TextAlign
@@ -71,7 +70,14 @@ import com.example.ui.alphapics.navigation.AlphaPicsCapabilities
 import com.example.ui.alphapics.navigation.AlphaPicsSurface
 import com.example.ui.alphapics.navigation.AlphaPicsFeature
 import com.example.ui.alphapics.navigation.AlphaPicsIcon
-import kotlinx.coroutines.delay
+
+/** Read-only image readiness probe: successful decoding must not recompose a photo rail. */
+internal val DiscoveryImagesReady = SemanticsPropertyKey<() -> Boolean>("DiscoveryImagesReady")
+
+internal class DiscoveryImageReadiness {
+    @Volatile var ready: Boolean = false
+    val probe: () -> Boolean = { ready }
+}
 
 @Immutable
 internal enum class HomeDiscoveryTab(val id: String, val surface: AlphaPicsSurface, val icon: AlphaPicsIcon) {
@@ -136,6 +142,7 @@ internal fun DiscoverySectionRail(
     onSeeMore: (String) -> Unit,
     modifier: Modifier = Modifier
 ) {
+    val cards = remember(section) { section.cards.take(10) }
     Column(modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(8.dp)) {
         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
@@ -155,7 +162,7 @@ internal fun DiscoverySectionRail(
             horizontalArrangement = Arrangement.spacedBy(10.dp),
             modifier = Modifier.fillMaxWidth().testTag("discovery_rail_${section.id}")
         ) {
-            items(section.cards.take(10), key = DiscoveryCard::id) { card ->
+            items(cards, key = DiscoveryCard::id, contentType = { "discovery_card" }) { card ->
                 DiscoveryTemplateCard(card, onClick = { onTry(card) }, Modifier.width(154.dp))
             }
         }
@@ -183,19 +190,21 @@ internal fun DiscoveryTemplateCard(card: DiscoveryCard, onClick: () -> Unit, mod
 
 @Composable
 private fun DiscoveryPreview(card: DiscoveryCard) {
-    var ready by remember(card.imageRes) { mutableStateOf(false) }
+    val readiness = remember(card.imageRes) { DiscoveryImageReadiness() }
     var failed by remember(card.imageRes) { mutableStateOf(false) }
     Box(
         Modifier.fillMaxWidth().aspectRatio(2f / 3f).clip(RoundedCornerShape(12.dp))
             .background(Color(0xFF101010))
-            .testTag(if (ready) "discovery_preview_${card.id}" else "discovery_loading_${card.id}")
+            .testTag("discovery_preview_${card.id}")
+            .semantics { this[DiscoveryImagesReady] = readiness.probe }
     ) {
         AsyncImage(
             model = card.imageRes,
             contentDescription = card.imageDescription,
             contentScale = ContentScale.Crop,
             modifier = Modifier.fillMaxSize(),
-            onSuccess = { ready = true }, onError = { failed = true }
+            onLoading = { readiness.ready = false; failed = false },
+            onSuccess = { readiness.ready = true }, onError = { failed = true }
         )
         if (failed) Text(
             "Photo unavailable",
@@ -257,7 +266,7 @@ internal fun DiscoveryCategoryGrid(
             horizontalArrangement = Arrangement.spacedBy(10.dp),
             verticalArrangement = Arrangement.spacedBy(10.dp)
         ) {
-            items(section.cards, key = DiscoveryCard::id) { card ->
+            items(section.cards, key = DiscoveryCard::id, contentType = { "discovery_card" }) { card ->
                 DiscoveryTemplateCard(card, onClick = { onTry(card) }, Modifier.fillMaxWidth())
             }
         }
@@ -273,33 +282,34 @@ internal fun DiscoveryToolLibrary(onOpenFeature: (AlphaPicsFeature) -> Unit) {
         horizontalArrangement = Arrangement.spacedBy(10.dp),
         verticalArrangement = Arrangement.spacedBy(14.dp)
     ) {
-        item(span = { GridItemSpan(maxLineSpan) }) {
+        item(key = "utilities_header", contentType = "section_header", span = { GridItemSpan(maxLineSpan) }) {
             Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 Text(AlphaPicsSurface.LOCAL_UTILITIES.title, color = Color.White, style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.SemiBold)
                 Text("Photo utilities. Each workflow in one place.", color = Color(0xFFACACB5), style = MaterialTheme.typography.bodyMedium)
             }
         }
-        items(AlphaPicsCapabilities.capabilitiesFor(AlphaPicsSurface.LOCAL_UTILITIES), key = { it.id.value }) { capability ->
+        items(AlphaPicsCapabilities.capabilitiesFor(AlphaPicsSurface.LOCAL_UTILITIES),
+            key = { it.id.value }, contentType = { "utility_card" }) { capability ->
             HomeStudioAction(capability, { onOpenFeature(capability.asFeature()) }, Modifier.fillMaxWidth())
         }
     }
 }
 
-/** Short, branded launch transition. It never performs work or promises remote processing. */
+/** Keep branding only until the first content frame, never for a fixed cosmetic delay. */
 @Composable
-fun AlphaPicsLaunchHost(content: @Composable () -> Unit) {
+fun AlphaPicsLaunchHost(onReady: () -> Unit = {}, content: @Composable () -> Unit) {
     var visible by rememberSaveable { mutableStateOf(true) }
+    val readyCallback by rememberUpdatedState(onReady)
     LaunchedEffect(Unit) {
-        delay(560)
+        withFrameNanos { }
         visible = false
+        // Let the uncovered content frame run before optional startup work is requested.
+        withFrameNanos { }
+        readyCallback()
     }
     Box(Modifier.fillMaxSize()) {
         content()
-        AnimatedVisibility(
-            visible = visible,
-            enter = fadeIn() + scaleIn(initialScale = .97f),
-            exit = fadeOut() + scaleOut(targetScale = 1.02f)
-        ) {
+        if (visible) {
             Surface(Modifier.fillMaxSize().testTag("alphapics_launch"), color = Color.Black) {
                 Column(Modifier.fillMaxSize().padding(28.dp), horizontalAlignment = Alignment.CenterHorizontally,
                     verticalArrangement = Arrangement.Center) {

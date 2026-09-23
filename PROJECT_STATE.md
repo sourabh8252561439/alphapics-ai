@@ -6,9 +6,27 @@
 > model can continue without chat history.
 
 Last updated: 2026-09-23
-Last updated by: Codex — Product IA final focused verification GREEN
+Last updated by: Codex — Home/navigation performance focused verification GREEN
 
-## CURRENT VERIFIED — Product IA COMPLETE (2026-09-23)
+## CURRENT VERIFIED — Home/navigation performance focused gate GREEN (2026-09-23)
+
+Continued clean `design/premium-black-ui` at `b6cf4d0048273de7e97c3dd380b5fdf6bd226727`.
+Removed successful-thumbnail snapshot writes, reused derived collections and added lazy
+content identities. Global navigation now composes one destination at a time. Branding
+hands off on frames instead of a 560ms timer; optional ads initialize/preload once after UI
+readiness. Required token startup, ad rules, all Product IA/routes, engines and assets remain.
+
+Focused result: **70/70 tests**, 12 classes, zero failures/errors/skips; **15/15 strict
+captures unchanged**; `:app:compileDebugKotlin` PASS. No references/tolerances changed.
+Evidence and exact next step: `docs/testing/home-navigation-performance.md` and
+`docs/testing/home-performance-focused-final.log` (1m51s).
+
+No phone attached: **PHYSICAL DEVICE VERIFICATION REQUIRED**. No physical smoothness claim.
+Commit/push this branch, then STOP. No full regression, lint, APK or main merge in this phase.
+Next authorized work: baseline/candidate device profiling, then the full finalization gate
+and fresh APK. Existing APK details below are historical.
+
+## Historical verified — Product IA COMPLETE (2026-09-23)
 
 Resumed `design/premium-black-ui` at clean `de0be365b3cbdf096939ebc2cf4d7b38c7fea2b8`.
 The remaining strict AI Filters capture differed only in cached thumbnail sampling after

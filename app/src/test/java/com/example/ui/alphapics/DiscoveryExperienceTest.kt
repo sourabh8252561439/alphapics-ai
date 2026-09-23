@@ -18,6 +18,7 @@ import coil.imageLoader
 import com.example.discovery.DiscoveryCatalog
 import com.example.ui.alphapics.home.AlphaPicsHomeScreen
 import com.example.ui.alphapics.home.AlphaPicsLaunchHost
+import com.example.ui.alphapics.home.DiscoveryImagesReady
 import com.github.takahirom.roborazzi.captureRoboImage
 import org.junit.Assert.*
 import org.junit.Rule
@@ -72,13 +73,17 @@ class DiscoveryExperienceTest {
     @Test fun `launch ends promptly and does not replay after recomposition`() {
         compose.mainClock.autoAdvance = false
         var revision by mutableIntStateOf(0)
-        compose.setContent { AlphaPicsLaunchHost { Box(Modifier.fillMaxSize().testTag("ready_$revision")) } }
+        var readyCalls = 0
+        compose.setContent { AlphaPicsLaunchHost(onReady = { readyCalls++ }) {
+            Box(Modifier.fillMaxSize().testTag("ready_$revision"))
+        } }
         compose.onNodeWithTag("alphapics_launch").assertIsDisplayed()
-        compose.mainClock.advanceTimeBy(160)
+        assertEquals(0, readyCalls)
         compose.onRoot().captureRoboImage("src/test/screenshots/alphapics_launch.png")
-        compose.mainClock.advanceTimeBy(800)
+        repeat(3) { compose.mainClock.advanceTimeByFrame() }
         compose.onNodeWithTag("alphapics_launch").assertDoesNotExist()
         compose.onNodeWithTag("ready_0").assertExists()
+        assertEquals(1, readyCalls)
         compose.runOnIdle { revision++ }
         // Snapshot invalidation and recomposition are separate frames with a paused clock.
         // Resume normal idling after the explicitly timed launch assertions.
@@ -86,10 +91,12 @@ class DiscoveryExperienceTest {
         compose.waitForIdle()
         compose.onNodeWithTag("alphapics_launch").assertDoesNotExist()
         compose.onNodeWithTag("ready_1").assertExists()
+        assertEquals(1, readyCalls)
     }
 
     private fun awaitPreview(id: String) = compose.waitUntil(15_000) {
-        compose.onAllNodesWithTag("discovery_preview_$id", useUnmergedTree = true).fetchSemanticsNodes().isNotEmpty()
+        compose.onAllNodes(hasTestTag("discovery_preview_$id") and discoveryImageIsReady,
+            useUnmergedTree = true).fetchSemanticsNodes().isNotEmpty()
     }
 
     private fun awaitVisiblePreviews() = waitForDiscoveryPreviews(compose)
@@ -240,11 +247,14 @@ class DiscoveryExperienceTest {
     }
 }
 
-/** Wait for actual bitmap publication, never accept a loading card as a visual reference. */
+internal val discoveryImageIsReady = SemanticsMatcher("decoded discovery image") {
+    it.config.getOrNull(DiscoveryImagesReady)?.invoke() == true
+}
+
+/** Wait for actual bitmap publication, including Home samples, without UI snapshot writes. */
 internal fun waitForDiscoveryPreviews(compose: androidx.compose.ui.test.junit4.ComposeContentTestRule) =
     compose.waitUntil(15_000) {
         compose.onAllNodes(SemanticsMatcher("unresolved discovery thumbnail") {
-            it.config.getOrNull(androidx.compose.ui.semantics.SemanticsProperties.TestTag)
-                ?.startsWith("discovery_loading_") == true
+            it.config.getOrNull(DiscoveryImagesReady)?.invoke() == false
         }, useUnmergedTree = true).fetchSemanticsNodes().isEmpty()
     }

@@ -11,9 +11,23 @@ import kotlin.system.exitProcess
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
-import kotlinx.coroutines.withContext
+import java.util.concurrent.atomic.AtomicBoolean
 
 class MyApplication : Application() {
+    private val adsStartup = UiReadyStartup {
+        CoroutineScope(Dispatchers.IO).launch {
+            // Initialization is optional startup work, not a first-frame dependency.
+            MobileAds.initialize(this@MyApplication) {
+                CoroutineScope(Dispatchers.Main).launch {
+                    InterstitialAdManager.preload(this@MyApplication)
+                    RewardedAdManager.preload(this@MyApplication)
+                }
+            }
+        }
+    }
+
+    internal fun onUiReady() = adsStartup.onUiReady()
+
     override fun onCreate() {
         super.onCreate()
 
@@ -21,17 +35,8 @@ class MyApplication : Application() {
         // compression path also re-checks this state before doing any work.
         DailyTokenManager.getAvailableTokens(this)
 
-        // Initialize the Google Mobile Ads SDK on a background thread, ideally at app launch
-        // and before any ad is requested. Once init completes we preload the interstitial on
-        // the main thread (ad-loading calls must happen on the main thread) so it's ready by
-        // the time the user finishes their first compression.
-        CoroutineScope(Dispatchers.IO).launch {
-            MobileAds.initialize(this@MyApplication) {}
-            withContext(Dispatchers.Main) {
-                InterstitialAdManager.preload(this@MyApplication)
-                RewardedAdManager.preload(this@MyApplication)
-            }
-        }
+        // MainActivity requests optional ad warm-up after the first uncovered UI frame.
+        // Token initialization above and all on-demand ad/reward behavior remain unchanged.
 
         // Set up the global UncaughtExceptionHandler
         val defaultHandler = Thread.getDefaultUncaughtExceptionHandler()
@@ -54,5 +59,14 @@ class MyApplication : Application() {
                 exitProcess(10)
             }
         }
+    }
+}
+
+/** Process-owned, one-shot gate; Activity recreation must not duplicate optional startup. */
+internal class UiReadyStartup(private val start: () -> Unit) {
+    private val started = AtomicBoolean(false)
+
+    fun onUiReady() {
+        if (started.compareAndSet(false, true)) start()
     }
 }

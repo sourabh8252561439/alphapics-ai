@@ -8,6 +8,7 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
@@ -44,6 +45,9 @@ fun AlphaPicsHomeScreen(
     onTryTemplate: (DiscoveryCard) -> Unit = {}
 ) {
     val tabStates = rememberSaveableStateHolder()
+    val homeSections = remember {
+        AlphaPicsCapabilities.sectionsFor(AlphaPicsSurface.HOME_DISCOVERY).filterNot { it.id == "trending" }
+    }
     AlphaPicsTheme {
         var selectedTabId by rememberSaveable { mutableStateOf(HomeDiscoveryTab.HOME.id) }
         var selectedCategoryId by rememberSaveable { mutableStateOf<String?>(null) }
@@ -79,7 +83,7 @@ fun AlphaPicsHomeScreen(
                         contentPadding = PaddingValues(16.dp, 12.dp, 16.dp, 28.dp),
                         verticalArrangement = Arrangement.spacedBy(20.dp)
                     ) {
-                        item("looks-header") {
+                        item("looks-header", contentType = "section_header") {
                             Column(verticalArrangement = Arrangement.spacedBy(5.dp)) {
                                 Text(AlphaPicsSurface.AI_FILTERS.title, color = Color.White, style = MaterialTheme.typography.headlineSmall,
                                     fontWeight = androidx.compose.ui.text.font.FontWeight.SemiBold)
@@ -88,7 +92,7 @@ fun AlphaPicsHomeScreen(
                             }
                         }
                         AlphaPicsCapabilities.sectionsFor(AlphaPicsSurface.AI_FILTERS).forEach { section ->
-                            item("section-${section.id}") {
+                            item("section-${section.id}", contentType = "discovery_rail") {
                                 DiscoverySectionRail(section, openInspiration, { selectedCategoryId = it })
                             }
                         }
@@ -98,7 +102,7 @@ fun AlphaPicsHomeScreen(
                         contentPadding = PaddingValues(16.dp, 12.dp, 16.dp, 28.dp),
                         verticalArrangement = Arrangement.spacedBy(20.dp)
                     ) {
-                        item("portrait-header") {
+                        item("portrait-header", contentType = "section_header") {
                             Column(verticalArrangement = Arrangement.spacedBy(5.dp)) {
                                 Text(AlphaPicsSurface.AI_PORTRAITS.title, color = Color.White, style = MaterialTheme.typography.headlineSmall,
                                     fontWeight = androidx.compose.ui.text.font.FontWeight.SemiBold)
@@ -107,7 +111,7 @@ fun AlphaPicsHomeScreen(
                             }
                         }
                         AlphaPicsCapabilities.sectionsFor(AlphaPicsSurface.AI_PORTRAITS).forEach { section ->
-                            item("portrait-${section.id}") {
+                            item("portrait-${section.id}", contentType = "discovery_rail") {
                                 DiscoverySectionRail(section, openInspiration, { selectedCategoryId = it })
                             }
                         }
@@ -122,8 +126,11 @@ fun AlphaPicsHomeScreen(
                         item("photo-entry") { HomePhotoEntry(onChooseEditorPhoto, onOpenEditorCamera) }
                         item("editor-tools") {
                             val columns = if (LocalDensity.current.fontScale > 1.2f) 2 else 4
+                            val rows = remember(columns) {
+                                AlphaPicsCapabilities.capabilitiesFor(AlphaPicsSurface.HOME_QUICK_ACTION).chunked(columns)
+                            }
                             Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                                AlphaPicsCapabilities.capabilitiesFor(AlphaPicsSurface.HOME_QUICK_ACTION).chunked(columns).forEach { row ->
+                                rows.forEach { row ->
                                     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                                         row.forEach { feature ->
                                             HomeToolAction(feature, { onOpenFeature(feature.asFeature()) }, Modifier.weight(1f))
@@ -132,7 +139,7 @@ fun AlphaPicsHomeScreen(
                                 }
                             }
                         }
-                        item("trending") {
+                        item("trending", contentType = "discovery_rail") {
                             DiscoverySectionRail(DiscoveryCatalog.trending, openInspiration, { selectedCategoryId = it })
                         }
                         item("utilities-gateway") {
@@ -152,8 +159,8 @@ fun AlphaPicsHomeScreen(
                                 }
                             }
                         }
-                        AlphaPicsCapabilities.sectionsFor(AlphaPicsSurface.HOME_DISCOVERY).filterNot { it.id == "trending" }.forEach { section ->
-                            item("home-${section.id}") {
+                        homeSections.forEach { section ->
+                            item("home-${section.id}", contentType = "discovery_rail") {
                                 DiscoverySectionRail(section, openInspiration, { selectedCategoryId = it })
                             }
                         }

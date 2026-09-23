@@ -104,7 +104,6 @@ import com.example.compression.TargetSizeControl
 import com.example.compression.TargetSizeInputState
 import com.example.history.CompressionHistoryDatabase
 import com.example.history.CompressionHistoryEntity
-import androidx.compose.animation.Crossfade
 import com.example.ui.alphapics.home.AlphaPicsHomeScreen
 import com.example.ui.alphapics.home.AlphaPicsLaunchHost
 import com.example.discovery.DiscoveryCard
@@ -115,7 +114,6 @@ import com.example.ui.alphapics.editor.AlphaPicsEditorScreen
 import com.example.ui.alphapics.collage.AlphaPicsCollageScreen
 import com.example.ui.alphapics.photo.AlphaPicsPhotoUtilityScreen
 import com.example.ui.alphapics.enhance.AlphaPicsEnhancementWorkspace
-import com.example.ui.alphapics.motion.rememberAlphaPicsFadeSpec
 import com.example.ui.alphapics.navigation.AlphaPicsDestination
 import com.example.ui.alphapics.navigation.AlphaPicsFeature
 import com.example.ui.alphapics.navigation.AlphaPicsFeatureCatalog
@@ -569,7 +567,7 @@ class MainActivity : ComponentActivity() {
         setContent {
             var isDarkMode by remember { mutableStateOf(true) }
             MyApplicationTheme(darkTheme = isDarkMode, dynamicColor = false) {
-                AlphaPicsLaunchHost {
+                AlphaPicsLaunchHost(onReady = { (application as? MyApplication)?.onUiReady() }) {
                     ImageCompressorApp(
                         isDarkMode = isDarkMode,
                         onThemeChange = { isDarkMode = it }
@@ -1004,11 +1002,9 @@ fun ImageCompressorApp(
         navState.pop()
     }
 
-    Crossfade(
-        targetState = navState.currentDestination,
-        animationSpec = rememberAlphaPicsFadeSpec(),
-        label = "AlphaPicsNavigationCrossfade"
-    ) { destination ->
+    // Keep only the selected heavyweight screen alive; preserve destination-keyed state.
+    key(navState.currentDestination) {
+        val destination = navState.currentDestination
         when (destination) {
             AlphaPicsDestination.LocalUtilities -> {
                 com.example.ui.alphapics.home.AlphaPicsUtilitiesScreen(

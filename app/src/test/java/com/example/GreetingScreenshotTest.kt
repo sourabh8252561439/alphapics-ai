@@ -64,9 +64,7 @@ class GreetingScreenshotTest {
     composeTestRule.onNodeWithContentDescription("Couple in warm sunlight").assertIsDisplayed()
     composeTestRule.onNodeWithContentDescription("Camel coat street style").assertIsDisplayed()
     composeTestRule.onNodeWithContentDescription("Golden puppy").assertIsDisplayed()
-    composeTestRule.waitUntil(10_000) {
-      composeTestRule.onAllNodesWithTag("home_photo_ready").fetchSemanticsNodes().isNotEmpty()
-    }
+    waitForDiscoveryPreviews(composeTestRule)
     composeTestRule.onNodeWithTag("home_settings").assertIsDisplayed()
     assertEquals(0, composeTestRule.onAllNodesWithText("AI Image").fetchSemanticsNodes().size)
     assertEquals(0, composeTestRule.onAllNodesWithText("Text-to-Video").fetchSemanticsNodes().size)

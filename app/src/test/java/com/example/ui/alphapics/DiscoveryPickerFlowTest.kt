@@ -28,6 +28,20 @@ import org.robolectric.annotation.GraphicsMode
 class DiscoveryPickerFlowTest {
     @get:Rule val compose = createComposeRule()
 
+    @Test fun `destination switch removes outgoing content without a whole-screen crossfade`() {
+        compose.setContent { ImageCompressorApp(true, {}) }
+        compose.onNodeWithTag("alphapics_home").assertIsDisplayed()
+        compose.mainClock.autoAdvance = false
+        compose.onNodeWithTag("home_settings").performClick()
+        repeat(2) { compose.mainClock.advanceTimeByFrame() }
+        compose.onNodeWithTag("alphapics_home").assertDoesNotExist()
+        compose.onNodeWithTag("alphapics_settings").assertIsDisplayed()
+        compose.onNodeWithTag("settings_back_button").performClick()
+        repeat(2) { compose.mainClock.advanceTimeByFrame() }
+        compose.onNodeWithTag("alphapics_settings").assertDoesNotExist()
+        compose.onNodeWithTag("alphapics_home").assertIsDisplayed()
+    }
+
     @Test fun `editor picker cancellation and real local Looks retain their existing behavior`() {
         var launches = 0
         var lastRequest = 0

@@ -88,7 +88,8 @@ class PremiumPhaseDHomeTest {
 
     private fun awaitPhoto() {
         compose.waitUntil(10_000) {
-            compose.onAllNodesWithTag("home_photo_ready").fetchSemanticsNodes().isNotEmpty()
+            compose.onAllNodes(hasTestTag("home_photo_status") and discoveryImageIsReady,
+                useUnmergedTree = true).fetchSemanticsNodes().isNotEmpty()
         }
         waitForDiscoveryPreviews(compose)
     }
